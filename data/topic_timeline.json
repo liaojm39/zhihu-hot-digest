@@ -1,75 +1,12 @@
 {
-  "generated_at": "2026-11-28 14:23",
-  "archive_files": 6,
-  "tracked_days": 8,
+  "generated_at": "2026-11-29 05:41",
+  "archive_files": 7,
+  "tracked_days": 9,
   "missing_dates": [
     "2026-11-22",
     "2026-11-23"
   ],
   "topics": [
-    {
-      "topic_id": "entity:神舟二十四号",
-      "origin": "auto_archive",
-      "title": "为什么神舟二十四号外籍航天员名额给了巴基斯坦而不是其他国家？",
-      "question_id": "2108916871718073510",
-      "question_ids": [
-        "2108916871718073510"
-      ],
-      "days": 2,
-      "appearances": 2,
-      "dates": [
-        "2026-11-24",
-        "2026-11-26"
-      ],
-      "state_changes": 1,
-      "has_state_change": true,
-      "state_label": "待验证",
-      "latest_state_label": "待验证",
-      "status_flow": [
-        "consensus",
-        "verify"
-      ],
-      "entities": [
-        "神舟二十四号"
-      ],
-      "key_answer": {
-        "title": "为什么神舟二十四号外籍航天员名额给了巴基斯坦而不是其他国家? - 知乎",
-        "url": "https://www.zhihu.com/question/2108916871718073510/answer/2109037102981763719?utm_medium=openapi_platform&utm_source=b38f6831b176"
-      },
-      "ext_ref": [],
-      "nodes": [
-        {
-          "date": "2026-11-24",
-          "date_label": "11月24日",
-          "rank": 7,
-          "title": "神舟二十四号载人飞船瞄准 11 月 25 日 8 时 18 分发射，「天宫」将迎来首位外籍航天员，有哪些信息值得关注？",
-          "question_id": "",
-          "state": "consensus",
-          "status": "consensus",
-          "state_label": "已形成共识",
-          "hook": "关注点集中在三个首次级信息：天宫首位外籍访客、我",
-          "key_answer": null,
-          "ext_ref": []
-        },
-        {
-          "date": "2026-11-26",
-          "date_label": "11月26日",
-          "rank": 1,
-          "title": "为什么神舟二十四号外籍航天员名额给了巴基斯坦而不是其他国家？",
-          "question_id": "2108916871718073510",
-          "state": "verify",
-          "status": "verify",
-          "state_label": "待验证",
-          "hook": "不少讨论追问为何跳过欧洲等国选中巴基斯坦，但这一",
-          "key_answer": {
-            "title": "为什么神舟二十四号外籍航天员名额给了巴基斯坦而不是其他国家? - 知乎",
-            "url": "https://www.zhihu.com/question/2108916871718073510/answer/2109037102981763719?utm_medium=openapi_platform&utm_source=b38f6831b176"
-          },
-          "ext_ref": []
-        }
-      ],
-      "question_url": "https://www.zhihu.com/question/2108916871718073510"
-    },
     {
       "topic_id": "jensen-huang-nvidia",
       "origin": "auto_archive",
@@ -96,9 +33,7 @@
         "dispute"
       ],
       "entities": [
-        "rtx",
-        "spark",
-        "国家瑰宝"
+        "黄仁勋"
       ],
       "key_answer": {
         "title": "美时事评论员:黄仁勋离职源于诚信,复职亦是诚信? - 知乎",
@@ -155,10 +90,95 @@
           "ext_ref": []
         }
       ],
-      "question_url": "https://www.zhihu.com/question/2108601916930225865"
+      "question_url": "https://www.zhihu.com/question/2108601916930225865",
+      "related_past": [
+        {
+          "title": "黄仁勋的激荡11日 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2110038810226581506?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "question_id": "",
+          "edit_time": 1795901495,
+          "edit_date": "2026-11-29"
+        },
+        {
+          "title": "马斯克惺惺相惜黄仁勋 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2109650705141310347?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "question_id": "",
+          "edit_time": 1795759973,
+          "edit_date": "2026-11-27"
+        },
+        {
+          "title": "黄仁勋将于12月3日出席美国参议院听证会,证人名单上只有他一人,如何解读? - 知乎",
+          "url": "https://www.zhihu.com/question/2108493193511711381/answer/2109553958033408167?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "question_id": "2108493193511711381",
+          "edit_time": 1795736857,
+          "edit_date": "2026-11-27"
+        }
+      ]
     }
   ],
   "archives": [
+    {
+      "date": "2026-11-29",
+      "date_label": "11月29日",
+      "item_count": 10,
+      "status_counts": {
+        "dispute": 3,
+        "consensus": 3,
+        "verify": 4
+      },
+      "items": [
+        {
+          "title": "怎么看DeepSeek 将多个核心算子优化至华为昇腾 950 的硬件极限，这对国产算力意味着什么？",
+          "status": "verify",
+          "url": "https://www.zhihu.com/question/2110027159284863346?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "曝一大厂裁员谈判时用信号干扰器防员工录音，录音能通过技术手段恢复正常吗？碰到这种情况员工如何维权？",
+          "status": "verify",
+          "url": "https://www.zhihu.com/question/2109732540470620377?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "如何看待省文科状元石松称同窗年薪百万，自己月光，普通人参加文科高考的出路是什么?",
+          "status": "dispute",
+          "url": "https://www.zhihu.com/question/2109360222162764060?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "浙江一地被曝开始推行「1+5」模式，初中只读一年，就直接读高中课程，是真的吗？这种模式对学生真的好吗？",
+          "status": "verify",
+          "url": "https://www.zhihu.com/question/2109991849590875008?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "安徽、上海等地借助 AI 抓贪官，具体是怎么抓的？有哪些优点和局限性？该如何应对不断变化的作案手法？",
+          "status": "consensus",
+          "url": "https://www.zhihu.com/question/2109199188017635797?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "2627赛季英超联赛英超第12轮曼联 0:4 布伦特福德，如何评价这场比赛？",
+          "status": "consensus",
+          "url": "https://www.zhihu.com/question/2110146548571038362?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "销冠遭情绪疗愈师洗脑，听信「丈夫被恶灵附身」离婚，花 1400 万元买水晶，这种洗脑为何让人深信不疑？",
+          "status": "consensus",
+          "url": "https://www.zhihu.com/question/2109650280723780503?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "老版《西游记》里车迟国一战，为什么孙悟空会不认得三清雕像？",
+          "status": "dispute",
+          "url": "https://www.zhihu.com/question/483257090?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "厌蠢症这个词为啥让我生理不适？",
+          "status": "dispute",
+          "url": "https://www.zhihu.com/question/578797959?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "极客湾预估 PC 版《GTA6》2K60 帧整机预算约 1.4 万元，你会为玩这款游戏升级整机吗？",
+          "status": "verify",
+          "url": "https://www.zhihu.com/question/2109080119901938864?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "date_label": "11月28日",

@@ -1,0 +1,347 @@
+{
+  "date": "2026-11-29",
+  "source": "live",
+  "archived_at": "2026-11-29 05:41",
+  "items": [
+    {
+      "rank": 1,
+      "title": "怎么看DeepSeek 将多个核心算子优化至华为昇腾 950 的硬件极限，这对国产算力意味着什么？",
+      "question_url": "https://www.zhihu.com/question/2110027159284863346?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "11月26日至27日，DeepSeek在GitHub集中更新FlashMLA、DeepGEMM-Ascend、DeepEP-Ascend等面向昇腾950的开源组件，官方README称多项指标逼近硬件峰值。由此引发对国产算力是否已具备替代能力的讨论。另传V5拟用昇腾950做核心预训练，但双方均未官宣。",
+      "focus": "这些逼近峰值的性能数字，能否证明国产算力足以承担旗舰模型的训练，还是只能说明推理侧软件损耗已被抹平？",
+      "consensus": "站内一致承认：官方仓库自测显示昇腾950上核心算子利用率接近硬件上限，推理和通信软件短板明显改善。",
+      "sides": [],
+      "gap": "DeepSeek官方GitHub仓库README与性能复现脚本、华为CANN社区基准，以及昇腾950 DT实际出货与交付数据（彭博/产业链报道）",
+      "reading": [
+        {
+          "title": "DeepSeek升级昇腾950计算与通信组件;华为定制HBM技术路线浮出;中美AI资产强劲修复反弹 | 日记 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2109945128085472252?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "给出自测数字与迁移成本变化的完整梳理"
+        }
+      ],
+      "web_evidence": {
+        "query": "怎么看DeepSeek 将多个核心算子优化至华为昇腾 950 的硬件极限 这… DeepSeek官方GitHub仓库README与性能复现脚本 华为CANN社…",
+        "checked_at": "2026-11-29 05:36",
+        "status": "skipped"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "曝一大厂裁员谈判时用信号干扰器防员工录音，录音能通过技术手段恢复正常吗？碰到这种情况员工如何维权？",
+      "question_url": "https://www.zhihu.com/question/2109732540470620377?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "网传某大厂裁员谈判现场使用信号干扰设备，员工录音回放全是白噪音。事件目前仅源于律师转述，涉事公司、设备型号均未被公开证实。",
+      "focus": "该传闻尚无一手证实，核心待补的是：到底是哪家公司、现场用了什么设备、录音原件状态如何。",
+      "consensus": "技术讨论层面站内基本一致：若录音已是满屏白噪音，事后用软件或AI修复还原人声基本无望；且无线电屏蔽/干扰设备私用涉嫌违法。",
+      "sides": [],
+      "gap": "涉事公司名称与设备型号的官方通报，或当事人提交仲裁的受理材料；可查无线电管理机构处罚公告及中国裁判文书网、各地劳动人事争议仲裁院公开信息。",
+      "reading": [
+        {
+          "title": "曝一大厂裁员谈判时用信号干扰器防员工录音,录音能通过技术手段恢复正常吗?碰到这种情况员工如何维权? - 知乎",
+          "url": "https://www.zhihu.com/question/2109732540470620377/answer/2109748117008544117?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "把干扰器类型和录音失真原理讲得最清楚，能纠正常见误判"
+        },
+        {
+          "title": "员工劳动关系避坑指南 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2107519083193299112?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "给出录音失效后的证据补强与仲裁实操路径"
+        }
+      ],
+      "web_evidence": {
+        "query": "曝一大厂裁员谈判时用信号干扰器防员工录音 录音能通过技术手段恢复正常吗 碰到… 涉事公司名称与设备型号的官方通报 或当事人提交仲裁的受理材料 可查无线电管理机…",
+        "checked_at": "2026-11-29 05:36",
+        "status": "skipped"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "如何看待省文科状元石松称同窗年薪百万，自己月光，普通人参加文科高考的出路是什么?",
+      "question_url": "https://www.zhihu.com/question/2109360222162764060?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "inference",
+      "background": "2004年湖北文科状元石松（北大本科、港中文硕士）发视频自述40岁在武汉教育公司月薪七八千、房贷四千多、基本月光，同窗年薪百万，相亲四次失败。他承认为课程引流，并称曾在北京五年赚150多万。",
+      "focus": "他的困境该归因于文科/学历回报下降，还是个人赛道选择与心态问题；状元个案能否推导出文科高考的出路。",
+      "consensus": "双方都不否认：石松确为2004年湖北文科状元，自述月薪七八千、几乎月光，且承认为引流而自曝；单一个案不能直接等同于学科整体回报率。",
+      "sides": [
+        {
+          "label": "结构归因派",
+          "claim": "AI与高薪产业集中在理工科，文科能力变现周期长、起薪低，文科生确实面临结构性劣势，状元个案折射出文科回报逻辑的变化。",
+          "evidence": [
+            {
+              "title": "如何看待省文科状元石松称同窗年薪百万,自己月光,普通人参加文科高考的出路是什么? - 知乎",
+              "url": "https://www.zhihu.com/question/2109360222162764060/answer/2110239412856566390?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "我们得认清的事实是，AI产业链上，电力与能源、芯片、算力、液冷、存储、数据中心，云服务等相关产业，基本上都属于AI的基…"
+            },
+            {
+              "title": "高考省状元,北大本科晒工资条:普通人的教育投资还值吗? - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2109299042601780853?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "省状元晒工资条，戳破了很多家庭对教育回报的理想化想象。2004 年湖北文科状元石松，北大本科、港中文硕士，前后投入四十…"
+            }
+          ]
+        },
+        {
+          "label": "个人归因派",
+          "claim": "他多次站到高薪入口又主动退出，换赛道频繁、心态内耗，困境与文科理科无关，用极端个例推整个市场站不住脚。",
+          "evidence": [
+            {
+              "title": "当年658分考进北大!40岁高考状元相亲4次全败,自嘲月光族买不起车 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2109544643696275635?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "大家都在看... 反转了？中国女博士被ICE抓还募款？网友：她不缺钱 DHS：2016就该走 太吓人！"
+            }
+          ]
+        }
+      ],
+      "gap": "石松「光华同学年薪百万」为个人口述，无口径与样本；需北大光华或北大就业质量报告（北京大学学生就业指导服务中心年度报告）及国家统计局2025年居民收入分行业数据核对。",
+      "reading": [
+        {
+          "title": "当年658分考进北大!40岁高考状元相亲4次全败,自嘲月光族买不起车 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2109544643696275635?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "拆解其二十年职业选择，反驳学科归因最具体"
+        },
+        {
+          "title": "如何看待省文科状元石松称同窗年薪百万,自己月光,普通人参加文科高考的出路是什么? - 知乎",
+          "url": "https://www.zhihu.com/question/2109360222162764060/answer/2110068324944049746?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "用统计口径换尺子，提供可核对的比较方法"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 4,
+      "title": "浙江一地被曝开始推行「1+5」模式，初中只读一年，就直接读高中课程，是真的吗？这种模式对学生真的好吗？",
+      "question_url": "https://www.zhihu.com/question/2109991849590875008?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "2026年11月底，浙江绍兴某知名中学一份“初高中联合培养素养测试”通知在家长群流传，面向初一学生一天连考多门选拔，被解读为“1+5”：初中只读一年即转高中课程。都市快报向当地老师核实通知真实性，原帖很快删除，考试传出取消。",
+      "focus": "“1+5”是否经官方批准、考试是否真的取消，以及它对被选中的少数学生是否利大于弊。",
+      "consensus": "站内基本一致：1+5并非省级学制改革，而是学校私下选拔尖子生的操作，涉嫌违反浙江“十个严禁”中禁止提前招生的规定，属违规掐尖。",
+      "sides": [],
+      "gap": "绍兴市教育局或浙江省教育厅就该测试是否批准、是否叫停的书面回应或通报；该校原定11月29日测试的实际开考、取消记录，可查绍兴市教育局官网及都市快报后续报道。",
+      "reading": [
+        {
+          "title": "浙江一地被曝开始推行「1+5」模式,初中只读一年,就直接读高中课程,是真的吗?这种模式对学生真的好吗? - 知乎",
+          "url": "https://www.zhihu.com/question/2109991849590875008/answer/2110008153622439416?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "新京报快评给出违规定性及政策依据，权威度高"
+        },
+        {
+          "title": "初中读一年立刻开始高中课程,该模式是否符合学生成长规律? - 知乎",
+          "url": "https://www.zhihu.com/question/2109947366325409782/answer/2109991715889222013?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "先厘清事实误会，再分列动机与四点担忧，结构最清晰"
+        }
+      ],
+      "web_evidence": {
+        "query": "浙江一地被曝开始推行 1+5 模式 初中只读一年 就直接读高中课程 是真的吗… 绍兴市教育局或浙江省教育厅就该测试是否批准 是否叫停的书面回应或通报 该校原定…",
+        "checked_at": "2026-11-29 05:37",
+        "status": "skipped"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "安徽、上海等地借助 AI 抓贪官，具体是怎么抓的？有哪些优点和局限性？该如何应对不断变化的作案手法？",
+      "question_url": "https://www.zhihu.com/question/2109199188017635797?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "consensus",
+      "claim_type": "",
+      "background": "2025至2026年，安徽、上海、浙江、四川、江西等地纪检监察机关与公安部门将招投标、税务、户籍、不动产等数据打通，用监督模型和AI辅助筛查线索，浙江江山、湖南武冈、合肥等案例被通报和报道，引发“AI抓贪官”热议。",
+      "focus": "站内几乎没有真正的对立：真正要回答的是“AI反腐究竟能做什么、不能做什么”，而非“AI能否抓贪官”。",
+      "consensus": "AI是线索筛查与预警工具，只负责在数据中发现异常；定性、取证、立案仍由纪检监察和司法机关依规完成，AI无法识别不留电子痕迹的隐性腐败。",
+      "sides": [],
+      "gap": "纪检监察机关公开的AI监督模型清单、预警处置规则与误报率数据；可查中央纪委国家监委网站“科技赋能反腐”专题片披露文件及各地数字监督平台建设通报。",
+      "reading": [
+        {
+          "title": "安徽、上海等地借助 AI 抓贪官,具体是怎么抓的?有哪些优点和局限性?该如何应对不断变化的作案手法? - 知乎",
+          "url": "https://www.zhihu.com/question/2109199188017635797/answer/2109219480446542454?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "从办案实务角度讲清AI在招投标与基层领域的具体用法和局限。"
+        },
+        {
+          "title": "安徽、上海等地借助 AI 抓贪官,具体是怎么抓的?有哪些优点和局限性?该如何应对不断变化的作案手法? - 知乎",
+          "url": "https://www.zhihu.com/question/2109199188017635797/answer/2110103579935691190?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "梳理多地倒查旧账的路径、模型规模与新型腐败案例，信息密度高。"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 6,
+      "title": "2627赛季英超联赛英超第12轮曼联 0:4 布伦特福德，如何评价这场比赛？",
+      "question_url": "https://www.zhihu.com/question/2110146548571038362?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "consensus",
+      "claim_type": "",
+      "background": "2026年11月29日英超第12轮，曼联主场老特拉福德0比4负于布伦特福德，波切蒂诺上任后联赛两连败，球队12轮1胜5平6负积8分排第19位，连续10轮不胜，刷新多项队史与联赛耻辱纪录。",
+      "focus": "惨败后真正该追问的是：责任在教练战术、球员执行，还是俱乐部管理层与阵容结构？",
+      "consensus": "站内对0比4比分、四脚射正全进、曼联连续10轮不胜、深陷降级区、波切蒂诺上任未取联赛胜利等基本事实无异议。",
+      "sides": [],
+      "gap": "曼联俱乐部或波切蒂诺教练组未公开本场战术部署与更衣室管理的一手说明，可查俱乐部官网赛后声明及12月3日对纽卡斯尔赛前发布会记录。",
+      "reading": [
+        {
+          "title": "波切蒂诺:我们表现比布伦特福德更好,丢球前球队掌控着比赛 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2110186716770333937?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "结合射门、预期进球等数据拆解攻防失衡，比单纯情绪宣泄更有分…"
+        },
+        {
+          "title": "曼联时隔65年再度连续3轮丢4球,时隔40年连续3轮陷降级区 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2110184200649323331?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "引用赛后发布会一手陈述，区分可核实事实与推测，便于判断责任…"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 7,
+      "title": "销冠遭情绪疗愈师洗脑，听信「丈夫被恶灵附身」离婚，花 1400 万元买水晶，这种洗脑为何让人深信不疑？",
+      "question_url": "https://www.zhihu.com/question/2109650280723780503?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "consensus",
+      "claim_type": "",
+      "background": "上海41岁信托销冠陈虹六年间被包装成海归双博士的「情绪疗愈师」刘某及其助理朱某以情绪疗愈、恶灵附身等说辞操控，离婚、抵押房产，花1400余万元买300多件水晶玉石，确诊重度抑郁。2025年10月20日两名嫌疑人因涉嫌诈骗罪被松江警方刑拘。",
+      "focus": "站内几乎一致认定这是精神操控式诈骗，真正值得回答的是：这类骗局靠什么机制逐步套牢高收入求助者，以及日常如何识别。",
+      "consensus": "站内对事件事实和「这是诈骗」无异议：学历造假、唾液检测数据可改、恶灵软件是恶搞、水晶低成本，嫌疑人均已刑拘。",
+      "sides": [],
+      "gap": "警方对刘某、朱某的后续侦查进展与涉案1400万元资金追缴、退赔情况；可查上海市公安局松江分局案件通报或上海法院后续庭审公告。",
+      "reading": [
+        {
+          "title": "1400万买一堆水晶除恶灵!一个假博士把中产精英驯化成了提款机 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2109265084648314372?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "拆解从情绪依赖到商品收割再到抵押加杠杆的完整机制，可操作识…"
+        },
+        {
+          "title": "前信托销冠被情绪疗愈师洗脑六年花 1400 万囤水晶,该如何防范这类精神操控骗局? - 知乎",
+          "url": "https://www.zhihu.com/question/2108734583030272489/answer/2108847462895052097?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "梳理分阶段话术与筛选受害者的流程设计，适合看清骗局结构。"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 8,
+      "title": "老版《西游记》里车迟国一战，为什么孙悟空会不认得三清雕像？",
+      "question_url": "https://www.zhihu.com/question/483257090?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "inference",
+      "background": "车迟国一回，孙悟空夜入三清观，见三清塑像却问八戒「是甚么菩萨」，而原著第五回写他当年「见三清，称个老字」。前后矛盾成谜：是作者疏漏，还是悟空有意为之。",
+      "focus": "悟空「不认得三清」是叙事漏洞，还是故意装傻以羞辱道派、激怒三国师。",
+      "consensus": "双方都不否认原文存在矛盾：悟空在天宫见过三清，车迟国却当面问八戒塑像身份，随后又推倒塑像抛入茅厕。",
+      "sides": [
+        {
+          "label": "文本矛盾派",
+          "claim": "作者成书非一人，前七回大闹天宫多系后加，早期故事里悟空未见过三清，故车迟国的「不识」是文本拼合留下的漏洞。",
+          "evidence": [
+            {
+              "title": "老版《西游记》里车迟国一战,为什么孙悟空会不认得三清雕像? - 知乎",
+              "url": "https://www.zhihu.com/question/483257090/answer/2109594758301722186?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "因为在原著《西游记》中，孙悟空就没认出来三清雕像。 当时悟空要戏弄鹿力大仙、鹿力大仙和羊力大仙，于是就带着八戒、沙僧去…"
+            }
+          ]
+        },
+        {
+          "label": "故意装傻派",
+          "claim": "悟空识得三清，偏称菩萨、假意问八戒，是为弃道从佛、贬低三清，并借扔塑像激三国师出手。",
+          "evidence": [
+            {
+              "title": "《西游记》里,孙悟空让猪八戒把三清圣像扔进粪坑,为什么三清没有反应? - 知乎",
+              "url": "https://www.zhihu.com/question/521697344/answer/3134092582?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "这点我觉得渤海小吏的说法有点道理。 孙悟空刚开始是没认出这是谁的，还得问猪八戒这是谁。"
+            }
+          ]
+        }
+      ],
+      "gap": "明万历二十年世德堂刊本《西游记》第四十四、四十五回影印本及校注本，见中国国家图书馆藏世德堂本或中华书局校注本。",
+      "reading": [
+        {
+          "title": "老版《西游记》里车迟国一战,为什么孙悟空会不认得三清雕像? - 知乎",
+          "url": "https://www.zhihu.com/question/483257090/answer/2109594758301722186?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "梳理三种解释路径，线索最完整"
+        },
+        {
+          "title": "《西游记》里,孙悟空让猪八戒把三清圣像扔进粪坑,为什么三清没有反应? - 知乎",
+          "url": "https://www.zhihu.com/question/521697344/answer/3134092582?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "从悟空动机切入，拆解装傻逻辑"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 9,
+      "title": "厌蠢症这个词为啥让我生理不适？",
+      "question_url": "https://www.zhihu.com/question/578797959?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "value",
+      "background": "“厌蠢症”自2023年起在社交平台走红，原指对他人缺乏常识、逻辑混乱的烦躁。近期有用户发问：这个词为何让人产生生理不适，讨论扩展到该词是合理情绪表达还是隐性傲慢。",
+      "focus": "争议核心：反感的是“拒绝接收信息、转嫁成本”的行为，还是“厌蠢”标签把人整体贬低为蠢的越界羞辱。",
+      "consensus": "双方都承认存在令人疲惫的无效沟通场景，也都认为不能把认知差、经验差直接等同于人格上的蠢。",
+      "sides": [
+        {
+          "label": "划界派",
+          "claim": "厌蠢针对的是拒绝接收信息、不看不听、把责任和思考成本转嫁别人的行为，这种疲惫真实合理；问题只在于网络把标签扩大化误伤了暂时不懂的人。",
+          "evidence": [
+            {
+              "title": "如何理解一些智力不高的人声称自己有厌蠢症? - 知乎",
+              "url": "https://www.zhihu.com/question/1893779090584106590/answer/2089921546370408743?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "我个人认为厌蠢有两种 一种是希望厌蠢能显得自己不蠢，自己优越，因为这个词近年比较火，所以有些人也开始标榜自己厌蠢。"
+            }
+          ]
+        },
+        {
+          "label": "反思派",
+          "claim": "厌蠢本质是知识诅咒、优越感投射和防御姿态，靠一个“蠢”字替代事实、责任与处置，把不匹配道德化等级化，是隐性傲慢。",
+          "evidence": [
+            {
+              "title": "社会上对「愚蠢」的容忍度越来越低了吗?你有「厌蠢症」吗? - 知乎",
+              "url": "https://www.zhihu.com/question/628786473/answer/3274068686?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "听说某些影视剧里的主角，其人物走向和行为，只有你想不到，没有ta做不到——可真是角色要头脑没头脑，前后剧情也是要逻辑没…"
+            },
+            {
+              "title": "「厌蠢症」的深层逻辑是什么? - 知乎",
+              "url": "https://www.zhihu.com/question/14659322032/answer/2058145314666713893?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "你以为你讨厌的是蠢人。其实你讨厌的是那种被现实反复打脸，却依然不更新认知的人。"
+            }
+          ]
+        }
+      ],
+      "gap": "2023年2月“打工仔小张”《如何坐高铁》系列视频及其评论区争议，可在B站或微博原帖核实。",
+      "reading": [
+        {
+          "title": "如何理解一些智力不高的人声称自己有厌蠢症? - 知乎",
+          "url": "https://www.zhihu.com/question/1893779090584106590/answer/2089921546370408743?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "用具体职业场景画出“不肯看”与“暂时不懂”的分界线"
+        },
+        {
+          "title": "「厌蠢症」的深层逻辑是什么? - 知乎",
+          "url": "https://www.zhihu.com/question/14659322032/answer/2058145314666713893?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "以攻防对辩拆解“厌蠢”替代追责与处置的逻辑漏洞"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 10,
+      "title": "极客湾预估 PC 版《GTA6》2K60 帧整机预算约 1.4 万元，你会为玩这款游戏升级整机吗？",
+      "question_url": "https://www.zhihu.com/question/2109080119901938864?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "《GTA6》主机版11月19日发售后四平台均锁30帧，极客湾据此推演PC版2K60帧需锐龙7 9700X加RTX 5070、整机约1.4万元，引发装机讨论。但PC版尚未官宣，该数字只是第三方预估。",
+      "focus": "争论的不是\"值不值1.4万\"，而是这个数字本身没有官方依据，且硬件正处于涨价高位，何时该动手缺一个锚点。",
+      "consensus": "PC版至今未官宣，1.4万只是极客湾基于主机测试的预估而非官方配置；主机版锁30帧瓶颈在CPU；当下内存显卡价格高企，普遍认为不必现在整机升级。",
+      "sides": [],
+      "gap": "Rockstar/Take-Two 官方 PC 版公告与配置需求表；可关注 Rockstar 官网、Steam 商店页及 Take-Two 季度财报电话会披露。",
+      "reading": [
+        {
+          "title": "极客湾预估 PC 版《GTA6》2K60 帧整机预算约 1.4 万元,你会为玩这款游戏升级整机吗? - 知乎",
+          "url": "https://www.zhihu.com/question/2109080119901938864/answer/2110016055846487383?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "把1.4万怎么算的、能省在哪讲得最透，还标出涨价风险"
+        },
+        {
+          "title": "极客湾预估 PC 版《GTA6》2K60 帧整机预算约 1.4 万元,你会为玩这款游戏升级整机吗? - 知乎",
+          "url": "https://www.zhihu.com/question/2109080119901938864/answer/2110121271832990158?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "给出按现有配置分档的处理建议，操作性强"
+        }
+      ],
+      "web_evidence": {
+        "query": "极客湾预估 PC 版 GTA6 2K60 帧整机预算约 1.4 万元 你会为… Rockstar/Take Two 官方 PC 版公告与配置需求表 可关注 R…",
+        "checked_at": "2026-11-29 05:39",
+        "status": "skipped"
+      }
+    }
+  ]
+}
