@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29 05:41",
-  "archive_files": 7,
-  "tracked_days": 9,
+  "generated_at": "2026-11-30 05:41",
+  "archive_files": 8,
+  "tracked_days": 10,
   "missing_dates": [
     "2026-11-22",
     "2026-11-23"
@@ -93,30 +93,92 @@
       "question_url": "https://www.zhihu.com/question/2108601916930225865",
       "related_past": [
         {
-          "title": "黄仁勋的激荡11日 - 知乎",
-          "url": "https://zhuanlan.zhihu.com/p/2110038810226581506?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "title": "黄仁勋回到了忠诚的英伟达 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2110498294396883791?utm_medium=openapi_platform&utm_source=b38f6831b176",
           "question_id": "",
-          "edit_time": 1795901495,
+          "edit_time": 1795962066,
           "edit_date": "2026-11-29"
         },
         {
-          "title": "马斯克惺惺相惜黄仁勋 - 知乎",
-          "url": "https://zhuanlan.zhihu.com/p/2109650705141310347?utm_medium=openapi_platform&utm_source=b38f6831b176",
-          "question_id": "",
-          "edit_time": 1795759973,
-          "edit_date": "2026-11-27"
+          "title": "英伟达董事会恢复黄仁勋总裁、CEO 及董事会成员职务,哪些信息值得关注? - 知乎",
+          "url": "https://www.zhihu.com/question/2108319735347504730/answer/2108337146775991120?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "question_id": "2108319735347504730",
+          "edit_time": 1795921248,
+          "edit_date": "2026-11-29"
         },
         {
-          "title": "黄仁勋将于12月3日出席美国参议院听证会,证人名单上只有他一人,如何解读? - 知乎",
-          "url": "https://www.zhihu.com/question/2108493193511711381/answer/2109553958033408167?utm_medium=openapi_platform&utm_source=b38f6831b176",
-          "question_id": "2108493193511711381",
-          "edit_time": 1795736857,
-          "edit_date": "2026-11-27"
+          "title": "黄仁勋重新出任英伟达 CEO,如何看待黄仁勋回归对英伟达后续发展的影响? - 知乎",
+          "url": "https://www.zhihu.com/question/2108320246968983689/answer/2110286188351432070?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "question_id": "2108320246968983689",
+          "edit_time": 1795911434,
+          "edit_date": "2026-11-29"
         }
       ]
     }
   ],
   "archives": [
+    {
+      "date": "2026-11-30",
+      "date_label": "11月30日",
+      "item_count": 10,
+      "status_counts": {
+        "dispute": 4,
+        "consensus": 1,
+        "verify": 5
+      },
+      "items": [
+        {
+          "title": "大众汽车与工会薪资谈判仅持续2小时就宣告失败的根本原因是什么？",
+          "status": "verify",
+          "url": "https://www.zhihu.com/question/2110074920109720252?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "如何评价刚播出的俄剧《斯大林》？",
+          "status": "verify",
+          "url": "https://www.zhihu.com/question/2109645263338054421?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "肯德基为什么总想下架吮指原味鸡？",
+          "status": "dispute",
+          "url": "https://www.zhihu.com/question/40153529?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "你是从什么开始卸载抖音的？",
+          "status": "consensus",
+          "url": "https://www.zhihu.com/question/2109443817707418875?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "如何评价乌克兰军队为孕妇设计专用作战服，并称「方便其迅速躲避无人机」？",
+          "status": "verify",
+          "url": "https://www.zhihu.com/question/2110347863482017020?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "2627赛季英超第12轮，阿森纳 2:2 曼城，如何评价这场比赛？",
+          "status": "dispute",
+          "url": "https://www.zhihu.com/question/2110531655135924385?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "国内影视行业持续面临「影视寒冬」，主要原因是什么？",
+          "status": "dispute",
+          "url": "https://www.zhihu.com/question/2087908973966116312?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "韦东奕因攻克百年难题，荣获2025年度北京市杰出青年中关村奖，其相关数学研究成果含金量有多高？",
+          "status": "verify",
+          "url": "https://www.zhihu.com/question/2107896674739810680?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "为什么可复用火箭领域几乎只有中美在进取？",
+          "status": "dispute",
+          "url": "https://www.zhihu.com/question/2107099854426187463?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "马斯克喊话拿稳SpaceX股票，称SpaceX市值有望达到全球经济100万倍，如何看待这个天文估值？",
+          "status": "verify",
+          "url": "https://www.zhihu.com/question/2110101769749636540?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "date_label": "11月29日",

@@ -1,0 +1,373 @@
+{
+  "date": "2026-11-30",
+  "source": "live",
+  "archived_at": "2026-11-30 05:41",
+  "items": [
+    {
+      "rank": 1,
+      "title": "大众汽车与工会薪资谈判仅持续2小时就宣告失败的根本原因是什么？",
+      "question_url": "https://www.zhihu.com/question/2110074920109720252?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "2026年11月24日，大众在埃姆登与德国金属工业工会（IG Metall）进行首轮薪资谈判，仅两小时便告破裂，场外约4500名工人抬黑色棺材示威。双方定于12月15日进行下一轮谈判，从2027年1月1日起工会可发起警告性罢工。",
+      "focus": "两小时破裂是结果而非原因：真正值得回答的是，2024年已达成重组妥协后，大众为何再度要求员工承担削减。",
+      "consensus": "双方分歧在于薪资冻结、削减福利和调整35小时工作制；大众以利润率下滑、电动化转型为由压成本，工会则以2024年裁员3.5万换来的保障被推翻为由拒绝让步。",
+      "sides": [],
+      "gap": "大众2026年第三季度财报及11月19日提交工会的成本削减方案原文，见大众集团投资者关系页面与路透社报道。",
+      "reading": [
+        {
+          "title": "大众拟全球裁员 10 万冻薪引发工人抬棺抗议,这场劳资博弈存在双赢可能吗? - 知乎",
+          "url": "https://www.zhihu.com/question/2108972772307244545/answer/2109266175595173334?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "梳理2024年协议与本次谈判的因果关系"
+        },
+        {
+          "title": "德国大众汽车负责人与工会会谈未取得进展,双方都在哪些方面有了分歧? - 知乎",
+          "url": "https://www.zhihu.com/question/6135246760/answer/49462235117?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "完整呈现双方诉求清单与破裂节点"
+        }
+      ],
+      "web_evidence": {
+        "query": "大众汽车与工会薪资谈判仅持续2小时就宣告失败的根本原因是什么 大众2026年第三季度财报及11月19日提交工会的成本削减方案原文 见大众集团投资者关系页面与路…",
+        "checked_at": "2026-11-30 05:36",
+        "status": "skipped"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "如何评价刚播出的俄剧《斯大林》？",
+      "question_url": "https://www.zhihu.com/question/2109645263338054421?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "俄导演博尔特科执导的六集剧《斯大林》2026年11月27日在KION上线前三集，12月4日放后三集，12月6日REN TV电视首播，讲述1945至1953年的斯大林。",
+      "focus": "剧未播完，评价卡在正片内容与创作立场证据上，现有讨论多为预告和主创访谈的预判。",
+      "consensus": "剧集由博尔特科执导，剧情跨1945至1953年，11月底至12月初分批上线；预告与访谈显示其试图呈现矛盾的斯大林，且未播前无可引用评分。",
+      "sides": [],
+      "gap": "KION与REN TV全部六集正片、俄媒《消息报》完整访谈及该剧在俄社交平台的首播后评论样本。",
+      "reading": [
+        {
+          "title": "如何评价弗拉基米尔博尔特科的新剧《斯大林》?先别急着下结论,从预告看三个创作选择【文末附预告片】 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2106893150052787714?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "提醒正片未播完，梳理三个创作选择，避免提前定论。"
+        },
+        {
+          "title": "如何评价刚播出的俄剧《斯大林》? - 知乎",
+          "url": "https://www.zhihu.com/question/2109645263338054421/answer/2109937666380899983?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "点出历史魔改与借古喻今争议，附具体例证。"
+        }
+      ],
+      "web_evidence": {
+        "query": "如何评价刚播出的俄剧 斯大林 KION与REN TV全部六集正片 俄媒 消息报 完整访谈及该剧在俄社交平台的首播后评论样本",
+        "checked_at": "2026-11-30 05:36",
+        "status": "skipped"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "肯德基为什么总想下架吮指原味鸡？",
+      "question_url": "https://www.zhihu.com/question/40153529?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "inference",
+      "background": "近期有科普博主称肯德基运营思路是「消费者觉得什么好吃就下架什么」，话题冲上热搜。吮指原味鸡因需单独高压锅、出餐慢、成本高，多次被传将被替换或下架，但始终未获官方说明。",
+      "focus": "「想下架」到底是因为产品效率低、利润薄，还是品牌借稀缺制造话题的营销套路？",
+      "consensus": "站内都承认：吮指原味鸡制作费工、成本高，近年多次传出下架传闻，且并未真正从菜单消失。",
+      "sides": [
+        {
+          "label": "成本效率派",
+          "claim": "原味鸡腌制久、需单独高压锅现炸、保温差、出餐慢，是快餐效率的敌人，拉低单店利润与SKU效率，所以品牌想用更好算账的产品替代它。",
+          "evidence": [
+            {
+              "title": "为什么我爱吃的东西,肯德基总是要下架? - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2039020089941471682?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "“时代抛弃你的时候，从来不问你的感受。” 多少人是从“肯德基下架了我爱吃的东西”，才开始懂了这句话？"
+            },
+            {
+              "title": "为什么肯德基总把好吃的下架? - 知乎",
+              "url": "https://www.zhihu.com/question/466307550/answer/2795096480?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "因为好吃的不赚钱，肯德基现在甚至想把吮指原味鸡下架"
+            }
+          ]
+        },
+        {
+          "label": "营销套路派",
+          "claim": "下架传闻是欲擒故纵：短线产品KPI是话题不是复购，限时消失能激活渴望、免费换传播，原味鸡被反复拿来试探反应。",
+          "evidence": [
+            {
+              "title": "肯德基下架的,是我们的童年记忆 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2062334387232969228?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "你发现没有，肯德基就像一个永远在跟你玩捉迷藏的渣男，你爱吃什么，他就偏要把什么拿走。"
+            }
+          ]
+        }
+      ],
+      "gap": "百胜中国历年财报及业绩会上对吮指原味鸡销量、成本占比与菜单规划的官方口径，可查百胜中国投资者关系页面披露的季报与电话会记录。",
+      "reading": [
+        {
+          "title": "肯德基下架的,是我们的童年记忆 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2062334387232969228?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "拆解成本表、利润表与限时回归的营销日历逻辑"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 4,
+      "title": "你是从什么开始卸载抖音的？",
+      "question_url": "https://www.zhihu.com/question/2109443817707418875?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "consensus",
+      "claim_type": "",
+      "background": "这是一道知乎提问，用户分享各自卸载抖音的时间与原因，回答集中在信息成瘾、内容疲劳、平台控制权、信息茧房等个人体验。另有资料提到卸载后时间流向红果短剧等替代品，以及抖音曾因热榜话题起诉知乎。",
+      "focus": "大家卸载抖音的理由高度趋同，但「卸载是否真能找回时间」缺乏统一口径的验证。",
+      "consensus": "站内回答基本不否认抖音存在推荐精准、易沉迷、内容同质化等问题；卸载动机多为个人自控、内容疲劳或平台控制权争议，未见成型的对立两派。",
+      "sides": [],
+      "gap": "卸载后使用时长与去向的量化追踪，可查QuestMobile相关报告及抖音官方用户时长披露；另可核抖音诉知乎名誉权案（2021年北京互联网法院）裁判结果。",
+      "reading": [
+        {
+          "title": "你是从什么开始卸载抖音的? - 知乎",
+          "url": "https://www.zhihu.com/question/2109443817707418875/answer/2109452786857424498?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "给出红果等替代App的日活与时长数据，直接回应「卸载后时间…"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 5,
+      "title": "如何评价乌克兰军队为孕妇设计专用作战服，并称「方便其迅速躲避无人机」？",
+      "question_url": "https://www.zhihu.com/question/2110347863482017020?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "暂无解读。",
+      "focus": "暂无聚焦问题。",
+      "consensus": "",
+      "sides": [],
+      "gap": "暂无可补的拼图。",
+      "reading": [],
+      "web_evidence": null
+    },
+    {
+      "rank": 6,
+      "title": "2627赛季英超第12轮，阿森纳 2:2 曼城，如何评价这场比赛？",
+      "question_url": "https://www.zhihu.com/question/2110531655135924385?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "fact",
+      "background": "2026年11月30日英超第12轮，阿森纳主场两度落后两度扳平，2:2战平曼城。廷贝尔第83分钟角球破门经VAR认定有效，补时阶段哲凯赖什禁区内手球未判点球，另有多库两次被拉头发未获处罚，三处判罚成为赛后焦点。",
+      "focus": "补时哲凯赖什手球该不该判点、廷贝尔进球是否手球或干扰门将，VAR的认定标准是否站得住。",
+      "consensus": "双方都不否认比赛多次出现手球和拉头发的争议画面，VAR多次介入且均未改变判罚；阿森纳两度落后扳平、哈兰德与哈弗茨各入一球也无异议。",
+      "sides": [
+        {
+          "label": "曼城吃亏派",
+          "claim": "哲凯赖什手臂张开挡住必进球，属明显点球，VAR称手臂自然位置是荒谬解释；廷贝尔进球前手球及冲撞门将也应被吹掉。",
+          "evidence": [
+            {
+              "title": "英超第十二轮焦点战 阿森纳vs曼城全解析 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2110390441933919997?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "很多人都觉得阿森纳领先曼城六分，并且曼城近四轮只拿了一分，直觉都觉得阿森纳稳了，我把25家机构的指数都拉出来算了一遍（…"
+            }
+          ]
+        },
+        {
+          "label": "阿森纳获利但可辩解派",
+          "claim": "哲凯赖什手臂收在身侧属自然位置，廷贝尔是用髋部进球且刻意收手，阿森纳这次确实得利，但此前也常吃亏，判罚整体可接受。",
+          "evidence": [
+            {
+              "title": "2627赛季英超第12轮,阿森纳 2:2 曼城,如何评价这场比赛? - 知乎",
+              "url": "https://www.zhihu.com/question/2110531655135924385/answer/2110564717076935730?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "实话说，这场比赛我厂获利了。无论是第二个进球、还是吉马良斯拉头发亦或是道曼踩踏都算是获利了。"
+            }
+          ]
+        }
+      ],
+      "gap": "英超官方赛后发布的判罚说明及主裁与VAR通话完整记录，出处为英超官方比赛中心（Premier League Match Centre）赛后公告。",
+      "reading": [
+        {
+          "title": "阿森纳2-2曼城全场数据:绝佳机会4-1,射正5-5 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2110564126292456150?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "当事人亲口还原手球与拉头发两个争议画面"
+        },
+        {
+          "title": "2627赛季英超第12轮,阿森纳 2:2 曼城,如何评价这场比赛? - 知乎",
+          "url": "https://www.zhihu.com/question/2110531655135924385/answer/2110562215543706654?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "汇总手球判罚与53个主场未判点纪录"
+        }
+      ],
+      "web_evidence": {
+        "query": "2627赛季英超第12轮 阿森纳 2 2 曼城 如何评价这场比赛 英超官方赛后发布的判罚说明及主裁与VAR通话完整记录 出处为英超官方比赛中心 Premier…",
+        "checked_at": "2026-11-30 05:37",
+        "status": "skipped"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "国内影视行业持续面临「影视寒冬」，主要原因是什么？",
+      "question_url": "https://www.zhihu.com/question/2087908973966116312?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "inference",
+      "background": "近年影视行业持续低迷，从业者与观察者围绕票房下滑、资本撤退、演员无戏可拍等现象，分歧集中在寒冬的根源上：是外部环境挤压，还是行业自身失血。",
+      "focus": "寒冬根源之争：主要怪外部娱乐形式分流与资本撤退，还是怪行业内部烂片、外行投机与圈子文化自毁？",
+      "consensus": "双方都不否认：热钱撤离、资本投入减少，影院与长剧的存量在收缩，行业处于低谷。",
+      "sides": [
+        {
+          "label": "外因派",
+          "claim": "主因是没钱进来，叠加短视频、短剧分流和观众习惯改变，行业是被外部环境和资本撤退拖冷的。",
+          "evidence": [
+            {
+              "title": "国内影视行业持续面临「影视寒冬」,主要原因是什么? - 知乎",
+              "url": "https://www.zhihu.com/question/2087908973966116312/answer/2110570065892480942?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "短剧和AI剧的冲击就不提了，我看很多人聊过了。 长时间的市场低迷，让有梦想、有眼光、懂剧情的编剧、制片、导演都没饭吃了…"
+            },
+            {
+              "title": "内娱的影视寒冬因何而寒?有回暖的可能吗? - 知乎",
+              "url": "https://www.zhihu.com/question/2066582430530778881/answer/2100238573802934872?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "无戏可演的影视演员，纷纷转行涌入直播间带货。现在行业选角也变了规矩，不再看演技适配度，优先看带货能力、流量变现实力。"
+            }
+          ]
+        },
+        {
+          "label": "内因派",
+          "claim": "主因是行业自毁：烂片糊弄观众、外行资方按流量和咖位选项目、圈子文化排斥内行，观众用脚投票。",
+          "evidence": [
+            {
+              "title": "为什么电影行业突然就变凉了? - 知乎",
+              "url": "https://www.zhihu.com/question/7491591019/answer/2105741824396731383?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "市场和成本的严重不对等，换句话说就是制作成本太高了。 没有好莱坞电影的国际市场，单凭国内市场的收入，600亿-300亿…"
+            },
+            {
+              "title": "内娱的影视寒冬因何而寒?有回暖的可能吗? - 知乎",
+              "url": "https://www.zhihu.com/question/2066582430530778881/answer/2100981650842824787?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "长剧从业近20年，以个人亲身经历来回答。 首先，寒冬其实是被虚火衬托的。"
+            }
+          ]
+        }
+      ],
+      "gap": "公开可核验的一手材料仍缺：中国电影2025—2026年度票房与观影人次统计、A股影视公司最新财报，可查灯塔专业版、拓普研究院及上市公司财报公告。",
+      "reading": [
+        {
+          "title": "国内影视行业持续面临「影视寒冬」,主要原因是什么? - 知乎",
+          "url": "https://www.zhihu.com/question/2087908973966116312/answer/2110570065892480942?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "从业者视角拆解资金撤离与行业积弊，逻辑完整"
+        },
+        {
+          "title": "内娱的影视寒冬因何而寒?有回暖的可能吗? - 知乎",
+          "url": "https://www.zhihu.com/question/2066582430530778881/answer/2100238573802934872?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "对比北美票房回暖，提供观影人群分流的参照系"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 8,
+      "title": "韦东奕因攻克百年难题，荣获2025年度北京市杰出青年中关村奖，其相关数学研究成果含金量有多高？",
+      "question_url": "https://www.zhihu.com/question/2107896674739810680?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "2025年度北京市科学技术奖于2026年11月20日颁出，北京大学韦东奕获杰出青年中关村奖，提名人为文兰、王诗宬两位院士。其获奖依据为与合作者解决管道泊肃叶流大雷诺数线性稳定性问题，该问题源自1883年雷诺实验。",
+      "focus": "韦东奕获奖成果的真实分量与归属：他解决的是哪一层问题、是否真属“百年难题”、团队贡献如何划分。",
+      "consensus": "站内基本一致认为成果真实且分量重：解决管道泊肃叶流大雷诺数线性稳定性问题，成果发表于CPAM等顶刊，并获国家自然科学奖二等奖、北京市杰出青年中关村奖两项认可。",
+      "sides": [],
+      "gap": "获奖成果依托的原始论文（韦东奕、章志飞、陈琦，管道泊肃叶流线性稳定性论文，CPAM，2022年正式发表）及北京市科委2025年度杰出青年中关村奖获奖名单与提名意见原文，可在期刊官网与北京市科委官网检…",
+      "reading": [
+        {
+          "title": "韦东奕因攻克百年难题,荣获2025年度北京市杰出青年中关村奖,其相关数学研究成果含金量有多高? - 知乎",
+          "url": "https://www.zhihu.com/question/2107896674739810680/answer/2108842715559609404?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "逐条拆解难题的技术难点与证明思路，最贴合“含金量”追问"
+        },
+        {
+          "title": "韦东奕因攻克百年难题,荣获2025年度北京市杰出青年中关村奖,其相关数学研究成果含金量有多高? - 知乎",
+          "url": "https://www.zhihu.com/question/2107896674739810680/answer/2110325292602484478?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "从奖项位阶与舆论视角切入，解释争议为何偏离数学本身"
+        }
+      ],
+      "web_evidence": {
+        "query": "韦东奕因攻克百年难题 荣获2025年度北京市杰出青年中关村奖 其相关数学研究… 获奖成果依托的原始论文 韦东奕 章志飞 陈琦 管道泊肃叶流线性稳定性论文 CP…",
+        "checked_at": "2026-11-30 05:38",
+        "status": "skipped"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "为什么可复用火箭领域几乎只有中美在进取？",
+      "question_url": "https://www.zhihu.com/question/2107099854426187463?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "inference",
+      "background": "2026年11月，朱雀三号、长征十号乙先后完成回收，中国成为继美国后第二个掌握轨道级一子级回收的经济体，但复飞次数仍远落后于SpaceX。",
+      "focus": "中美之外无人进取，是技术差距、经济账算不过来，还是根本没需求？",
+      "consensus": "欧洲、日本、印度在复用技术上并非毫无技术储备，差距主要在年发射需求和商业闭环。",
+      "sides": [
+        {
+          "label": "需求门槛派",
+          "claim": "复用的关键变量是年发射需求，把50次门槛拆成研发投入除以（单发价格减翻修成本）后，欧洲年发射仅7次，除法根本不成立。",
+          "evidence": [
+            {
+              "title": "为什么可复用火箭领域几乎只有中美在进取? - 知乎",
+              "url": "https://www.zhihu.com/question/2107099854426187463/answer/2107112663906006221?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "我总结没有需求。我发表一个暴论，就是可复用火箭在目前技术条件下需要每年发射50次以上的需求，不是说每年发射50发一款可…"
+            },
+            {
+              "title": "9台发动机全拆,试车点火成功,朱雀三号回收半年了,为何还不复飞 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2107550282557268250?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "所以，朱雀三号首次回收之后，必须要对发动机进行拆解，逐台检查、维修，再重新装配进行地面试车。"
+            }
+          ]
+        },
+        {
+          "label": "技术生态派",
+          "claim": "差距不在需求而在工程迭代速度与产业生态，蓝色起源起步早却十年三飞，SpaceX靠高频试错锤炼出队伍，这才是分水岭。",
+          "evidence": [
+            {
+              "title": "为什么可复用火箭领域几乎只有中美在进取? - 知乎",
+              "url": "https://www.zhihu.com/question/2107099854426187463/answer/2108980731976347759?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "截至 2026 年 11 月 12 日，猎鹰 9 用复飞过的助推器执行了 619 次入轨任务。"
+            },
+            {
+              "title": "马斯克成功实现回收上面级火箭,这有何影响,中美的航空技术还有多大差距? - 知乎",
+              "url": "https://www.zhihu.com/question/2105205694400034646/answer/2105320798122665131?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "根本差距不在某一项技术上，但无奈可回收火箭是个基础门槛。 太空开发，是继大航海时代之后，打开“大航天时代”大门的钥匙—…"
+            }
+          ]
+        }
+      ],
+      "gap": "OECD《2026年太空经济一览》及ESA、Arianespace近年的研发投入与单发价格披露文件，用于核验临界发数公式中参数的真实口径。",
+      "reading": [
+        {
+          "title": "为什么可复用火箭领域几乎只有中美在进取? - 知乎",
+          "url": "https://www.zhihu.com/question/2107099854426187463/answer/2107112663906006221?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "唯一给出量化门槛推导的答主，并提供欧洲可核验口径"
+        },
+        {
+          "title": "为什么可复用火箭领域几乎只有中美在进取? - 知乎",
+          "url": "https://www.zhihu.com/question/2107099854426187463/answer/2108980731976347759?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "从蓝色起源和ULA案例反证技术与组织迭代差异"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 10,
+      "title": "马斯克喊话拿稳SpaceX股票，称SpaceX市值有望达到全球经济100万倍，如何看待这个天文估值？",
+      "question_url": "https://www.zhihu.com/question/2110101769749636540?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "马斯克在社交平台预测SpaceX未来市值可达当前全球经济规模的约100万倍，并喊话投资者拿稳股票；此前他也有超1000万亿美元等类似表态，被质疑为无法兑现的口头愿景。",
+      "focus": "这个百万倍全球经济的说法是对未来估值的严肃预测，还是条件极端、无法证伪的文字游戏？",
+      "consensus": "站内普遍认同该数字远超现实经济量级，按市盈率折算需利润达到全球GDP的万倍级，属于夸张愿景而非可操作的估值结论。",
+      "sides": [],
+      "gap": "SpaceX最新一轮融资或IPO文件中的官方估值、营收与利润数据，见公司公告或SEC披露文件。",
+      "reading": [
+        {
+          "title": "马斯克喊话拿稳SpaceX股票,称SpaceX市值有望达到全球经济100万倍,如何看待这个天文估值? - 知乎",
+          "url": "https://www.zhihu.com/question/2110101769749636540/answer/2110281226464642897?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "把夸张数字还原为有前提的物理愿景，最能理清争议性质"
+        },
+        {
+          "title": "马斯克豪言 SpaceX 估值将超1000万亿美元,遭拉表打脸;传腾讯字节加速个人智能体研发;四部门拟禁止汽车采用全隐藏式门把手|极客早知道 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2092542638138434506?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "记录了被拉表打脸的具体推算过程，可核对数字口径"
+        }
+      ],
+      "web_evidence": {
+        "query": "马斯克喊话拿稳SpaceX股票 称SpaceX市值有望达到全球经济100万倍… SpaceX最新一轮融资或IPO文件中的官方估值 营收与利润数据 见公司公告或…",
+        "checked_at": "2026-11-30 05:39",
+        "status": "skipped"
+      }
+    }
+  ]
+}
