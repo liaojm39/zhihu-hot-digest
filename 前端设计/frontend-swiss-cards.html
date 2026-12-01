@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<title>热榜深潜简报 · 瑞士风格卡片预览</title>
+<style>
+:root{
+  --paper:#fff;--ink:#131821;
+  --muted:#51596b;--line:#c4cbd7;--display:Impact,Haettenschweiler,"Arial Black","PingFang SC","Microsoft YaHei",sans-serif;
+  --body:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;
+  --ease:cubic-bezier(.22,.79,.18,1);
+}
+:root,[data-state="dispute"]{
+  --accent:#c32237;--accent-ink:#98172a;--on-accent:#fff;--hero-muted:#ffebee;--hero-line:#f3a7b2;
+  --surface:#fff3f4;--card-tint:#ffd6dd;--card-light:#ffe8eb;--card-rule:#e8a8b2;
+}
+:root[data-palette="consensus"],[data-state="consensus"]{
+  --accent:#173bd7;--accent-ink:#102a9f;--on-accent:#fff;--hero-muted:#edf2ff;--hero-line:#a7b8fc;
+  --surface:#edf1ff;--card-tint:#c7d7ff;--card-light:#e1eaff;--card-rule:#a9b9ea;
+}
+:root[data-palette="verify"],[data-state="verify"]{
+  --accent:#ffcd26;--accent-ink:#654400;--on-accent:#241900;--hero-muted:#3e2e06;--hero-line:#8b6700;
+  --surface:#fff7dd;--card-tint:#ffe59d;--card-light:#fff1c0;--card-rule:#d2ad57;
+}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.55 var(--body)}
+body:has(dialog[open]){overflow:hidden}
+h1,h2,h3,p,ul,ol,dd,dl{margin:0}
+button,input{font:inherit}
+button{cursor:pointer}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--accent-ink);outline-offset:4px}
+.hero :focus-visible,.dialog-head :focus-visible{outline-color:var(--on-accent)}
+::selection{background:var(--card-tint);color:var(--ink)}
+[hidden]{display:none!important}
+.shell{width:min(100% - 80px,1336px);margin-inline:auto}
+.masthead{background:var(--surface);border-bottom:1px solid var(--card-rule)}
+.mast-row{min-height:72px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.wordmark{display:inline-flex;align-items:center;gap:9px;min-height:44px;font-weight:850;text-decoration:none;white-space:nowrap}
+.mark{width:30px;height:30px;display:grid;place-items:center;background:var(--accent);color:var(--on-accent);font-weight:800}
+.mast-nav{display:flex;gap:clamp(16px,3vw,38px);align-items:stretch}
+.mast-nav a{display:grid;place-items:center;min-height:44px;color:var(--muted);font-size:.875rem;font-weight:750;text-decoration:none;white-space:nowrap}
+.mast-nav a:hover,.mast-nav a[aria-current]{color:var(--accent-ink);text-decoration:underline}
+.hero{background:var(--accent);color:var(--on-accent)}
+.hero .shell{padding-block:24px 24px}
+.edition,.hero-foot{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.edition{font-weight:700;font-size:.8125rem;padding-bottom:13px;border-bottom:1px solid var(--hero-line)}
+.edition time{font-variant-numeric:tabular-nums}
+.hero-grid{min-height:483px;display:grid;grid-template-columns:minmax(0,1.14fr) minmax(0,1fr);gap:clamp(16px,3vw,42px);align-items:center}
+.copy{min-width:0;padding-block:34px}
+.story-meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:.8125rem;font-weight:750}
+.state-label{display:inline-block;padding:3px 8px;border:1px solid currentColor;font-size:.75rem;font-weight:800}
+.copy h1{font-family:var(--display);font-size:clamp(3.4rem,6.1vw,6.1rem);font-weight:900;line-height:1.07;letter-spacing:-.04em;margin:14px 0 18px;-webkit-text-stroke:.018em currentColor}
+.copy h1 span{display:block}
+.reveal{overflow:hidden}
+.copy .deck{color:var(--hero-muted);max-width:37em;font-size:clamp(.9375rem,1.25vw,1.125rem)}
+.primary,.close-reading{display:inline-flex;align-items:center;justify-content:center;gap:15px;min-height:46px;padding:8px 16px;border:1px solid transparent;background:var(--paper);color:var(--accent-ink);font-weight:850;text-decoration:none}
+.primary{margin-top:23px}
+.primary:hover,.close-reading:hover{background:var(--card-light)}
+.arrow{display:inline-block;position:relative;width:18px;height:12px;flex:0 0 18px}
+.arrow::before{content:"";position:absolute;top:5px;left:0;right:0;border-top:1.6px solid}
+.arrow::after{content:"";position:absolute;right:0;top:2px;width:7px;height:7px;border-top:1.6px solid;border-right:1.6px solid;transform:rotate(45deg)}
+.arrow.back{transform:rotate(180deg)}
+.deck-slot{min-width:0;position:relative;padding-block:20px}
+.stage{--card-w:220px;--card-h:282px;position:relative;height:365px;perspective:1150px;perspective-origin:50% 50%;isolation:isolate;overflow:clip;touch-action:pan-y;user-select:none;cursor:grab}
+.stage.is-dragging{cursor:grabbing}
+.stage::after{content:"";position:absolute;z-index:-1;inset:auto 0 38px;height:1px;background:var(--hero-line)}
+.shelf{position:absolute;inset:0}
+.card{position:absolute;top:calc(50% - var(--card-h) / 2);left:calc(50% - var(--card-w) / 2);width:var(--card-w);height:var(--card-h);padding:0;border:0;background:transparent;color:var(--accent-ink);text-align:left;perspective:850px;transform-style:preserve-3d}
+.card-face{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;gap:7px;padding:14px 16px;background:var(--card-tint);border:1px solid var(--card-rule);border-radius:4px;pointer-events:none}
+.card[aria-current="true"] .card-face{transform-style:preserve-3d;transform:rotateY(var(--tilt-y,0deg)) rotateX(var(--tilt-x,0deg));transition:transform 170ms ease-out}
+.card-face > span{transform:translateZ(0);transition:transform 190ms var(--ease)}
+.card[data-tilted] .card-kicker{transform:translateZ(23px)}
+.card[data-tilted] .card-rank{transform:translateZ(58px)}
+.card[data-tilted] .card-caption{transform:translateZ(31px)}
+.card:nth-child(even) .card-face{background:var(--card-light)}
+.card[aria-current="true"] .card-face{background:var(--paper);border-color:var(--paper);box-shadow:0 20px 32px -20px #131821a8}
+.card-kicker,.card-caption{display:flex;align-items:center;justify-content:space-between;gap:5px;font-size:.72rem;font-weight:850}
+.card-topic{font:900 clamp(1.1rem,2vw,1.45rem)/1 var(--display);letter-spacing:-.02em}
+.card-rank{font:400 clamp(5rem,9vw,8rem)/.82 var(--display);letter-spacing:-.045em;padding-bottom:4px;align-self:flex-start}
+.card-caption{border-top:1px solid var(--card-rule);padding-top:8px;font-size:.875rem;line-height:1.3}
+.controls{display:flex;align-items:center;justify-content:center;gap:17px;padding-top:8px}
+.direction{display:grid;place-items:center;width:46px;height:44px;border:1px solid var(--hero-line);background:transparent;color:var(--on-accent)}
+.direction:hover{background:var(--paper);color:var(--accent-ink)}
+.position{min-width:6ch;text-align:center;font:400 1.55rem/1 var(--display);font-variant-numeric:tabular-nums}
+.hero-foot{border-top:1px solid var(--hero-line);padding-top:12px;font-size:.8125rem;font-weight:650;color:var(--hero-muted)}
+.hero-foot a{display:inline-flex;align-items:center;min-height:44px;gap:13px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.directory{padding:38px 0 60px}
+.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px 16px;flex-wrap:wrap}
+.section-head h2,.archive h2,.sources h2{font:900 clamp(2.2rem,4.9vw,4rem)/1.1 var(--display);letter-spacing:-.04em;color:var(--accent-ink)}
+.directory-count{font-size:.875rem;font-weight:750;color:var(--muted)}
+.digest-grid,.archive-list{list-style:none;padding:0;display:grid;gap:1px;margin-top:18px;border:1px solid var(--line);background:var(--line)}
+.digest-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.digest-card{display:flex;flex-direction:column;align-items:stretch;gap:13px;width:100%;height:100%;min-height:224px;padding:15px 16px 13px;border:0;border-top:4px solid var(--accent);background:var(--surface);color:var(--accent-ink);text-align:left}
+.digest-card:hover{background:var(--card-light)}
+.digest-card[aria-current="true"]{background:var(--accent);color:var(--on-accent)}
+.digest-card:focus-visible,.archive-card:focus-visible{outline-offset:-5px}
+.digest-card[aria-current="true"]:focus-visible{outline-color:var(--on-accent)}
+.digest-meta,.digest-action{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.digest-rank{font:400 2.1rem/1 var(--display)}
+.digest-title{font-size:1.03rem;font-weight:850;line-height:1.44;overflow-wrap:anywhere}
+.digest-action{margin-top:auto;padding-top:8px;border-top:1px solid currentColor;font-size:.8125rem;font-weight:750}
+.archive,.sources{border-top:2px solid var(--accent);padding-block:32px 45px}
+.archive-list{grid-template-columns:repeat(4,minmax(0,1fr))}
+.archive-card{display:flex;flex-direction:column;gap:13px;min-height:147px;height:100%;padding:14px 16px;background:var(--paper);color:var(--accent-ink);text-decoration:none;font-weight:750}
+.archive-card:hover,.archive-card.this-issue{background:var(--surface)}
+.archive-date{font:400 2.25rem/1 var(--display);letter-spacing:-.02em}
+.archive-breakdown{display:flex;flex-wrap:wrap;gap:4px 7px;color:var(--muted);font-size:.75rem}
+.archive-breakdown span{color:var(--accent-ink)}
+.archive-card .digest-action{border-color:var(--card-rule)}
+.sources p{max-width:55ch;margin:14px 0}
+.footer{background:var(--surface);padding-block:24px;font-size:.8125rem;color:var(--accent-ink)}
+dialog{position:fixed;inset:0;max-width:none;max-height:none;margin:0;width:100%;height:100%;border:0;padding:0;overflow-y:auto;overscroll-behavior:contain;background:#fff;color:var(--ink)}
+dialog::backdrop{background:transparent}
+.dialog-head{background:var(--accent);color:var(--on-accent);padding:20px 0 35px}
+.dialog-head h2{font:900 clamp(2.3rem,5.7vw,5.4rem)/1.15 var(--display);letter-spacing:-.035em;max-width:21ch;overflow-wrap:anywhere;margin:13px 0 0;-webkit-text-stroke:.012em currentColor}
+.dialog-head .story-meta{margin-top:28px}
+.close-reading{min-height:44px}
+.article{padding-block:27px 58px;max-width:900px}
+.article h3{font-size:1.36rem;line-height:1.3;margin-bottom:8px}
+.article p{max-width:65ch}
+.article section{margin-top:28px}
+.article-link,.article li a{display:inline-flex;align-items:center;min-height:44px;color:var(--accent-ink);font-weight:750}
+.article .verdict{background:var(--surface);padding:18px 21px}
+.sides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+.side-panel{padding:15px 17px;border:1px solid var(--line)}
+.side-panel h4{margin:0 0 7px;font-size:1.06rem}
+.article ul{padding-left:1.1em}
+.article blockquote{margin:1px 0 8px;color:var(--muted);font-size:.875rem}
+@media(max-width:990px){
+  .shell{width:calc(100% - 48px)}
+  .stage{--card-w:192px;--card-h:251px;height:320px}
+  .hero-grid{min-height:421px}
+  .digest-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:680px){
+  .shell{width:calc(100% - 32px)}
+  .mast-row{min-height:62px;gap:8px}
+  .mast-nav{gap:11px}
+  .mast-nav a{font-size:.75rem}
+  .wordmark{font-size:.875rem;gap:6px}
+  .mark{width:26px;height:26px}
+  .hero .shell{padding-block:14px 12px}
+  .edition{padding-bottom:10px;font-size:.75rem}
+  .hero-grid{display:flex;flex-direction:column;align-items:stretch;gap:0;min-height:0}
+  .copy{padding-block:18px 0}
+  .copy h1{font-size:clamp(2.85rem,11.3vw,4.5rem);margin:10px 0 11px;line-height:1.07}
+  .copy .deck{font-size:.875rem;line-height:1.43}
+  .primary{margin-top:13px;min-height:44px;font-size:.875rem}
+  .deck-slot{padding-block:13px 10px}
+  .stage{--card-w:146px;--card-h:180px;height:211px}
+  .stage::after{bottom:13px}
+  .card-face{padding:9px 11px}
+  .card-topic{font-size:1rem}
+  .card-rank{font-size:4.35rem}
+  .card-caption{padding-top:5px;font-size:.75rem}
+  .controls{padding-top:4px;gap:14px}
+  .hero-foot{font-size:.73rem;padding-top:3px}
+  .archive-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sides{grid-template-columns:minmax(0,1fr)}
+  .digest-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .digest-card{min-height:176px}
+}
+@media(max-width:460px){.digest-grid{grid-template-columns:minmax(0,1fr)}.digest-card{min-height:0}}
+@media(max-width:350px){.mast-nav{gap:7px}.mast-nav a{font-size:.7rem}.stage{--card-w:128px}}
+@media(prefers-reduced-motion:reduce){.card[aria-current="true"] .card-face,.card-face > span{transition:none}}
+</style>
+</head>
+<body>
+<header class="masthead" id="top">
+  <div class="shell mast-row">
+    <a href="#top" class="wordmark"><span class="mark" aria-hidden="true">深</span>热榜深潜简报</a>
+    <nav class="mast-nav" aria-label="主导航">
+      <a href="#top" aria-current="location">简报</a><a href="#archive">合订本</a><a href="#sources">来源</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-label="热点卡片">
+    <div class="shell">
+      <div class="edition"><span>知乎热榜 · 归档预览</span><time datetime="2026-11-30">2026.11.30</time></div>
+      <div class="hero-grid">
+        <div class="copy">
+          <div class="story-meta"><span class="state-label" id="current-state"></span><span id="current-rank"></span></div>
+          <div class="reveal"><h1 id="headline"></h1></div>
+          <p class="deck" id="deck"></p>
+          <button type="button" id="open-story" class="primary">打开深读 <span class="arrow" aria-hidden="true"></span></button>
+        </div>
+        <div class="deck-slot" aria-label="切换热点卡片">
+          <div class="stage" id="stage"><div class="shelf" id="shelf"></div></div>
+          <div class="controls">
+            <button class="direction" id="previous" type="button" aria-label="上一张卡片"><span class="arrow back" aria-hidden="true"></span></button>
+            <span class="position" id="position" aria-hidden="true"></span>
+            <button class="direction" id="next" type="button" aria-label="下一张卡片"><span class="arrow" aria-hidden="true"></span></button>
+          </div>
+          <p class="sr-only" id="announcement" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="hero-foot"><span id="gesture-hint">拖动或用方向键换卡</span><a href="#directory">查看全部热点<span class="arrow" aria-hidden="true"></span></a></div>
+    </div>
+  </section>
+  <section id="directory" class="shell directory" aria-labelledby="directory-title">
+    <div class="section-head"><h2 id="directory-title">今日目录</h2><span class="directory-count" id="directory-count"></span></div>
+    <ul class="digest-grid" id="directory-cards"></ul>
+  </section>
+  <section id="archive" class="shell archive" aria-labelledby="archive-title">
+    <h2 id="archive-title">合订本</h2><ul id="archive-list" class="archive-list"></ul>
+  </section>
+  <section id="sources" class="shell sources" aria-labelledby="sources-title">
+    <h2 id="sources-title">来源与链接</h2>
+    <p>简报根据知乎热榜和站内回答整理。深读页保留知乎原问题、引用原文与待核实的证据。</p>
+    <a href="https://github.com/youcare7/zhihu-hot-digest">查看项目和归档</a>
+  </section>
+</main>
+<footer class="footer"><div class="shell">资料来自知乎开放平台与项目归档。AI 整理内容仅供参考。</div></footer>
+<dialog id="detail" aria-labelledby="detail-title">
+  <header class="dialog-head">
+    <div class="shell">
+      <button type="button" id="close-reading" class="close-reading"><span class="arrow back" aria-hidden="true"></span>返回卡片</button>
+      <div class="story-meta"><span class="state-label" id="detail-state"></span><span id="detail-rank"></span></div>
+      <h2 id="detail-title"></h2>
+    </div>
+  </header>
+  <div class="shell article" id="article"></div>
+</dialog>
+<script id="brief-data" type="application/json">{"stories": [{"rank": 1, "title": "大众汽车与工会薪资谈判仅持续2小时就宣告失败的根本原因是什么？", "question_url": "https://www.zhihu.com/question/2110074920109720252?utm_medium=openapi_platform&utm_source=b38f6831b176", "type": "verify", "claim_type": "", "background": "2026年11月24日，大众在埃姆登与德国金属工业工会（IG Metall）进行首轮薪资谈判，仅两小时便告破裂，场外约4500名工人抬黑色棺材示威。双方定于12月15日进行下一轮谈判，从2027年1月1日起工会可发起警告性罢工。", "focus": "两小时破裂是结果而非原因：真正值得回答的是，2024年已达成重组妥协后，大众为何再度要求员工承担削减。", "consensus": "双方分歧在于薪资冻结、削减福利和调整35小时工作制；大众以利润率下滑、电动化转型为由压成本，工会则以2024年裁员3.5万换来的保障被推翻为由拒绝让步。", "sides": [], "gap": "大众2026年第三季度财报及11月19日提交工会的成本削减方案原文，见大众集团投资者关系页面与路透社报道。", "reading": [{"title": "大众拟全球裁员 10 万冻薪引发工人抬棺抗议,这场劳资博弈存在双赢可能吗? - 知乎", "url": "https://www.zhihu.com/question/2108972772307244545/answer/2109266175595173334?utm_medium=openapi_platform&utm_source=b38f6831b176", "reason": "梳理2024年协议与本次谈判的因果关系"}, {"title": "德国大众汽车负责人与工会会谈未取得进展,双方都在哪些方面有了分歧? - 知乎", "url": "https://www.zhihu.com/question/6135246760/answer/49462235117?utm_medium=openapi_platform&utm_source=b38f6831b176", "reason": "完整呈现双方诉求清单与破裂节点"}], "web_evidence": {"query": "大众汽车与工会薪资谈判仅持续2小时就宣告失败的根本原因是什么 大众2026年第三季度财报及11月19日提交工会的成本削减方案原文 见大众集团投资者关系页面与路…", "checked_at": "2026-11-30 05:36", "status": "skipped"}, "label": "VW", "cover": "劳资谈判", "headline": ["大众谈判", "为何谈崩？"], "summary": "两小时内谈判破裂。焦点是重组协议之后，员工为何又面临削减。"}, {"rank": 2, "title": "如何评价刚播出的俄剧《斯大林》？", "question_url": "https://www.zhihu.com/question/2109645263338054421?utm_medium=openapi_platform&utm_source=b38f6831b176", "type": "verify", "claim_type": "", "background": "俄导演博尔特科执导的六集剧《斯大林》2026年11月27日在KION上线前三集，12月4日放后三集，12月6日REN TV电视首播，讲述1945至1953年的斯大林。", "focus": "剧未播完，评价卡在正片内容与创作立场证据上，现有讨论多为预告和主创访谈的预判。", "consensus": "剧集由博尔特科执导，剧情跨1945至1953年，11月底至12月初分批上线；预告与访谈显示其试图呈现矛盾的斯大林，且未播前无可引用评分。", "sides": [], "gap": "KION与REN TV全部六集正片、俄媒《消息报》完整访谈及该剧在俄社交平台的首播后评论样本。", "reading": [{"title": "如何评价弗拉基米尔博尔特科的新剧《斯大林》?先别急着下结论,从预告看三个创作选择【文末附预告片】 - 知乎", "url": "https://zhuanlan.zhihu.com/p/2106893150052787714?utm_medium=openapi_platform&utm_source=b38f6831b176", "reason": "提醒正片未播完，梳理三个创作选择，避免提前定论。"}, {"title": "如何评价刚播出的俄剧《斯大林》? - 知乎", "url": "https://www.zhihu.com/question/2109645263338054421/answer/2109937666380899983?utm_medium=openapi_platform&utm_source=b38f6831b176", "reason": "点出历史魔改与借古喻今争议，附具体例证。"}], "web_evidence": {"query": "如何评价刚播出的俄剧 斯大林 KION与REN TV全部六集正片 俄媒 消息报 完整访谈及该剧在俄社交平台的首播后评论样本", "checked_at": "2026-11-30 05:36", "status": "skipped"}, "label": "TV", "cover": "剧集评价", "headline": ["俄剧《斯大林》", "如何评价？"], "summary": "现有判断多来自预告和主创访谈，完整评价仍需对照正片。"}, {"rank": 3, "title": "肯德基为什么总想下架吮指原味鸡？", "question_url": "https://www.zhihu.com/question/40153529?utm_medium=openapi_platform&utm_source=b38f6831b176", "type": "dispute", "claim_type": "inference", "background": "近期有科普博主称肯德基运营思路是「消费者觉得什么好吃就下架什么」，话题冲上热搜。吮指原味鸡因需单独高压锅、出餐慢、成本高，多次被传将被替换或下架，但始终未获官方说明。", "focus": "「想下架」到底是因为产品效率低、利润薄，还是品牌借稀缺制造话题的营销套路？", "consensus": "站内都承认：吮指原味鸡制作费工、成本高，近年多次传出下架传闻，且并未真正从菜单消失。", "sides": [{"label": "成本效率派", "claim": "原味鸡腌制久、需单独高压锅现炸、保温差、出餐慢，是快餐效率的敌人，拉低单店利润与SKU效率，所以品牌想用更好算账的产品替代它。", "evidence": [{"title": "为什么我爱吃的东西,肯德基总是要下架? - 知乎", "url": "https://zhuanlan.zhihu.com/p/2039020089941471682?utm_medium=openapi_platform&utm_source=b38f6831b176", "excerpt": "“时代抛弃你的时候，从来不问你的感受。” 多少人是从“肯德基下架了我爱吃的东西”，才开始懂了这句话？"}, {"title": "为什么肯德基总把好吃的下架? - 知乎", "url": "https://www.zhihu.com/question/466307550/answer/2795096480?utm_medium=openapi_platform&utm_source=b38f6831b176", "excerpt": "因为好吃的不赚钱，肯德基现在甚至想把吮指原味鸡下架"}]}, {"label": "营销套路派", "claim": "下架传闻是欲擒故纵：短线产品KPI是话题不是复购，限时消失能激活渴望、免费换传播，原味鸡被反复拿来试探反应。", "evidence": [{"title": "肯德基下架的,是我们的童年记忆 - 知乎", "url": "https://zhuanlan.zhihu.com/p/2062334387232969228?utm_medium=openapi_platform&utm_source=b38f6831b176", "excerpt": "你发现没有，肯德基就像一个永远在跟你玩捉迷藏的渣男，你爱吃什么，他就偏要把什么拿走。"}]}], "gap": "百胜中国历年财报及业绩会上对吮指原味鸡销量、成本占比与菜单规划的官方口径，可查百胜中国投资者关系页面披露的季报与电话会记录。", "reading": [{"title": "肯德基下架的,是我们的童年记忆 - 知乎", "url": "https://zhuanlan.zhihu.com/p/2062334387232969228?utm_medium=openapi_platform&utm_source=b38f6831b176", "reason": "拆解成本表、利润表与限时回归的营销日历逻辑"}], "web_evidence": null, "label": "KFC", "cover": "肯德基原味鸡", "headline": ["原味鸡", "为何传下架？"], "summary": "是出餐慢、成本高，还是限时消失能制造话题？两种说法都需要品牌方的公开材料。"}, {"rank": 4, "title": "你是从什么开始卸载抖音的？", "question_url": "https://www.zhihu.com/question/2109443817707418875?utm_medium=openapi_platform&utm_source=b38f6831b176", "type": "consensus", "claim_type": "", "background": "这是一道知乎提问，用户分享各自卸载抖音的时间与原因，回答集中在信息成瘾、内容疲劳、平台控制权、信息茧房等个人体验。另有资料提到卸载后时间流向红果短剧等替代品，以及抖音曾因热榜话题起诉知乎。", "focus": "大家卸载抖音的理由高度趋同，但「卸载是否真能找回时间」缺乏统一口径的验证。", "consensus": "站内回答基本不否认抖音存在推荐精准、易沉迷、内容同质化等问题；卸载动机多为个人自控、内容疲劳或平台控制权争议，未见成型的对立两派。", "sides": [], "gap": "卸载后使用时长与去向的量化追踪，可查QuestMobile相关报告及抖音官方用户时长披露；另可核抖音诉知乎名誉权案（2021年北京互联网法院）裁判结果。", "reading": [{"title": "你是从什么开始卸载抖音的? - 知乎", "url": "https://www.zhihu.com/question/2109443817707418875/answer/2109452786857424498?utm_medium=openapi_platform&utm_source=b38f6831b176", "reason": "给出红果等替代App的日活与时长数据，直接回应「卸载后时间…"}], "web_evidence": null, "label": "APP", "cover": "短视频使用", "headline": ["人们为什么", "卸载抖音？"], "summary": "讨论集中在使用失控和内容疲劳。卸载后找回了多少时间，仍需量化验证。"}, {"rank": 5, "title": "如何评价乌克兰军队为孕妇设计专用作战服，并称「方便其迅速躲避无人机」？", "question_url": "https://www.zhihu.com/question/2110347863482017020?utm_medium=openapi_platform&utm_source=b38f6831b176", "type": "verify", "claim_type": "", "background": "暂无解读。", "focus": "暂无聚焦问题。", "consensus": "", "sides": [], "gap": "暂无可补的拼图。", "reading": [], "web_evidence": null, "label": "NEWS", "cover": "网传装备", "headline": ["网传专用", "作战服属实？"], "summary": "先确认消息出处，再判断网传说法是否能得到公开材料支持。"}, {"rank": 6, "title": "2627赛季英超第12轮，阿森纳 2:2 曼城，如何评价这场比赛？", "question_url": "https://www.zhihu.com/question/2110531655135924385?utm_medium=openapi_platform&utm_source=b38f6831b176", "type": "dispute", "claim_type": "fact", "background": "2026年11月30日英超第12轮，阿森纳主场两度落后两度扳平，2:2战平曼城。廷贝尔第83分钟角球破门经VAR认定有效，补时阶段哲凯赖什禁区内手球未判点球，另有多库两次被拉头发未获处罚，三处判罚成为赛后焦点。", "focus": "补时哲凯赖什手球该不该判点、廷贝尔进球是否手球或干扰门将，VAR的认定标准是否站得住。", "consensus": "双方都不否认比赛多次出现手球和拉头发的争议画面，VAR多次介入且均未改变判罚；阿森纳两度落后扳平、哈兰德与哈弗茨各入一球也无异议。", "sides": [{"label": "曼城吃亏派", "claim": "哲凯赖什手臂张开挡住必进球，属明显点球，VAR称手臂自然位置是荒谬解释；廷贝尔进球前手球及冲撞门将也应被吹掉。", "evidence": [{"title": "英超第十二轮焦点战 阿森纳vs曼城全解析 - 知乎", "url": "https://zhuanlan.zhihu.com/p/2110390441933919997?utm_medium=openapi_platform&utm_source=b38f6831b176", "excerpt": "很多人都觉得阿森纳领先曼城六分，并且曼城近四轮只拿了一分，直觉都觉得阿森纳稳了，我把25家机构的指数都拉出来算了一遍（…"}]}, {"label": "阿森纳获利但可辩解派", "claim": "哲凯赖什手臂收在身侧属自然位置，廷贝尔是用髋部进球且刻意收手，阿森纳这次确实得利，但此前也常吃亏，判罚整体可接受。", "evidence": [{"title": "2627赛季英超第12轮,阿森纳 2:2 曼城,如何评价这场比赛? - 知乎", "url": "https://www.zhihu.com/question/2110531655135924385/answer/2110564717076935730?utm_medium=openapi_platform&utm_source=b38f6831b176", "excerpt": "实话说，这场比赛我厂获利了。无论是第二个进球、还是吉马良斯拉头发亦或是道曼踩踏都算是获利了。"}]}], "gap": "英超官方赛后发布的判罚说明及主裁与VAR通话完整记录，出处为英超官方比赛中心（Premier League Match Centre）赛后公告。", "reading": [{"title": "阿森纳2-2曼城全场数据:绝佳机会4-1,射正5-5 - 知乎", "url": "https://zhuanlan.zhihu.com/p/2110564126292456150?utm_medium=openapi_platform&utm_source=b38f6831b176", "reason": "当事人亲口还原手球与拉头发两个争议画面"}, {"title": "2627赛季英超第12轮,阿森纳 2:2 曼城,如何评价这场比赛? - 知乎", "url": "https://www.zhihu.com/question/2110531655135924385/answer/2110562215543706654?utm_medium=openapi_platform&utm_source=b38f6831b176", "reason": "汇总手球判罚与53个主场未判点纪录"}], "web_evidence": {"query": "2627赛季英超第12轮 阿森纳 2 2 曼城 如何评价这场比赛 英超官方赛后发布的判罚说明及主裁与VAR通话完整记录 出处为英超官方比赛中心 Premier…", "checked_at": "2026-11-30 05:37", "status": "skipped"}, "label": "2:2", "cover": "英超判罚", "headline": ["英超 2:2", "判罚争在哪？"], "summary": "争议指向几次手球和 VAR 的判罚标准。"}, {"rank": 7, "title": "国内影视行业持续面临「影视寒冬」，主要原因是什么？", "question_url": "https://www.zhihu.com/question/2087908973966116312?utm_medium=openapi_platform&utm_source=b38f6831b176", "type": "dispute", "claim_type": "inference", "background": "近年影视行业持续低迷，从业者与观察者围绕票房下滑、资本撤退、演员无戏可拍等现象，分歧集中在寒冬的根源上：是外部环境挤压，还是行业自身失血。", "focus": "寒冬根源之争：主要怪外部娱乐形式分流与资本撤退，还是怪行业内部烂片、外行投机与圈子文化自毁？", "consensus": "双方都不否认：热钱撤离、资本投入减少，影院与长剧的存量在收缩，行业处于低谷。", "sides": [{"label": "外因派", "claim": "主因是没钱进来，叠加短视频、短剧分流和观众习惯改变，行业是被外部环境和资本撤退拖冷的。", "evidence": [{"title": "国内影视行业持续面临「影视寒冬」,主要原因是什么? - 知乎", "url": "https://www.zhihu.com/question/2087908973966116312/answer/2110570065892480942?utm_medium=openapi_platform&utm_source=b38f6831b176", "excerpt": "短剧和AI剧的冲击就不提了，我看很多人聊过了。 长时间的市场低迷，让有梦想、有眼光、懂剧情的编剧、制片、导演都没饭吃了…"}, {"title": "内娱的影视寒冬因何而寒?有回暖的可能吗? - 知乎", "url": "https://www.zhihu.com/question/2066582430530778881/answer/2100238573802934872?utm_medium=openapi_platform&utm_source=b38f6831b176", "excerpt": "无戏可演的影视演员，纷纷转行涌入直播间带货。现在行业选角也变了规矩，不再看演技适配度，优先看带货能力、流量变现实力。"}]}, {"label": "内因派", "claim": "主因是行业自毁：烂片糊弄观众、外行资方按流量和咖位选项目、圈子文化排斥内行，观众用脚投票。", "evidence": [{"title": "为什么电影行业突然就变凉了? - 知乎", "url": "https://www.zhihu.com/question/7491591019/answer/2105741824396731383?utm_medium=openapi_platform&utm_source=b38f6831b176", "excerpt": "市场和成本的严重不对等，换句话说就是制作成本太高了。 没有好莱坞电影的国际市场，单凭国内市场的收入，600亿-300亿…"}, {"title": "内娱的影视寒冬因何而寒?有回暖的可能吗? - 知乎", "url": "https://www.zhihu.com/question/2066582430530778881/answer/2100981650842824787?utm_medium=openapi_platform&utm_source=b38f6831b176", "excerpt": "长剧从业近20年，以个人亲身经历来回答。 首先，寒冬其实是被虚火衬托的。"}]}], "gap": "公开可核验的一手材料仍缺：中国电影2025—2026年度票房与观影人次统计、A股影视公司最新财报，可查灯塔专业版、拓普研究院及上市公司财报公告。", "reading": [{"title": "国内影视行业持续面临「影视寒冬」,主要原因是什么? - 知乎", "url": "https://www.zhihu.com/question/2087908973966116312/answer/2110570065892480942?utm_medium=openapi_platform&utm_source=b38f6831b176", "reason": "从业者视角拆解资金撤离与行业积弊，逻辑完整"}, {"title": "内娱的影视寒冬因何而寒?有回暖的可能吗? - 知乎", "url": "https://www.zhihu.com/question/2066582430530778881/answer/2100238573802934872?utm_medium=openapi_platform&utm_source=b38f6831b176", "reason": "对比北美票房回暖，提供观影人群分流的参照系"}], "web_evidence": null, "label": "FILM", "cover": "影视行业", "headline": ["影视寒冬", "从何而来？"], "summary": "分歧在于外部需求和投资收缩，还是行业内部的制作和决策问题。"}, {"rank": 8, "title": "韦东奕因攻克百年难题，荣获2025年度北京市杰出青年中关村奖，其相关数学研究成果含金量有多高？", "question_url": "https://www.zhihu.com/question/2107896674739810680?utm_medium=openapi_platform&utm_source=b38f6831b176", "type": "verify", "claim_type": "", "background": "2025年度北京市科学技术奖于2026年11月20日颁出，北京大学韦东奕获杰出青年中关村奖，提名人为文兰、王诗宬两位院士。其获奖依据为与合作者解决管道泊肃叶流大雷诺数线性稳定性问题，该问题源自1883年雷诺实验。", "focus": "韦东奕获奖成果的真实分量与归属：他解决的是哪一层问题、是否真属“百年难题”、团队贡献如何划分。", "consensus": "站内基本一致认为成果真实且分量重：解决管道泊肃叶流大雷诺数线性稳定性问题，成果发表于CPAM等顶刊，并获国家自然科学奖二等奖、北京市杰出青年中关村奖两项认可。", "sides": [], "gap": "获奖成果依托的原始论文（韦东奕、章志飞、陈琦，管道泊肃叶流线性稳定性论文，CPAM，2022年正式发表）及北京市科委2025年度杰出青年中关村奖获奖名单与提名意见原文，可在期刊官网与北京市科委官网检…", "reading": [{"title": "韦东奕因攻克百年难题,荣获2025年度北京市杰出青年中关村奖,其相关数学研究成果含金量有多高? - 知乎", "url": "https://www.zhihu.com/question/2107896674739810680/answer/2108842715559609404?utm_medium=openapi_platform&utm_source=b38f6831b176", "reason": "逐条拆解难题的技术难点与证明思路，最贴合“含金量”追问"}, {"title": "韦东奕因攻克百年难题,荣获2025年度北京市杰出青年中关村奖,其相关数学研究成果含金量有多高? - 知乎", "url": "https://www.zhihu.com/question/2107896674739810680/answer/2110325292602484478?utm_medium=openapi_platform&utm_source=b38f6831b176", "reason": "从奖项位阶与舆论视角切入，解释争议为何偏离数学本身"}], "web_evidence": {"query": "韦东奕因攻克百年难题 荣获2025年度北京市杰出青年中关村奖 其相关数学研究… 获奖成果依托的原始论文 韦东奕 章志飞 陈琦 管道泊肃叶流线性稳定性论文 CP…", "checked_at": "2026-11-30 05:38", "status": "skipped"}, "label": "MATH", "cover": "数学研究", "headline": ["韦东奕成果", "含金量多高？"], "summary": "需要核实研究解决的问题、具体发表成果以及团队贡献。"}, {"rank": 9, "title": "为什么可复用火箭领域几乎只有中美在进取？", "question_url": "https://www.zhihu.com/question/2107099854426187463?utm_medium=openapi_platform&utm_source=b38f6831b176", "type": "dispute", "claim_type": "inference", "background": "2026年11月，朱雀三号、长征十号乙先后完成回收，中国成为继美国后第二个掌握轨道级一子级回收的经济体，但复飞次数仍远落后于SpaceX。", "focus": "中美之外无人进取，是技术差距、经济账算不过来，还是根本没需求？", "consensus": "欧洲、日本、印度在复用技术上并非毫无技术储备，差距主要在年发射需求和商业闭环。", "sides": [{"label": "需求门槛派", "claim": "复用的关键变量是年发射需求，把50次门槛拆成研发投入除以（单发价格减翻修成本）后，欧洲年发射仅7次，除法根本不成立。", "evidence": [{"title": "为什么可复用火箭领域几乎只有中美在进取? - 知乎", "url": "https://www.zhihu.com/question/2107099854426187463/answer/2107112663906006221?utm_medium=openapi_platform&utm_source=b38f6831b176", "excerpt": "我总结没有需求。我发表一个暴论，就是可复用火箭在目前技术条件下需要每年发射50次以上的需求，不是说每年发射50发一款可…"}, {"title": "9台发动机全拆,试车点火成功,朱雀三号回收半年了,为何还不复飞 - 知乎", "url": "https://zhuanlan.zhihu.com/p/2107550282557268250?utm_medium=openapi_platform&utm_source=b38f6831b176", "excerpt": "所以，朱雀三号首次回收之后，必须要对发动机进行拆解，逐台检查、维修，再重新装配进行地面试车。"}]}, {"label": "技术生态派", "claim": "差距不在需求而在工程迭代速度与产业生态，蓝色起源起步早却十年三飞，SpaceX靠高频试错锤炼出队伍，这才是分水岭。", "evidence": [{"title": "为什么可复用火箭领域几乎只有中美在进取? - 知乎", "url": "https://www.zhihu.com/question/2107099854426187463/answer/2108980731976347759?utm_medium=openapi_platform&utm_source=b38f6831b176", "excerpt": "截至 2026 年 11 月 12 日，猎鹰 9 用复飞过的助推器执行了 619 次入轨任务。"}, {"title": "马斯克成功实现回收上面级火箭,这有何影响,中美的航空技术还有多大差距? - 知乎", "url": "https://www.zhihu.com/question/2105205694400034646/answer/2105320798122665131?utm_medium=openapi_platform&utm_source=b38f6831b176", "excerpt": "根本差距不在某一项技术上，但无奈可回收火箭是个基础门槛。 太空开发，是继大航海时代之后，打开“大航天时代”大门的钥匙—…"}]}], "gap": "OECD《2026年太空经济一览》及ESA、Arianespace近年的研发投入与单发价格披露文件，用于核验临界发数公式中参数的真实口径。", "reading": [{"title": "为什么可复用火箭领域几乎只有中美在进取? - 知乎", "url": "https://www.zhihu.com/question/2107099854426187463/answer/2107112663906006221?utm_medium=openapi_platform&utm_source=b38f6831b176", "reason": "唯一给出量化门槛推导的答主，并提供欧洲可核验口径"}, {"title": "为什么可复用火箭领域几乎只有中美在进取? - 知乎", "url": "https://www.zhihu.com/question/2107099854426187463/answer/2108980731976347759?utm_medium=openapi_platform&utm_source=b38f6831b176", "reason": "从蓝色起源和ULA案例反证技术与组织迭代差异"}], "web_evidence": null, "label": "ORBIT", "cover": "火箭复用", "headline": ["可复用火箭", "为何集中在中美？"], "summary": "争议指向发射需求、成本和工程迭代速度。"}, {"rank": 10, "title": "马斯克喊话拿稳SpaceX股票，称SpaceX市值有望达到全球经济100万倍，如何看待这个天文估值？", "question_url": "https://www.zhihu.com/question/2110101769749636540?utm_medium=openapi_platform&utm_source=b38f6831b176", "type": "verify", "claim_type": "", "background": "马斯克在社交平台预测SpaceX未来市值可达当前全球经济规模的约100万倍，并喊话投资者拿稳股票；此前他也有超1000万亿美元等类似表态，被质疑为无法兑现的口头愿景。", "focus": "这个百万倍全球经济的说法是对未来估值的严肃预测，还是条件极端、无法证伪的文字游戏？", "consensus": "站内普遍认同该数字远超现实经济量级，按市盈率折算需利润达到全球GDP的万倍级，属于夸张愿景而非可操作的估值结论。", "sides": [], "gap": "SpaceX最新一轮融资或IPO文件中的官方估值、营收与利润数据，见公司公告或SEC披露文件。", "reading": [{"title": "马斯克喊话拿稳SpaceX股票,称SpaceX市值有望达到全球经济100万倍,如何看待这个天文估值? - 知乎", "url": "https://www.zhihu.com/question/2110101769749636540/answer/2110281226464642897?utm_medium=openapi_platform&utm_source=b38f6831b176", "reason": "把夸张数字还原为有前提的物理愿景，最能理清争议性质"}, {"title": "马斯克豪言 SpaceX 估值将超1000万亿美元,遭拉表打脸;传腾讯字节加速个人智能体研发;四部门拟禁止汽车采用全隐藏式门把手|极客早知道 - 知乎", "url": "https://zhuanlan.zhihu.com/p/2092542638138434506?utm_medium=openapi_platform&utm_source=b38f6831b176", "reason": "记录了被拉表打脸的具体推算过程，可核对数字口径"}], "web_evidence": {"query": "马斯克喊话拿稳SpaceX股票 称SpaceX市值有望达到全球经济100万倍… SpaceX最新一轮融资或IPO文件中的官方估值 营收与利润数据 见公司公告或…", "checked_at": "2026-11-30 05:39", "status": "skipped"}, "label": "SPACEX", "cover": "商业估值", "headline": ["SpaceX", "估值能多高？"], "summary": "站内讨论围绕天文数字的口径，以及哪些现实条件才支撑得住。"}], "archive": [{"date": "2026-11-30", "counts": {"dispute": 4, "consensus": 1, "verify": 5}}, {"date": "2026-11-29", "counts": {"dispute": 3, "consensus": 3, "verify": 4}}, {"date": "2026-11-28", "counts": {"dispute": 3, "consensus": 3, "verify": 4}}, {"date": "2026-11-27", "counts": {"dispute": 2, "consensus": 0, "verify": 8}}, {"date": "2026-11-26", "counts": {"dispute": 4, "consensus": 1, "verify": 5}}, {"date": "2026-11-25", "counts": {"dispute": 4, "consensus": 3, "verify": 3}}, {"date": "2026-11-24", "counts": {"dispute": 7, "consensus": 2, "verify": 1}}, {"date": "2026-11-21", "counts": {"dispute": 5, "consensus": 2, "verify": 3}}], "repo": "https://github.com/youcare7/zhihu-hot-digest/blob/50795d0190379b66cc4a755e534f9cfb168d6865"}</script>
+<script>
+'use strict';
+
+const { stories, archive, repo } = JSON.parse(document.querySelector('#brief-data').textContent);
+const stateNames = { dispute: '真分歧', consensus: '已共识', verify: '待验证' };
+const byId = (id) => document.getElementById(id);
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const finePointer = matchMedia('(pointer: fine)');
+const stage = byId('stage');
+const shelf = byId('shelf');
+const detail = byId('detail');
+const article = byId('article');
+const closeButton = byId('close-reading');
+const headline = byId('headline');
+const openButton = byId('open-story');
+const rankText = (rank) => String(rank).padStart(2, '0');
+const wrap = (number, length = stories.length) => ((number % length) + length) % length;
+const ease = 'cubic-bezier(.22,.79,.18,1)';
+
+function element(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text) node.textContent = text;
+  return node;
+}
+
+const cards = stories.map((story, index) => {
+  const button = element('button', 'card');
+  button.type = 'button';
+  const face = element('span', 'card-face');
+  const labels = element('span', 'card-kicker');
+  labels.append(element('span', 'card-topic', story.label), element('span', '', stateNames[story.type]));
+  face.append(labels, element('span', 'card-rank', rankText(story.rank)), element('span', 'card-caption', story.cover));
+  button.append(face);
+  button.addEventListener('click', () => {
+    if (draggedClick) return;
+    if (active === index) openReading(index, button, button);
+    else pick(index);
+  });
+  shelf.append(button);
+  return button;
+});
+
+let active = 2;
+let position = active;
+let target = active;
+let frame = 0;
+let lastTime = 0;
+let pointer = null;
+let draggedClick = false;
+let tiltedCard = null;
+
+function resetCardTilt() {
+  if (!tiltedCard) return;
+  tiltedCard.removeAttribute('data-tilted');
+  tiltedCard.style.removeProperty('--tilt-x');
+  tiltedCard.style.removeProperty('--tilt-y');
+  tiltedCard = null;
+}
+
+function tiltCardAt(event) {
+  const card = event.target.closest('.card[aria-current="true"]');
+  if (!card || reducedMotion.matches || detail.open) {
+    resetCardTilt();
+    return;
+  }
+
+  const bounds = card.getBoundingClientRect();
+  const horizontal = (event.clientX - bounds.left) / bounds.width - .5;
+  const vertical = (event.clientY - bounds.top) / bounds.height - .5;
+  card.style.setProperty('--tilt-y', (horizontal * 26).toFixed(2) + 'deg');
+  card.style.setProperty('--tilt-x', (vertical * 20).toFixed(2) + 'deg');
+  card.setAttribute('data-tilted', '');
+  tiltedCard = card;
+}
+
+function relative(index, center) {
+  return wrap(index - center + stories.length / 2) - stories.length / 2;
+}
+
+function renderStage() {
+  const width = stage.clientWidth;
+  const compact = width < 405;
+  const spacing = compact ? 40 : Math.min(76, width * .145);
+  const spread = compact ? 48 : 69;
+  cards.forEach((card, index) => {
+    const offset = relative(index, position);
+    const distance = Math.abs(offset);
+    const peak = Math.max(0, 1 - distance);
+    const open = peak * peak * (3 - 2 * peak);
+    const turn = Math.sign(offset);
+    const x = offset * spacing + turn * spread * (1 - Math.exp(-distance * 2.4));
+    const angle = -turn * 60 * (1 - open);
+    const scale = 1 - Math.min(distance, 3.2) * .085;
+    card.style.visibility = distance > (compact ? 3.4 : 4.4) ? 'hidden' : 'visible';
+    card.style.zIndex = String(100 - Math.round(distance * 18));
+    card.style.transform = 'translate3d(' + x + 'px,' + (-open * 9 + distance * 3) + 'px,' +
+      (open * 53 - distance * 29) + 'px) rotateY(' + angle + 'deg) rotateZ(' +
+      (-open * 6 + turn * (1 - open) * 3) + 'deg) scale(' + scale + ')';
+  });
+}
+
+function animateStage(now) {
+  const elapsed = lastTime ? Math.min(48, now - lastTime) : 16;
+  lastTime = now;
+  position += (target - position) * (1 - Math.exp(-elapsed / (pointer?.dragging ? 26 : 82)));
+  if (Math.abs(target - position) < .002) {
+    position = target;
+    frame = 0;
+    lastTime = 0;
+    renderStage();
+    return;
+  }
+  renderStage();
+  frame = requestAnimationFrame(animateStage);
+}
+
+function moveStage() {
+  if (reducedMotion.matches) {
+    position = target;
+    renderStage();
+    return;
+  }
+  if (!frame) frame = requestAnimationFrame(animateStage);
+}
+
+function updateHeadline(index, direction, animate = true) {
+  resetCardTilt();
+  active = index;
+  const story = stories[index];
+  document.documentElement.dataset.palette = story.type;
+  byId('current-state').textContent = stateNames[story.type];
+  byId('current-rank').textContent = '热榜第 ' + story.rank + ' 位';
+  byId('position').textContent = rankText(story.rank) + ' / ' + stories.length;
+  byId('announcement').textContent = story.title + '，' + stateNames[story.type];
+  headline.replaceChildren(...story.headline.map((line) => element('span', '', line)));
+  byId('deck').textContent = story.summary;
+  cards.forEach((card, cardIndex) => {
+    const isActive = cardIndex === index;
+    card.tabIndex = isActive ? 0 : -1;
+    card.setAttribute('aria-label', (isActive ? '打开深读，' : '选中热点，') + stories[cardIndex].title);
+    if (isActive) {
+      card.setAttribute('aria-current', 'true');
+      directoryCards[cardIndex].setAttribute('aria-current', 'true');
+    } else {
+      card.removeAttribute('aria-current');
+      directoryCards[cardIndex].removeAttribute('aria-current');
+    }
+  });
+  if (animate && !reducedMotion.matches) {
+    headline.getAnimations().forEach((animation) => animation.cancel());
+    headline.animate([{ transform: 'translateY(' + direction * 92 + '%)' }, { transform: 'translateY(0)' }],
+      { duration: 365, easing: ease });
+  }
+}
+
+function setTarget(next, instant = false) {
+  const index = wrap(Math.round(next));
+  const direction = Math.sign(next - target) || 1;
+  target = next;
+  if (index !== active) updateHeadline(index, direction, !instant);
+  if (instant) {
+    if (frame) cancelAnimationFrame(frame);
+    frame = 0;
+    lastTime = 0;
+    position = next;
+    renderStage();
+  } else {
+    moveStage();
+  }
+}
+
+function pick(index, instant = false) {
+  const center = Math.round(target);
+  setTarget(center + relative(index, center), instant);
+}
+
+function oneCard(direction) {
+  setTarget(Math.round(target) + direction);
+}
+
+byId('previous').addEventListener('click', () => oneCard(-1));
+byId('next').addEventListener('click', () => oneCard(1));
+openButton.addEventListener('click', () => openReading(active, openButton, cards[active]));
+
+stage.addEventListener('pointerdown', (event) => {
+  if (!event.isPrimary || event.button !== 0) return;
+  draggedClick = false;
+  pointer = { id: event.pointerId, x: event.clientX, y: event.clientY, target, dragging: false };
+  if (event.pointerType === 'touch') tiltCardAt(event);
+});
+stage.addEventListener('pointermove', (event) => {
+  if (pointer?.id !== event.pointerId) {
+    if (!pointer && event.pointerType === 'mouse') tiltCardAt(event);
+    return;
+  }
+  const x = event.clientX - pointer.x;
+  const y = event.clientY - pointer.y;
+  if (!pointer.dragging) {
+    if (Math.abs(y) > 10 && Math.abs(y) > Math.abs(x)) {
+      resetCardTilt();
+      pointer = null;
+      return;
+    }
+    if (Math.abs(x) < 9) return;
+    resetCardTilt();
+    pointer.dragging = true;
+    stage.setPointerCapture(event.pointerId);
+    stage.classList.add('is-dragging');
+  }
+  setTarget(pointer.target - x / (stage.clientWidth < 405 ? 68 : 97));
+});
+
+function finishPointer(event) {
+  if (pointer?.id !== event.pointerId) return;
+  if (event.pointerType === 'touch' || event.type === 'pointercancel') resetCardTilt();
+  if (pointer.dragging) {
+    draggedClick = true;
+    setTarget(Math.round(target));
+    stage.classList.remove('is-dragging');
+    setTimeout(() => { draggedClick = false; }, 120);
+  }
+  pointer = null;
+}
+stage.addEventListener('pointerup', finishPointer);
+stage.addEventListener('pointercancel', finishPointer);
+stage.addEventListener('pointerleave', (event) => {
+  resetCardTilt();
+  if (pointer?.id === event.pointerId && !pointer.dragging) pointer = null;
+});
+
+let wheelDelta = 0;
+let wheelReset;
+stage.addEventListener('wheel', (event) => {
+  if (event.ctrlKey || (!event.shiftKey && Math.abs(event.deltaX) <= Math.abs(event.deltaY))) return;
+  event.preventDefault();
+  const value = Math.abs(event.deltaX) >= Math.abs(event.deltaY) ? event.deltaX : event.deltaY;
+  wheelDelta += value * (event.deltaMode === 1 ? 18 : 1);
+  clearTimeout(wheelReset);
+  if (Math.abs(wheelDelta) >= 44) {
+    oneCard(Math.sign(wheelDelta));
+    wheelDelta = 0;
+  }
+  wheelReset = setTimeout(() => { wheelDelta = 0; }, 150);
+}, { passive: false });
+
+document.addEventListener('keydown', (event) => {
+  if (detail.open || event.altKey || event.ctrlKey || event.metaKey) return;
+  if (event.target !== document.body && !event.target.closest('.hero')) return;
+  if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+    event.preventDefault();
+    oneCard(event.key === 'ArrowLeft' ? -1 : 1);
+    if (event.target.closest('.card')) cards[active].focus({ preventScroll: true });
+  } else if (event.key === 'Enter' && event.target === document.body) {
+    openReading(active, openButton, cards[active]);
+  }
+});
+
+const directory = byId('directory-cards');
+byId('directory-count').textContent = '全部 ' + stories.length + ' 条';
+const directoryCards = stories.map((story, index) => {
+  const item = element('li');
+  const button = element('button', 'digest-card');
+  button.type = 'button';
+  button.dataset.state = story.type;
+  const meta = element('span', 'digest-meta');
+  meta.append(element('span', 'digest-rank', rankText(story.rank)), element('span', 'state-label', stateNames[story.type]));
+  const action = element('span', 'digest-action', '打开深读');
+  const arrow = element('span', 'arrow');
+  arrow.setAttribute('aria-hidden', 'true');
+  action.append(arrow);
+  button.append(meta, element('span', 'digest-title', story.title), action);
+  item.append(button);
+  directory.append(item);
+  button.addEventListener('click', () => openReading(index, button, button));
+  return button;
+});
+
+archive.forEach(({ date, counts }, index) => {
+  const row = element('li');
+  const anchor = element('a', 'archive-card');
+  if (index === 0) anchor.classList.add('this-issue');
+  anchor.href = index === 0 ? '#top' : repo + '/data/archive/' + date + '.json';
+  const issue = element('time', 'archive-date', date.slice(5).replace('-', '.'));
+  issue.dateTime = date;
+  const breakdown = element('span', 'archive-breakdown');
+  for (const [state, name] of Object.entries(stateNames)) {
+    const count = element('span', '', name + ' ' + counts[state]);
+    count.dataset.state = state;
+    breakdown.append(count);
+  }
+  const action = element('span', 'digest-action', index === 0 ? '查看本期' : '查看归档');
+  const arrow = element('span', 'arrow');
+  arrow.setAttribute('aria-hidden', 'true');
+  action.append(arrow);
+  anchor.append(issue, breakdown, action);
+  row.append(anchor);
+  byId('archive-list').append(row);
+});
+
+function safeZhihuLink(url) {
+  try {
+    const address = new URL(url);
+    if (address.protocol !== 'https:' || address.username || address.password || address.port) return null;
+    return address.hostname === 'zhihu.com' || address.hostname.endsWith('.zhihu.com') ? address.href : null;
+  } catch {
+    return null;
+  }
+}
+
+function sourceList(references) {
+  const list = element('ul');
+  references.forEach((reference) => {
+    const url = safeZhihuLink(reference.url);
+    if (!url) return;
+    const row = element('li');
+    const link = element('a', '', reference.title);
+    link.href = url;
+    row.append(link);
+    if (reference.excerpt) row.append(element('blockquote', '', reference.excerpt));
+    list.append(row);
+  });
+  return list;
+}
+
+function section(label, content, className) {
+  const container = element('section', className);
+  container.append(element('h3', '', label), typeof content === 'string' ? element('p', '', content) : content);
+  article.append(container);
+}
+
+function renderArticle(story) {
+  byId('detail-title').textContent = story.title;
+  byId('detail-state').textContent = stateNames[story.type];
+  byId('detail-rank').textContent = '热榜第 ' + story.rank + ' 位';
+  article.replaceChildren();
+  const original = safeZhihuLink(story.question_url);
+  if (original) {
+    const link = element('a', 'article-link', '查看知乎原问题');
+    link.href = original;
+    article.append(link);
+  }
+  if (story.consensus) {
+    section(story.type === 'verify' ? '目前看到的线索' : '本次讨论中的共识', story.consensus, 'verdict');
+  }
+  if (story.background) section('背景', story.background);
+  if (story.sides?.length) {
+    const sides = element('div', 'sides');
+    story.sides.forEach((side) => {
+      const panel = element('div', 'side-panel');
+      panel.append(element('h4', '', side.label), element('p', '', side.claim));
+      if (side.evidence?.length) panel.append(sourceList(side.evidence));
+      sides.append(panel);
+    });
+    section('双方观点与出处', sides);
+  }
+  if (story.gap) section('还缺什么证据', story.gap);
+  if (story.reading?.length) section('延伸阅读', sourceList(story.reading));
+}
+
+let returnFocus;
+let origin;
+let dialogAnimation;
+let closing = false;
+
+function clipFrom(node) {
+  const rect = node.getBoundingClientRect();
+  const width = document.documentElement.clientWidth;
+  const height = window.innerHeight;
+  const left = Math.max(0, Math.min(width - 1, rect.left));
+  const top = Math.max(0, Math.min(height - 1, rect.top));
+  const right = Math.max(left + 1, Math.min(width, rect.right));
+  const bottom = Math.max(top + 1, Math.min(height, rect.bottom));
+  if (right - left < 2 || bottom - top < 2) return 'inset(35% 35% 35% 35%)';
+  return 'inset(' + top + 'px ' + (width - right) + 'px ' + (height - bottom) + 'px ' + left + 'px round 4px)';
+}
+
+function openReading(index, trigger, from) {
+  if (detail.open) return;
+  resetCardTilt();
+  pick(index, true);
+  origin = clipFrom(from);
+  returnFocus = trigger;
+  renderArticle(stories[index]);
+  detail.showModal();
+  detail.scrollTop = 0;
+  closeButton.focus({ preventScroll: true });
+  if (!reducedMotion.matches) {
+    dialogAnimation = detail.animate([{ clipPath: origin }, { clipPath: 'inset(0)' }], { duration: 425, easing: ease });
+  }
+}
+
+function closeReading() {
+  if (!detail.open || closing) return;
+  dialogAnimation?.cancel();
+  const finish = () => {
+    detail.close();
+    closing = false;
+    returnFocus?.focus({ preventScroll: true });
+  };
+  if (reducedMotion.matches) {
+    finish();
+    return;
+  }
+  closing = true;
+  dialogAnimation = detail.animate([{ clipPath: 'inset(0)' }, { clipPath: origin }],
+    { duration: 295, easing: ease, fill: 'forwards' });
+  dialogAnimation.finished.then(() => {
+    dialogAnimation.cancel();
+    finish();
+  }, finish);
+}
+
+closeButton.addEventListener('click', closeReading);
+detail.addEventListener('cancel', (event) => {
+  event.preventDefault();
+  closeReading();
+});
+new ResizeObserver(renderStage).observe(stage);
+reducedMotion.addEventListener('change', resetCardTilt);
+finePointer.addEventListener('change', updateHint);
+function updateHint() {
+  byId('gesture-hint').textContent = finePointer.matches ? '拖动或用方向键换卡' : '左右滑动换卡';
+}
+updateHint();
+updateHeadline(active, 1, false);
+renderStage();
+
+</script>
+</body>
+</html>
