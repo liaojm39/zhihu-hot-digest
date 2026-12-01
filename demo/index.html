@@ -535,7 +535,7 @@
   #reader.mode-deep .viewpoints { order: 8; }
   /* 缺口与核验：保留产品色块身份，只调节奏 */
   #reader.mode-deep .gap { order: 9; margin-top: 30px; }
-  #reader.mode-deep .web-evidence { order: 10; margin-top: 14px; }
+  #reader.mode-deep .web-evidence { order: 11; margin-top: 14px; }
   /* 延伸阅读：脚注区，细虚线分条 */
   /* 深读页内目录：左侧竖向浮轨，固定跟屏，只显示当前分页的 */
   .sec-nav { display: none; }
@@ -546,7 +546,7 @@
   /* 深读瘦身：站队投票是速览钩子，分页里砍掉（速览模式保留）；看山说按反馈保留 */
   #reader.mode-deep .vote-row { display: none; }
   @media (max-width: 1180px) { #reader.mode-deep .sec-nav { display: none !important; } }
-  #reader.mode-deep .reading-block { order: 11; margin-top: 46px; padding-top: 18px; border-top: 1px solid var(--line); }
+  #reader.mode-deep .reading-block { order: 12; margin-top: 46px; padding-top: 18px; border-top: 1px solid var(--line); }
   /* 延伸阅读默认折叠 */
   .reading-toggle { width: 100%; min-height: 42px; border: 1px dashed var(--line); border-radius: 11px; background: transparent; color: var(--secondary); font-size: 12.5px; font-weight: 600; letter-spacing: .04em; cursor: pointer; }
   .reading-toggle:hover { border-color: rgba(5,109,232,.4); color: var(--blue); }
@@ -634,9 +634,9 @@
   /* 深读模式排位：温差标签紧跟三态标签（与锐评同 3 区，DOM 在前），综合判断与判断句同 4 区 */
   #reader.mode-deep .xp-temp { order: 3; margin-top: 16px; }
   #reader.mode-deep .xp-verdict { order: 4; margin-top: 26px; max-width: 640px; font-size: 16px; }
-  #reader.mode-deep .xp-ev-block { order: 10; margin-top: 24px; }
+  #reader.mode-deep .xp-ev-block { order: 11; margin-top: 24px; }
   /* 深读模式：核验面板排在 web-evidence(10) 之后、延伸阅读(11) 之前 */
-  #reader.mode-deep .stamp-wrap { order: 10; margin-top: 22px; }
+  #reader.mode-deep .stamp-wrap { order: 11; margin-top: 22px; }
   .stamp.found { color: var(--green); }
   .stamp.miss { color: var(--violet); }
   .stamp.hot { color: var(--orange); }
@@ -656,7 +656,7 @@
   /* 跨平台核验显式入口：和印章联动同一个面板 */
   .xp-open-btn { margin-top: 14px; padding: 6px 15px; border: 1px dashed rgba(36,130,79,.45); border-radius: 999px; background: rgba(36,130,79,.06); color: var(--green); font-size: 12.5px; font-weight: 600; cursor: pointer; align-self: flex-start; }
   .xp-open-btn:hover { background: rgba(36,130,79,.12); }
-  #reader.mode-deep .xp-open-btn { order: 10; margin-top: 22px; }
+  #reader.mode-deep .xp-open-btn { order: 11; margin-top: 22px; }
   .vote-result.orange { border-left: 3px solid var(--orange); }
   .vote-result.melon { border-left: 3px solid #9aa2aa; }
   .vote-result .again { margin-left: 8px; padding: 0; border: 0; background: none; color: var(--muted); font-size: 11.5px; cursor: pointer; text-decoration: underline; }
@@ -676,10 +676,10 @@
   .lou-actions .lou-copy { border: 1px solid var(--ink); background: var(--ink); color: #fff; }
   .lou-actions .lou-go { border: 1px solid rgba(5,109,232,.4); background: #fff; color: var(--blue); }
   .lou-actions .lou-go.disabled { border-color: var(--line); color: var(--muted); pointer-events: none; }
-  /* 吃瓜判决卡：按钮 + 弹层 */
-  .melon-btn { margin-top: 12px; padding: 6px 16px; border: 1px dashed rgba(183,96,24,.5); border-radius: 999px; background: rgba(183,96,24,.06); color: var(--orange); font-size: 12.5px; font-weight: 600; cursor: pointer; }
-  .melon-btn:hover { background: rgba(183,96,24,.12); }
-  #reader.mode-deep .melon-btn { order: 13; margin-top: 26px; align-self: flex-start; }
+  /* 吃瓜判决卡：全站唯一能导出可分享长图的功能，按钮用实底强调，和其余仅做展开/折叠的 ghost 按钮区分开 */
+  .melon-btn { margin-top: 12px; padding: 7px 18px; border: 0; border-radius: 999px; background: var(--orange); color: #fff; font-size: 12.5px; font-weight: 600; cursor: pointer; box-shadow: 0 2px 8px rgba(183,96,24,.28); }
+  .melon-btn:hover { background: #a2560f; }
+  #reader.mode-deep .melon-btn { order: 10; margin-top: 26px; align-self: flex-start; }
   .melon-modal { position: fixed; inset: 0; z-index: 80; display: none; align-items: center; justify-content: center; background: rgba(20,28,36,.55); padding: 20px; }
   .melon-modal.open { display: flex; }
   .melon-inner { width: min(520px, 100%); max-height: 92vh; overflow: auto; background: var(--paper); border-radius: 18px; padding: 18px; box-shadow: 0 30px 100px rgba(20,28,36,.3); }
@@ -695,7 +695,7 @@
   .persona-chip.on { border-color: var(--blue); background: rgba(5,109,232,.08); color: var(--blue); font-weight: 600; }
   .persona-status { flex-basis: 100%; font-size: 11.5px; color: var(--muted); min-height: 16px; }
   /* 深读模式 flex 排序：捡漏卡排进「缺口/核验」之后、延伸阅读之前 */
-  #reader.mode-deep .lou-block { order: 12; margin-top: 30px; }
+  #reader.mode-deep .lou-block { order: 13; margin-top: 30px; }
   /* 深读模式配齐钩子层：锐评/看山/印章/站队全在场，只藏速览专属的 PK 气泡与看点行 */
   #reader.mode-deep .hook, #reader.mode-deep .pk { display: none; }
   /* 锐评 = 深读的 standfirst：标签行之后、判断 lede 之前 */
@@ -1226,7 +1226,7 @@
     var footerEl = document.querySelector('footer');
     if (footerEl) {
       var entry = el('p', 'showcase-entry');
-      var entryLink = el('a', null, '全功能示例：人工整理历史快照（含多平台聚合） →');
+      var entryLink = el('a', null, '全功能示例：人工整理历史快照（锐评/站队/吃瓜判决卡/楼上捡漏齐全） →');
       entryLink.href = 'showcase/';
       entry.appendChild(entryLink);
       footerEl.appendChild(entry);

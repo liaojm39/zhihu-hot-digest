@@ -141,6 +141,7 @@ npm run test:frontend
 
 - **AI 辅助开发**：本作品由学生团队完成，开发过程全程使用 AI 辅助编程（结对 AI + 人工验收），工具链说明见 [docs/ops.md](docs/ops.md#研发工具链)。
 - **数据来源**：知乎开放平台 API（热榜、站内搜索）与知乎直答；延伸阅读链接以知乎搜索 API 真实返回的站内链接为主，仅在“待验证”条目启用 `web_evidence` 时附带少量经校验的外部来源。
+- **刘看山形象素材**：页面中使用的知乎吉祥物“刘看山”视觉素材（`demo/assets/` 下 `kanshan-*`、`ks-*` 系列文件）版权归知乎所有，本项目在黑客松框架下仅用于非商业的参赛展示，不主张任何权利；具体素材来源（赛事物料包 / 官方公开发布渠道 / 团队自绘）待团队核实后补充记录于 [docs/ops.md](docs/ops.md#刘看山素材来源)。
 - **开源组件**：Flask（BSD-3-Clause）、gunicorn（MIT），通过 pip 引入，未修改源码。
 - **设计打磨**：页面视觉参考开源 Skill [heydamir/unslop](https://github.com/heydamir/unslop)（作者 Damir Sokolovsky，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）进行九层审查，未执行其第三方脚本。
 - **README 文案**：参考 [MohamedAbdallah-14/unslop](https://github.com/MohamedAbdallah-14/unslop)（MIT）的自然语言清理原则；保留命令、路径、数字与技术事实，未使用 AI 检测规避功能。
