@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-01 12:36",
-  "archive_files": 9,
-  "tracked_days": 11,
+  "generated_at": "2026-12-02 20:24",
+  "archive_files": 10,
+  "tracked_days": 12,
   "missing_dates": [
     "2026-11-22",
     "2026-11-23"
   ],
   "topics": [
     {
-      "topic_id": "jensen-huang-nvidia",
+      "topic_id": "entity:黄仁勋",
       "origin": "auto_archive",
-      "title": "如何看待黄仁勋辟谣特朗普施压复职说法，称是董事会自主作出决定？二人口径为何不一致？",
+      "title": "黄仁勋结束 12 小时闭门质询、否认泄密，特朗普说没问题就让他回去工作，这场调查本质是在争什么？",
       "question_id": "2108601916930225865",
       "question_ids": [
         "2108601916930225865",
         "2108869758925923750",
-        "2108890432125888397"
+        "2108890432125888397",
+        "2111444233164953561"
       ],
-      "days": 2,
-      "appearances": 2,
+      "days": 3,
+      "appearances": 3,
       "dates": [
         "2026-11-25",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-02"
       ],
-      "state_changes": 2,
+      "state_changes": 3,
       "has_state_change": true,
-      "state_label": "有真分歧",
-      "latest_state_label": "有真分歧",
+      "state_label": "待验证",
+      "latest_state_label": "待验证",
       "status_flow": [
         "dispute",
         "verify",
-        "dispute"
+        "dispute",
+        "verify"
       ],
       "entities": [
         "黄仁勋"
       ],
-      "key_answer": {
-        "title": "美时事评论员:黄仁勋离职源于诚信,复职亦是诚信? - 知乎",
-        "url": "https://zhuanlan.zhihu.com/p/2108474267847476880?utm_medium=openapi_platform&utm_source=b38f6831b176"
-      },
+      "key_answer": null,
       "ext_ref": [],
       "nodes": [
         {
@@ -88,35 +88,110 @@
             "url": "https://zhuanlan.zhihu.com/p/2108474267847476880?utm_medium=openapi_platform&utm_source=b38f6831b176"
           },
           "ext_ref": []
+        },
+        {
+          "date": "2026-12-02",
+          "date_label": "12月2日",
+          "rank": 6,
+          "title": "黄仁勋结束 12 小时闭门质询、否认泄密，特朗普说没问题就让他回去工作，这场调查本质是在争什么？",
+          "question_id": "2111444233164953561",
+          "state": "verify",
+          "status": "verify",
+          "state_label": "待验证",
+          "hook": "黄仁勋结束 12 小时闭门质询、否认泄密，特朗普",
+          "key_answer": null,
+          "ext_ref": []
         }
       ],
       "question_url": "https://www.zhihu.com/question/2108601916930225865",
       "related_past": [
         {
-          "title": "民主党领袖说共和党在捂盖子,外交事务委员会说:黄仁勋会宣誓 - 知乎",
-          "url": "https://zhuanlan.zhihu.com/p/2110992246732603735?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "title": "黄仁勋至暗时刻!遭12小时闭门质询,这次真悬了? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2111500937047061238?utm_medium=openapi_platform&utm_source=b38f6831b176",
           "question_id": "",
-          "edit_time": 1796080497,
+          "edit_time": 1796201210,
+          "edit_date": "2026-12-02"
+        },
+        {
+          "title": "黄仁勋:不相信自己曾泄露过任何敏感或机密信息 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2111449703497913373?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "question_id": "",
+          "edit_time": 1796188838,
+          "edit_date": "2026-12-02"
+        },
+        {
+          "title": "“宫斗”开始了,黄仁勋连发两记大招 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2111124330637701925?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "question_id": "",
+          "edit_time": 1796111654,
           "edit_date": "2026-12-01"
-        },
-        {
-          "title": "继续“狩猎”黄仁勋 - 知乎",
-          "url": "https://zhuanlan.zhihu.com/p/2110840729388041018?utm_medium=openapi_platform&utm_source=b38f6831b176",
-          "question_id": "",
-          "edit_time": 1796044047,
-          "edit_date": "2026-11-30"
-        },
-        {
-          "title": "马斯克惺惺相惜黄仁勋 - 知乎",
-          "url": "https://zhuanlan.zhihu.com/p/2109650705141310347?utm_medium=openapi_platform&utm_source=b38f6831b176",
-          "question_id": "",
-          "edit_time": 1795759973,
-          "edit_date": "2026-11-27"
         }
       ]
     }
   ],
   "archives": [
+    {
+      "date": "2026-12-02",
+      "date_label": "12月2日",
+      "item_count": 10,
+      "status_counts": {
+        "dispute": 3,
+        "consensus": 3,
+        "verify": 4
+      },
+      "items": [
+        {
+          "title": "怎么评价印度最穷邦比哈尔邦的议员阿南特.辛格给自己的女儿举办婚礼，超过40万人在婚礼上争夺免费食物?",
+          "status": "consensus",
+          "url": "https://www.zhihu.com/question/2110360942190109969?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "黄渤称几乎没戏可拍，横店影视剧组供给大幅收缩，内娱演员是否进入失业时代？",
+          "status": "dispute",
+          "url": "https://www.zhihu.com/question/2108890123911942976?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "DeepSeek 宣称开源生产级昇腾推理代码，官方放出对比图中的「某竞品」可能是谁？",
+          "status": "verify",
+          "url": "https://www.zhihu.com/question/2111232289988244549?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "广电总局部署微短剧专项治理，大幅降低「霸总」「重生」「逆袭」「甜宠」等内容占比，释放了什么信号？",
+          "status": "consensus",
+          "url": "https://www.zhihu.com/question/2111419011351237014?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "腾讯拟 2027 年起全员默认使用混元大模型，限制外部模型调用，落地有哪些难点？",
+          "status": "verify",
+          "url": "https://www.zhihu.com/question/2111209674884256712?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "黄仁勋结束 12 小时闭门质询、否认泄密，特朗普说没问题就让他回去工作，这场调查本质是在争什么？",
+          "status": "verify",
+          "url": "https://www.zhihu.com/question/2111444233164953561?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "大闹天宫的时候猴哥真的占理吗？",
+          "status": "dispute",
+          "url": "https://www.zhihu.com/question/469971014?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "西蒙斯走了、芒格走了、巴菲特也走了，这是否意味着一个投资时代的落幕？",
+          "status": "dispute",
+          "url": "https://www.zhihu.com/question/2111375914898384865?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "英国演员迈克尔·凯恩去世终年 93 岁，你对他的哪部作品印象最深？",
+          "status": "consensus",
+          "url": "https://www.zhihu.com/question/2111313491462198934?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "转转就「RTX5090 回收报价过低」一事道歉，承诺会全面整改回收业务，能挽回用户信任吗？",
+          "status": "verify",
+          "url": "https://www.zhihu.com/question/2111126726415800076?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "date_label": "12月1日",

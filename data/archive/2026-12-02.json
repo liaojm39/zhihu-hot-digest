@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-02",
+  "source": "live",
+  "archived_at": "2026-12-02 20:24",
+  "items": [
+    {
+      "rank": 1,
+      "title": "怎么评价印度最穷邦比哈尔邦的议员阿南特.辛格给自己的女儿举办婚礼，超过40万人在婚礼上争夺免费食物?",
+      "question_url": "https://www.zhihu.com/question/2110360942190109969?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "consensus",
+      "claim_type": "",
+      "background": "2026年11月25日，比哈尔邦议员阿南特·辛格为小女儿举办婚礼，宣布无需请柬、来者皆可赴宴，约40万人到场，道路拥堵、现场哄抢食物，引发全球关注。辛格身负28起刑案，婚礼后数日须按最高法院命令投案。",
+      "focus": "舆论并不争辩事件真假或排场大小，真正的问题是：这场婚礼是慈善炫富，还是地方强人的政治动员？",
+      "consensus": "站内对基本事实无异议：婚礼规模约40万人、现场失控哄抢、辛格背负28起刑案且婚礼后须向最高法院投案。",
+      "sides": [],
+      "gap": "婚礼实际支出与资金来源的官方账目或选举监管机构调查结论；辛格12月1日是否按期投案的法院记录。出处：比哈尔邦选举委员会资产申报文件、印度最高法院相关案件卷宗。",
+      "reading": [
+        {
+          "title": "怎么评价印度最穷邦比哈尔邦的议员阿南特.辛格给自己的女儿举办婚礼,超过40万人在婚礼上争夺免费食物? - 知乎",
+          "url": "https://www.zhihu.com/question/2110360942190109969/answer/2111068573175173626?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "澎湃新闻援引法新社、《卫报》，事实细节与刑案背景最完整可靠"
+        },
+        {
+          "title": "印度最大的问题是什么? - 知乎",
+          "url": "https://www.zhihu.com/question/2104883327966647687/answer/2109750383665074770?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "梳理被开除党籍、保释撤销到婚礼的时间线，解释动机逻辑"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 2,
+      "title": "黄渤称几乎没戏可拍，横店影视剧组供给大幅收缩，内娱演员是否进入失业时代？",
+      "question_url": "https://www.zhihu.com/question/2108890123911942976?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "inference",
+      "background": "黄渤在《热浪之外》称今年几乎没戏可拍，同期横店周均在拍剧组降至22.75组、同比约降25%，群演通告锐减，由此引出“演员失业时代”之问。",
+      "focus": "黄渤的“没戏拍”究竟是主动挑本子，还是行业性失业的信号？两者是否被混为一谈？",
+      "consensus": "双方都不否认横店剧组供给收缩、腰部及以下演员通告锐减是真实存在的行业困境。",
+      "sides": [
+        {
+          "label": "结构收缩派",
+          "claim": "剧组与岗位总量确实在塌缩，AI短剧挤压真人中低成本剧组，底层群演和中腰部演员无活可干，这才是失业讨论的实质。",
+          "evidence": [
+            {
+              "title": "“明星失业”冲上热搜,娱乐圈最大的泡沫终于破了 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2055196563908178793?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "当观众不再为流量买单，娱乐圈开始还债了。中国影视行业正在经历一次迟到了十年的市场纠偏。"
+            }
+          ]
+        },
+        {
+          "label": "选择错位派",
+          "claim": "头部演员从不缺邀约，黄渤是挑不到好本子主动减产，把他和横店群演捆在一起谈失业，是把两种处境混为一谈。",
+          "evidence": [
+            {
+              "title": "黄渤称几乎没戏可拍,横店影视剧组供给大幅收缩,内娱演员是否进入失业时代? - 知乎",
+              "url": "https://www.zhihu.com/question/2108890123911942976/answer/2111495148609746910?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "这两年影视行业确实比较惨淡，不过黄渤的情况是相对特殊的。 作为知名演员他没戏拍主要是自己的问题。"
+            }
+          ]
+        }
+      ],
+      "gap": "横店剧组与群演通告的官方统计口径（如东阳市政府或横店影视产业协会年度报告）；同时需平台2026年长剧立项与开机数据，前者见于当地统计公报，后者见于各平台财报或招商会材料。",
+      "reading": [
+        {
+          "title": "黄渤称几乎没戏可拍,横店影视剧组供给大幅收缩,内娱演员是否进入失业时代? - 知乎",
+          "url": "https://www.zhihu.com/question/2108890123911942976/answer/2111063176833979494?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "用具体数据拆开头部与底层两种“没戏拍”，可直接对照失业说法。"
+        },
+        {
+          "title": "“明星失业”冲上热搜,娱乐圈最大的泡沫终于破了 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2055196563908178793?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "给出剧组、群演通告与AI短剧占比的量化链条，便于核查前提。"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 3,
+      "title": "DeepSeek 宣称开源生产级昇腾推理代码，官方放出对比图中的「某竞品」可能是谁？",
+      "question_url": "https://www.zhihu.com/question/2111232289988244549?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "12月1日，DeepSeek开源DeepInfer在华为昇腾950DT平台上的生产级推理代码，并公布基于V4.1 Flash生产流量的实测对比表，其中一列竞品被匿名为「某竞品」，引发对其身份及对比是否公正的追问。",
+      "focus": "官方对比图中匿名的「某竞品」究竟对应哪款英伟达产品，现有公开材料是否足以锁定其具体型号。",
+      "consensus": "DeepSeek官方部署问答文档写明昇腾950DT-PC16 UBL128为17.6美元、SM100为47.5美元，仓库硬件清单仅列昇腾950与NVIDIA…",
+      "sides": [],
+      "gap": "DeepSeek DeepInfer仓库doc/inference_deployment_qa.md及硬件清单，见github.com/deepseek-ai。",
+      "reading": [
+        {
+          "title": "DeepSeek开源昇腾生产级推理代码,做到全球第一梯队低延迟和经济性,会加速国内大模型换国产算力吗? - 知乎",
+          "url": "https://www.zhihu.com/question/2111459678001558882/answer/2111503268471903613?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "拆解「每卡收入」口径，指出对比表不含成本，最接近真问题"
+        },
+        {
+          "title": "DeepSeek 宣称开源生产级昇腾推理代码,官方放出对比图中的「某竞品」可能是谁? - 知乎",
+          "url": "https://www.zhihu.com/question/2111232289988244549/answer/2111242034862466817?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "给出官方文档原文出处，可直接用于核验竞品身份"
+        }
+      ],
+      "web_evidence": {
+        "query": "DeepSeek 宣称开源生产级昇腾推理代码 官方放出对比图中的 某竞品 可… DeepSeek DeepInfer仓库doc/inference_deplo…",
+        "checked_at": "2026-12-02 20:19",
+        "status": "skipped"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "广电总局部署微短剧专项治理，大幅降低「霸总」「重生」「逆袭」「甜宠」等内容占比，释放了什么信号？",
+      "question_url": "https://www.zhihu.com/question/2111419011351237014?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "consensus",
+      "claim_type": "",
+      "background": "2026年12月1日，国家广播电视总局召开微短剧专项治理推进会，部署八项治理举措，要求大幅降低霸总、重生、逆袭、甜宠、穿越等题材占比，算法不得优先推送，年底前取消看剧送现金，并落实凡播必审、全量人审。",
+      "focus": "监管同时收紧内容、算法分发和看剧送现金商业模式之后，行业实际执行落点与边界在哪里，而非表态本身。",
+      "consensus": "站内对治理方向无实质分歧：主流声音认为整顿针对流量至上与套路同质化，且审核、算法、防沉迷的组合措施已经明确。",
+      "sides": [],
+      "gap": "《微短剧发展管理办法》实施细则尚未公布；各平台执行八项举措后的题材占比、下架数量等具体数据需待广电总局官网或平台官方公告披露。",
+      "reading": [
+        {
+          "title": "短剧整顿落地:已经大到不能不管了? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2111523408190230541?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "拆解看剧送现金模式与算法分发如何被切断，是理解监管落点的关键"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 5,
+      "title": "腾讯拟 2027 年起全员默认使用混元大模型，限制外部模型调用，落地有哪些难点？",
+      "question_url": "https://www.zhihu.com/question/2111209674884256712?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "2026年12月起腾讯在非技术岗试点将外部模型额度压至总额度10%、默认使用混元Hy4，2027年1月起全员默认混元、外部模型需额外申请，技术岗暂不强制切换。腾讯知情人士称属内部AI资源配置优化，官方未正式确认。",
+      "focus": "“全员默认混元”的通知真实性本身待核实，而非已坐实的既定政策；讨论落地难点前须先确认通知存在。",
+      "consensus": "多源一致：非技术岗12月1日起外部额度压至10%、2027年1月全员默认混元需申请外模、T族暂不统一切换、腾讯内部定性为AI资源优化；但腾讯未正式回应。",
+      "sides": [],
+      "gap": "腾讯官方对该内部通知的正式回应或声明（发布渠道：腾讯官方、21世纪经济报道/科创板日报后续报道）；官方不回应该传闻即无法确认。",
+      "reading": [
+        {
+          "title": "腾讯拟 2027 年起全员默认使用混元大模型,限制外部模型调用,落地有哪些难点? - 知乎",
+          "url": "https://www.zhihu.com/question/2111209674884256712/answer/2111443613464973909?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "用财报与Hy4官方评测拆解非技术岗可切、技术岗暂缓的逻辑"
+        },
+        {
+          "title": "腾讯拟 2027 年起全员默认使用混元大模型,限制外部模型调用,落地有哪些难点? - 知乎",
+          "url": "https://www.zhihu.com/question/2111209674884256712/answer/2111492943068583774?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "揭示申请制导致失败样本外流、反馈闭环断裂的机制风险"
+        }
+      ],
+      "web_evidence": {
+        "query": "腾讯拟 2027 年起全员默认使用混元大模型 限制外部模型调用 落地有哪些难点 腾讯官方对该内部通知的正式回应或声明 发布渠道 腾讯官方 21世纪经济报道/科…",
+        "checked_at": "2026-12-02 20:20",
+        "status": "skipped"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "黄仁勋结束 12 小时闭门质询、否认泄密，特朗普说没问题就让他回去工作，这场调查本质是在争什么？",
+      "question_url": "https://www.zhihu.com/question/2111444233164953561?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "暂无解读。",
+      "focus": "暂无聚焦问题。",
+      "consensus": "",
+      "sides": [],
+      "gap": "暂无可补的拼图。",
+      "reading": [],
+      "web_evidence": null
+    },
+    {
+      "rank": 7,
+      "title": "大闹天宫的时候猴哥真的占理吗？",
+      "question_url": "https://www.zhihu.com/question/469971014?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "value",
+      "background": "《西游记》热榜话题围绕孙悟空大闹天宫是否「占理」展开：一方认为其取兵器、闹天宫已属越界违约，另一方则从反抗压迫、天庭用人不当角度为其辩护。",
+      "focus": "以「天条」还是以「反抗压迫」为评判尺度，决定猴哥闹天宫是否正当。",
+      "consensus": "双方都不否认猴哥取走定海神针、搅乱蟠桃会等行为客观存在，也不否认天庭曾授予其弼马温等职位。",
+      "sides": [
+        {
+          "label": "违理派",
+          "claim": "猴哥取走龙宫定海神针还逼龙王凑装备，又违背天条另立天庭，从行为上就不占理，天庭惩戒有依据。",
+          "evidence": [
+            {
+              "title": "大闹天宫的时候猴哥真的占理吗? - 知乎",
+              "url": "https://www.zhihu.com/question/469971014/answer/2111465621103842322?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "不占理，而且是从头到尾都不占理。 他上天之前干了什么？ 去东海龙宫讨要兵器，拿了人家的定海神针不算，硬赖着不走，逼着老…"
+            },
+            {
+              "title": "大闹天宫的时候猴哥真的占理吗? - 知乎",
+              "url": "https://www.zhihu.com/question/469971014/answer/3544999709?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "在这个屁股里，“天条”就是理；你违背了“天条”你就不占理。 猴哥那都不光是违背天条了，它还是“另立天庭”，可谓大逆不道。"
+            }
+          ]
+        },
+        {
+          "label": "占理派",
+          "claim": "天庭封弼马温等安排本就不良善，猴哥是受轻视后才反抗，其行为有反抗压迫的正当性，故算正面人物。",
+          "evidence": [
+            {
+              "title": "悟空被压五百年出来后为什么没有黑化,依然还是阳光开朗大男孩? - 知乎",
+              "url": "https://www.zhihu.com/question/667118587/answer/3628731577?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "第一问题，大闹天宫到底猴子占不占理？如果不占理，那么孙悟空算什么正面人物？如果占理？"
+            },
+            {
+              "title": "孙悟空大闹天宫时,为何没能推翻天庭? - 知乎",
+              "url": "https://www.zhihu.com/question/2101633124060880994/answer/2103495892443590877?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "呵呵… 这可不能瞎说！ 你大概是误解孙悟空了。 孙悟空当年只是想出口气而已，并没有造反的心呀。"
+            }
+          ]
+        }
+      ],
+      "gap": "吴承恩《西游记》原著相关回目原文（如第五回「乱蟠桃大圣偷丹」等），可从通行本《西游记》或中国哲学书电子化计划等古籍数据库核对。",
+      "reading": [
+        {
+          "title": "大闹天宫的时候猴哥真的占理吗? - 知乎",
+          "url": "https://www.zhihu.com/question/469971014/answer/2111465621103842322?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "从具体行为逐条论证不占理，论据扎实"
+        },
+        {
+          "title": "悟空被压五百年出来后为什么没有黑化,依然还是阳光开朗大男孩? - 知乎",
+          "url": "https://www.zhihu.com/question/667118587/answer/3628731577?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "正面回应「占理与否」与正面人物评价的关联"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 8,
+      "title": "西蒙斯走了、芒格走了、巴菲特也走了，这是否意味着一个投资时代的落幕？",
+      "question_url": "https://www.zhihu.com/question/2111375914898384865?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "impression",
+      "background": "2026年12月1日伯克希尔·哈撒韦公告，名誉董事长沃伦·巴菲特在奥马哈离世，享年96岁；此前芒格于2023年11月、西蒙斯于2024年5月先后去世，三位投资标志性人物相继离场，引发“投资时代是否落幕”的讨论。",
+      "focus": "三人离世究竟终结的是被传奇人物定义的特定历史阶段，还是价值投资与量化方法本身的有效性？",
+      "consensus": "三位大师集中涌现的时代确实在远去；伯克希尔与文艺复兴两家机构仍在运转，价值投资和量化投资的方法仍在被实践。",
+      "sides": [
+        {
+          "label": "阶段终结派",
+          "claim": "大师赖以成名的信息不对称、市场结构简单等底层条件已消失，算法交易主导市场，那个英雄辈出的特定窗口期确实关闭了。",
+          "evidence": [
+            {
+              "title": "股神巴菲特去世,享年96岁,你对他有哪些记忆?如何评价他的投资生涯及其对全球金融市场的影响? - 知乎",
+              "url": "https://www.zhihu.com/question/2111356537406842306/answer/2111360551515444453?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "西蒙斯走了、芒格走了、巴菲特也走了。一个时代结束了。 回忆一下，巴菲特最后一次股东大会时给的5条建议。"
+            }
+          ]
+        },
+        {
+          "label": "方法延续派",
+          "claim": "落幕的是被传奇人物定义的阶段，不是资本市场；机构在运转，价值投资与量化方法仍在延续，人性也难根本改变。",
+          "evidence": [
+            {
+              "title": "巴菲特、芒格、西蒙斯相继离世,三种赚钱方式一起消失了 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2111402548510863620?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "恐惧和贪婪都失去了对象，剩下的就只有反应速度了。 3 好在被动和量化至少还在跟人比拼效率。 真正的新变量是AI。"
+            }
+          ]
+        }
+      ],
+      "gap": "伯克希尔2026年三季报（13F持仓与现金储备）及文艺复兴同期13F，可从SEC EDGAR数据库或两家机构官网投资者关系页获取。",
+      "reading": [
+        {
+          "title": "巴菲特、芒格、西蒙斯相继离世,三种赚钱方式一起消失了 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2111402548510863620?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "用机构存续与交班事实拆解“时代落幕”的前提"
+        },
+        {
+          "title": "股神巴菲特去世,享年96岁,你对他有哪些记忆?如何评价他的投资生涯及其对全球金融市场的影响? - 知乎",
+          "url": "https://www.zhihu.com/question/2111356537406842306/answer/2111360551515444453?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "从AI与量化视角解释“不可传播”的新赢家逻辑"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 9,
+      "title": "英国演员迈克尔·凯恩去世终年 93 岁，你对他的哪部作品印象最深？",
+      "question_url": "https://www.zhihu.com/question/2111313491462198934?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "consensus",
+      "claim_type": "",
+      "background": "2026年12月1日，英国演员迈克尔·凯恩在伦敦家中去世，享年93岁，家属与经纪团队发布声明。他曾两获奥斯卡最佳男配角，晚年以诺兰《蝙蝠侠》三部曲中的管家阿尔弗雷德为年轻观众熟知。",
+      "focus": "热榜标题问的是个人作品印象，站内并无对立立场，真正缺的是权威讣告与作品年表这类一手信息。",
+      "consensus": "站内一致认可凯恩去世的事实，公认其代表角色为《黑暗骑士》三部曲的管家阿尔弗雷德，并普遍承认他两次获奥斯卡最佳男配角、作品跨度极广。",
+      "sides": [],
+      "gap": "BBC、路透等媒体讣告及英国电影学院奖（BAFTA）演员档案，用于核实逝世日期、获奖记录和完整作品年表，可在BBC News官网、BAFTA官网查询。",
+      "reading": [
+        {
+          "title": "英国传奇演员迈克尔凯恩逝世享年 93 岁,两获奥斯卡最佳男配角,你对他哪部作品印象最深? - 知乎",
+          "url": "https://www.zhihu.com/question/2111331730275692947/answer/2111368921576220582?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "集中说明阿尔弗雷德一角为何成为一代影迷的记忆锚点"
+        },
+        {
+          "title": "阿福走了,凯恩最好的几部,其实藏在没什么人看的旧片里 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2111526062186353919?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "跳出热门角色，梳理被忽视的早期代表作，适合深挖"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 10,
+      "title": "转转就「RTX5090 回收报价过低」一事道歉，承诺会全面整改回收业务，能挽回用户信任吗？",
+      "question_url": "https://www.zhihu.com/question/2111126726415800076?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "2026年8月，转转旗下博主“收手机的CC”上门回收RTX 5090D V2，成片报价13500元，远低于同期二手行情；网友逐帧复盘发现现场口型疑似为8888元。12月1日转转发布《给所有B站朋友的一封信》致歉，归因于7月拍摄、8月发布间显卡价格波动未及时更新，并承诺整改回收业务。",
+      "focus": "争议的症结不在“报价该不该高”，而在成片报价是否被后期改动，以及道歉信回避了这一关键事实。",
+      "consensus": "转转承认成片13500元报价不妥并致歉，归因于拍摄与发布间价格波动未及时更新；同步宣布全程录音、优化报价时效、暂停B站中插广告。",
+      "sides": [],
+      "gap": "转转涉事视频的原始拍摄素材、原始估价单与音频修改记录；出处为转转官方或B站原始视频及平台后台记录，目前均未公开。",
+      "reading": [
+        {
+          "title": "一张显卡报价13500,转转道歉信里没提8888 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2111463066793726547?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "完整梳理口型与配音疑点及官方回应未触及之处"
+        }
+      ],
+      "web_evidence": {
+        "query": "转转就 RTX5090 回收报价过低 一事道歉 承诺会全面整改回收业务 能挽… 转转涉事视频的原始拍摄素材 原始估价单与音频修改记录 出处为转转官方或B站原始…",
+        "checked_at": "2026-12-02 20:22",
+        "status": "skipped"
+      }
+    }
+  ]
+}
