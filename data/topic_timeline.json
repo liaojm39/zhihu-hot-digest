@@ -1,10 +1,11 @@
 {
-  "generated_at": "2026-12-02 20:24",
-  "archive_files": 10,
-  "tracked_days": 12,
+  "generated_at": "2026-12-04 00:27",
+  "archive_files": 11,
+  "tracked_days": 14,
   "missing_dates": [
     "2026-11-22",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-12-03"
   ],
   "topics": [
     {
@@ -106,30 +107,92 @@
       "question_url": "https://www.zhihu.com/question/2108601916930225865",
       "related_past": [
         {
-          "title": "黄仁勋至暗时刻!遭12小时闭门质询,这次真悬了? - 知乎",
-          "url": "https://zhuanlan.zhihu.com/p/2111500937047061238?utm_medium=openapi_platform&utm_source=b38f6831b176",
-          "question_id": "",
-          "edit_time": 1796201210,
-          "edit_date": "2026-12-02"
+          "title": "英伟达曾称没有让黄仁勋复职的打算,仅6天过去又请黄仁勋出山,推动黄仁勋复职的最大因素是什么? - 知乎",
+          "url": "https://www.zhihu.com/question/2108322413100520012/answer/2108865855673188954?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "question_id": "2108322413100520012",
+          "edit_time": 1795572800,
+          "edit_date": "2026-11-25"
         },
         {
-          "title": "黄仁勋:不相信自己曾泄露过任何敏感或机密信息 - 知乎",
-          "url": "https://zhuanlan.zhihu.com/p/2111449703497913373?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "title": "黄仁勋回归后首场全员大会:向员工致歉,承诺接受评估,再谈接班计划 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2108852873417249340?utm_medium=openapi_platform&utm_source=b38f6831b176",
           "question_id": "",
-          "edit_time": 1796188838,
-          "edit_date": "2026-12-02"
+          "edit_time": 1795569756,
+          "edit_date": "2026-11-25"
         },
         {
-          "title": "“宫斗”开始了,黄仁勋连发两记大招 - 知乎",
-          "url": "https://zhuanlan.zhihu.com/p/2111124330637701925?utm_medium=openapi_platform&utm_source=b38f6831b176",
-          "question_id": "",
-          "edit_time": 1796111654,
-          "edit_date": "2026-12-01"
+          "title": "特朗普再提议英伟达重聘黄仁勋,为何特朗普多次公开力挺黄仁勋?如何理解他所说的黄仁勋复职对美国是最优选? - 知乎",
+          "url": "https://www.zhihu.com/question/2108179333441217871/answer/2108620847611172506?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "question_id": "2108179333441217871",
+          "edit_time": 1795514386,
+          "edit_date": "2026-11-24"
         }
       ]
     }
   ],
   "archives": [
+    {
+      "date": "2026-12-04",
+      "date_label": "12月4日",
+      "item_count": 10,
+      "status_counts": {
+        "dispute": 3,
+        "consensus": 2,
+        "verify": 5
+      },
+      "items": [
+        {
+          "title": "张水华破个人纪录夺冠后辞职专心跑步，一个多月奖金超 26 万，普通人效仿可行吗？",
+          "status": "consensus",
+          "url": "https://www.zhihu.com/question/2107849582583600911?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "怎么看亚马逊、Anthropic、苹果、谷歌、微软、OpenAI 呼吁迁移到NIST后量子密码标准？",
+          "status": "verify",
+          "url": "https://www.zhihu.com/question/2111808670300364928?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "男子称因拒二房东年租从两千暴涨至两万，遭其泼粪围车，这种涨租幅度合理吗？二房东会面临哪些法律处罚？",
+          "status": "consensus",
+          "url": "https://www.zhihu.com/question/2111509353458917391?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "如何看待两支华人社区队伍通过AI和公众协作尝试证明哥德巴赫猜想，几乎同时攻克了全体偶数「1+2」?",
+          "status": "verify",
+          "url": "https://www.zhihu.com/question/2111218798225253899?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "如何评价Minimax 发布的模型 M4？",
+          "status": "verify",
+          "url": "https://www.zhihu.com/question/2111840738552047329?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "存在「唱功好，但难听」的人吗？",
+          "status": "dispute",
+          "url": "https://www.zhihu.com/question/2101721417427563447?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "巴菲特身家千亿却几十年住在奥马哈的老房子里，他为什么对消费毫无兴趣？",
+          "status": "verify",
+          "url": "https://www.zhihu.com/question/2111377648815548354?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "AI打破了教授的知识垄断，让大学教授丧失了大部分价值，大学教授这个职业会不会没落？",
+          "status": "dispute",
+          "url": "https://www.zhihu.com/question/2072279665423673173?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "RTX5070Ti 跌破万元大关，这个价位是否值得入手？",
+          "status": "verify",
+          "url": "https://www.zhihu.com/question/2111252385414882359?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "12306 新增「请不要为我分配静音车厢」选项，此举能减少乘客因乘车环境不同产生的矛盾吗？",
+          "status": "dispute",
+          "url": "https://www.zhihu.com/question/2111750607044474652?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "date_label": "12月2日",

@@ -1,0 +1,351 @@
+{
+  "date": "2026-12-04",
+  "source": "live",
+  "archived_at": "2026-12-04 00:27",
+  "items": [
+    {
+      "rank": 1,
+      "title": "张水华破个人纪录夺冠后辞职专心跑步，一个多月奖金超 26 万，普通人效仿可行吗？",
+      "question_url": "https://www.zhihu.com/question/2107849582583600911?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "consensus",
+      "claim_type": "",
+      "background": "张水华原为福建医科大学附属第一医院护士，2025年哈马赛后因调休言论引发争议并被医院处分，2026年1月辞职转为职业跑者。此后密集参赛，六至七周内拿下多站冠军，奖金累计超26万元，引发「普通人能否效仿」讨论。",
+      "focus": "争议不在「她行不行」，而在「26万奖金是不是可复制的收入样本」，即账面奖金与职业化真实成本、门槛之间的落差。",
+      "consensus": "站内基本不否认：张水华是具备国际健将水准的顶尖跑者，其成绩与连续作战能力远超普通爱好者，简单效仿不可行。",
+      "sides": [],
+      "gap": "其收入结构的一手凭证：品牌签约与代言合同、赛事出场费标准，可查世界田联精英标名单、中国田协赛事奖金办法及各赛事组委会公示。",
+      "reading": [
+        {
+          "title": "张水华破个人纪录夺冠后辞职专心跑步,一个多月奖金超 26 万,普通人效仿可行吗? - 知乎",
+          "url": "https://www.zhihu.com/question/2107849582583600911/answer/2111824695964320039?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "把奖金逐场拆开，并点出伤病与退赛的隐性成本"
+        },
+        {
+          "title": "前护士张水华 2026 南昌马拉松夺冠,赛后称「感冒了跑下来有点吃力」,如何评价她的表现? - 知乎",
+          "url": "https://www.zhihu.com/question/2105304033397362885/answer/2108854888214040642?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "拆解职业跑者四类收入来源，附圈内收入对照案例"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 2,
+      "title": "怎么看亚马逊、Anthropic、苹果、谷歌、微软、OpenAI 呼吁迁移到NIST后量子密码标准？",
+      "question_url": "https://www.zhihu.com/question/2111808670300364928?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "11月30日Anthropic发布四篇格密码学论文，称未发布模型找到更快求解部分格问题的理论量子算法；随后社交平台传出\"AI攻破RSA-2048\"，12月2日亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文联合声明支持尽快迁移至NIST后量子密码标准，同日N…",
+      "focus": "AI论文与传言究竟是否意味着现有加密被攻破，联合声明催迁移的真正依据是什么。",
+      "consensus": "Anthropic研究与各大密码机构评估一致：理论进展需尚不存在的量子计算机，未对已部署的ML-KEM、ML-DSA构成现实威胁。",
+      "sides": [],
+      "gap": "美国政府12月2日联合声明所提\"AI公司披露的、影响部分现用密码系统\"的发现，其具体算法与可复现技术细节。",
+      "reading": [
+        {
+          "title": "怎么看亚马逊、Anthropic、苹果、谷歌、微软、OpenAI 呼吁迁移到NIST后量子密码标准? - 知乎",
+          "url": "https://www.zhihu.com/question/2111808670300364928/answer/2111854426164049277?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "讲清传言反转与理论威胁的真实边界"
+        },
+        {
+          "title": "八大科技巨头罕见联合声明:从后量子密码到BTC 闪崩,这里面到底发生了什么 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2111974051350630419?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "区分公开论文、政府通报与未披露信息"
+        }
+      ],
+      "web_evidence": {
+        "query": "怎么看亚马逊 Anthropic 苹果 谷歌 微软 OpenAI 呼吁迁移到… 美国政府12月2日联合声明所提 AI公司披露的 影响部分现用密码系统 的发现…",
+        "checked_at": "2026-12-04 00:22",
+        "status": "skipped"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "男子称因拒二房东年租从两千暴涨至两万，遭其泼粪围车，这种涨租幅度合理吗？二房东会面临哪些法律处罚？",
+      "question_url": "https://www.zhihu.com/question/2111509353458917391?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "consensus",
+      "claim_type": "",
+      "background": "2026年12月1日，山东威海世昌大道343号门前公共停车区，一名二房东因租客龙先生拒绝将8平方米小屋年租从3000元涨至2万元、不再续租，向其三辆营运车泼粪围堵。龙先生报警并拒绝调解，田和派出所仍在办理。",
+      "focus": "涨租本身是否合法，以及泼粪围车这一行为应如何定性、面临哪些治安与民事责任。",
+      "consensus": "合同到期后二房东重新报价属市场议价自由，谈不拢租客可不续租；但泼粪围堵公共车位上的营运车已越过民事纠纷边界，站内一致认为应受治安处罚并承担民事赔偿，最终定性待…",
+      "sides": [],
+      "gap": "田和派出所对涉事二房东的行政处罚决定书，以及车辆清洗费用与停运损失的认定材料，出处为威海公安机关或属地派出所的官方通报。",
+      "reading": [
+        {
+          "title": "男子称因拒二房东年租从两千暴涨至两万,遭其泼粪围车,这种涨租幅度合理吗?二房东会面临哪些法律处罚? - 知乎",
+          "url": "https://www.zhihu.com/question/2111509353458917391/answer/2111534419026634010?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "完整拆解涨价合法性与泼粪的治安、刑事责任边界"
+        },
+        {
+          "title": "住房租赁条例公布,租户,房东,中介谁最慌? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1931288173364897096?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "区分寻衅滋事与故意毁坏财物，说明拒绝调解的后果"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 4,
+      "title": "如何看待两支华人社区队伍通过AI和公众协作尝试证明哥德巴赫猜想，几乎同时攻克了全体偶数「1+2」?",
+      "question_url": "https://www.zhihu.com/question/2111218798225253899?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "2026年11月23日知乎AI4S社群发起「哥德巴赫研究台」，把陈景润1966年「1+2」中「充分大偶数」的前提推向全体偶数；11月26至28日，四川大学本科生千早爱音与英国留学生团队Our Proof先后在广义黎曼猜想前提下交出候选证明。",
+      "focus": "「攻克全体偶数1+2」这个说法是否成立：它究竟是严格证明、GENI下形式化候选成果，还是被标题夸大的阶段性进展？",
+      "consensus": "两支队伍均借助广义黎曼猜想（GRH）推进显式化，尚未完成严格数学证明，也未经同行评审，更远未触及「1+1」；Lean核验也不等于数学界公认。",
+      "sides": [],
+      "gap": "Our Proof在Zenodo的预印本及其Lean代码核验说明，以及goldbach.tech平台的引理核验记录与千早爱音排除1的修订版构建结果，可从Zenodo、GitHub与goldbach…",
+      "reading": [
+        {
+          "title": "股神巴菲特去世,享年 96 岁;英国演员迈克尔凯恩去世,享年 93 岁;知乎答主发起「一起来证明哥德巴赫猜想」社区活动,完成全体偶数「1+2」证明|早报 20261203 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2111520515659780590?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "系统拆解「充分大」门槛与两队实际进度，最能校准标题"
+        },
+        {
+          "title": "2026年12月03日 热点速览|微博抖音双榜 TOP10 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2111792589900981110?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "逐条对比两队Lean核验范围与待补解析估计，材料最实"
+        }
+      ],
+      "web_evidence": {
+        "query": "如何看待两支华人社区队伍通过AI和公众协作尝试证明哥德巴赫猜想 几乎同时攻克… Our Proof在Zenodo的预印本及其Lean代码核验说明 以及gold…",
+        "checked_at": "2026-12-04 00:23",
+        "status": "skipped"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "如何评价Minimax 发布的模型 M4？",
+      "question_url": "https://www.zhihu.com/question/2111840738552047329?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "12月3日MiniMax上线旗舰模型M4（3T总参数、1M上下文）；此前内测demo已在X平台流传，带动公司港股盘中涨超20%。站内讨论集中在规格口径、benchmark归属与实测成色。",
+      "focus": "官方发布、内测demo与第三方跑分相互混杂，M4的真实能力与规格边界尚未被独立核实。",
+      "consensus": "M4已上线MiniMax Code与API，官方口径为3T总参数、1M上下文、主打长程编码；内测3D demo反馈整体偏正面。",
+      "sides": [],
+      "gap": "MiniMax官方模型卡、技术报告与评测报告全文，以及Artificial Analysis等第三方评测的M4跑分，可在官网文档页与arena类评测平台查证。",
+      "reading": [
+        {
+          "title": "如何评价minimax m4的性能? - 知乎",
+          "url": "https://www.zhihu.com/question/2111846919198728279/answer/2111965277512545856?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "含多场景实测与短板，非只复述参数"
+        }
+      ],
+      "web_evidence": {
+        "query": "如何评价Minimax 发布的模型 M4 MiniMax官方模型卡 技术报告与评测报告全文 以及Artificial Analysis等第三方评测的M4跑分…",
+        "checked_at": "2026-12-04 00:23",
+        "status": "skipped"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "存在「唱功好，但难听」的人吗？",
+      "question_url": "https://www.zhihu.com/question/2101721417427563447?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "impression",
+      "background": "这是知乎上的一则提问，讨论唱功与「好听」是否能分离。回答者多从技术控制与审美感受两个维度拆解，有人举林志炫、张杰、华晨宇等例子，也有人认为唱功好必然不难听。",
+      "focus": "「唱功」若指音准、气息等技术控制，它和「好听」是否本就是两把尺子，前者过硬能否被听众的审美否定？",
+      "consensus": "双方都承认「唱功」和「好听」不是同一个概念，也都认为音色、审美偏好会影响听众判断。",
+      "sides": [
+        {
+          "label": "两把尺子派",
+          "claim": "唱功是可拆解的技术指标，好听是主观审美反应，两者可以背离；音色错配或技术过剩都会让人「唱得准却不想再听」。",
+          "evidence": [
+            {
+              "title": "存在「唱功好,但难听」的人吗? - 知乎",
+              "url": "https://www.zhihu.com/question/2101721417427563447/answer/2111889503065580983?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "唱功解决的是一个人对自己声音的控制问题。 想让声音大一点，能不能大一点；想让声音轻一点，能不能轻一点。"
+            },
+            {
+              "title": "存在「唱功好,但难听」的人吗? - 知乎",
+              "url": "https://www.zhihu.com/question/2101721417427563447/answer/2111858107601138936?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "唱功顶级、状态极佳、但听起来依然难听的歌手，这根本就不可能。"
+            }
+          ]
+        },
+        {
+          "label": "驾驭决定派",
+          "claim": "唱功好却难听多是没驾驭能力却硬唱，真正唱功过硬者不会难听；所谓难听常是音色偏好或唱法不喜欢，而非技术不行。",
+          "evidence": [
+            {
+              "title": "为什么总有人说某某唱功不好,难道唱功真的是唱歌是否好听的唯一判断标准吗? - 知乎",
+              "url": "https://www.zhihu.com/question/638781241/answer/3360267074?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "如果一个人炒菜很好吃，那么一般来说我们会认为他厨艺很好。 当然，许多大厨，除了厨艺以外，可能还有对做菜的热情、对某道菜…"
+            }
+          ]
+        }
+      ],
+      "gap": "目前无公开可核验材料",
+      "reading": [
+        {
+          "title": "存在「唱功好,但难听」的人吗? - 知乎",
+          "url": "https://www.zhihu.com/question/2101721417427563447/answer/2111889503065580983?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "用播音与厨艺类比，把控制与喜好的分离讲得最清楚"
+        },
+        {
+          "title": "为什么总有人说某某唱功不好,难道唱功真的是唱歌是否好听的唯一判断标准吗? - 知乎",
+          "url": "https://www.zhihu.com/question/638781241/answer/3360267074?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "代表反方，强调驾驭能力而非技术指标决定听感"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 7,
+      "title": "巴菲特身家千亿却几十年住在奥马哈的老房子里，他为什么对消费毫无兴趣？",
+      "question_url": "https://www.zhihu.com/question/2111377648815548354?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "2026年12月1日巴菲特去世后，其居住奥马哈老宅数十年的生活方式再度引发讨论。1958年他以约3.15万美元购入该房并住到去世，老宅为五卧室中上阶层住宅，并非网传破屋。",
+      "focus": "对巴菲特简约生活的讨论并非站内立场对立，真正卡住的是前提失真：老宅是否简陋、节俭是真实习性还是人设，均需一手材料澄清。",
+      "consensus": "站内无争议的事实包括：1958年以约3.15万美元购入奥马哈住宅并居住六十余年；1996年年薪十万、日常以汉堡可乐为常；已承诺捐出99%以上财富。",
+      "sides": [],
+      "gap": "巴菲特唯一授权传记《滚雪球》（作者艾丽斯·施罗德）中关于其童年与大萧条家庭经历的章节，以及伯克希尔1989年、2010年致股东信原文；可在伯克希尔官网或各中文版传记中查证。",
+      "reading": [
+        {
+          "title": "为什么只有巴菲特囤积海量现金,别的富豪却一个都没有? - 知乎",
+          "url": "https://www.zhihu.com/question/2054636998313431813/answer/2111540834797630325?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "梳理老宅、年薪、捐赠等可核事实，便于纠偏"
+        }
+      ],
+      "web_evidence": {
+        "query": "巴菲特身家千亿却几十年住在奥马哈的老房子里 他为什么对消费毫无兴趣 巴菲特唯一授权传记 滚雪球 作者艾丽斯 施罗德 中关于其童年与大萧条家庭经历的章节 以及伯…",
+        "checked_at": "2026-12-04 00:24",
+        "status": "skipped"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "AI打破了教授的知识垄断，让大学教授丧失了大部分价值，大学教授这个职业会不会没落？",
+      "question_url": "https://www.zhihu.com/question/2072279665423673173?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "inference",
+      "background": "2026年12月，知乎热榜讨论AI大幅降低知识检索门槛后，大学教授是否因丧失知识垄断而走向没落。回答普遍承认讲课环节受冲击，但在职业前景上明显分裂。",
+      "focus": "AI削平的是知识检索与复读，但教授的判断、资源组织与认证权是否仍构成职业护城河。",
+      "consensus": "双方都承认AI已显著削弱以讲授可检索知识为核心的那部分教学价值，单纯照本宣科式的课堂正在贬值。",
+      "sides": [
+        {
+          "label": "替代派",
+          "claim": "公共知识被AI抹平后，只会讲课、靠信息差吃饭的教授正快速丧失价值，职业将明显萎缩或没落。",
+          "evidence": [
+            {
+              "title": "AI打破了教授的知识垄断,让大学教授丧失了大部分价值,大学教授这个职业会不会没落? - 知乎",
+              "url": "https://www.zhihu.com/question/2072279665423673173/answer/2111940170454918712?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "会没落，所以一定要趁现在抓住最后一波窗口机会，尽快入职警察学院，手快有手慢无！"
+            }
+          ]
+        },
+        {
+          "label": "不可替代派",
+          "claim": "教授的核心是审核认证权、经费平台组织与学术判断，AI替代不了，职业不会没落而会分化。",
+          "evidence": [
+            {
+              "title": "AI打破了教授的知识垄断,让大学教授丧失了大部分价值,大学教授这个职业会不会没落? - 知乎",
+              "url": "https://www.zhihu.com/question/2072279665423673173/answer/2111840699800893150?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "说难听点，很多老师的讲课能力真的连培训机构刚入职的小伙子都比不过。 那为什么没有下岗呢？"
+            },
+            {
+              "title": "AI有没有可能在十年内完全替代教师这个行业? - 知乎",
+              "url": "https://www.zhihu.com/question/6947040839/answer/2094473790457757955?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "很多人觉得大模型啥都会，老师迟早得失业，这是没搞懂教书这行当是怎么演变的。"
+            }
+          ]
+        }
+      ],
+      "gap": "缺近三年高校专任教师岗位与招聘规模的官方统计，可查教育部《全国教育事业发展统计公报》、各校年度就业质量与招聘公告。",
+      "reading": [
+        {
+          "title": "AI有没有可能在十年内完全替代教师这个行业? - 知乎",
+          "url": "https://www.zhihu.com/question/6947040839/answer/2094473790457757955?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "用MOOC完成率和随机对照实验数据直接质疑题干前提，论据最…"
+        },
+        {
+          "title": "AI打破了教授的知识垄断,让大学教授丧失了大部分价值,大学教授这个职业会不会没落? - 知乎",
+          "url": "https://www.zhihu.com/question/2072279665423673173/answer/2111840699800893150?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "从经费、算力与发表背书的角度说明导师为何难以被AI替代。"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 9,
+      "title": "RTX5070Ti 跌破万元大关，这个价位是否值得入手？",
+      "question_url": "https://www.zhihu.com/question/2111252385414882359?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "2026年12月1日至2日，显卡日报记录的RTX 5070 Ti最低价报至9999元，刚刚跌破万元线。此前该卡因显存涨价、矿工扫货与渠道囤货从七千余元一路涨至万元以上，双十二前后回落。",
+      "focus": "跌破万元的9999元是哪个版本、哪种到手口径，与日常可成交价差多少，值不值得以这个数字为锚下单。",
+      "consensus": "跌破万元属事实，但仅为入门款叠加券与补贴后的最低到手价；5070 Ti国行首发6299元，万元线仍是首发价约1.6倍，主流报价与旗舰款之间价差约一两千至三千元。",
+      "sides": [],
+      "gap": "12月各平台5070 Ti入门款的真实成交价与库存清单，出处为京东/拼多多自营及第三方店铺结算页实付记录，或显卡日报12月上旬逐日价格表及其券后口径脚注。",
+      "reading": [
+        {
+          "title": "86xx买5070游戏本|笔电日报10月16日 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2094477242118190201?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "拆清万元内是哪些丐版、与旗舰差多少"
+        },
+        {
+          "title": "GTA6首日卖出2458万份,PC版明年见?想玩爽认准RTX5070 Ti游戏本 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2107501780271621003?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "揭示日报最低价与结算页实付的四种口径差"
+        }
+      ],
+      "web_evidence": {
+        "query": "RTX5070Ti 跌破万元大关 这个价位是否值得入手 12月各平台5070 Ti入门款的真实成交价与库存清单 出处为京东/拼多多自营及第三方店铺结算页实付记…",
+        "checked_at": "2026-12-04 00:24",
+        "status": "skipped"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "12306 新增「请不要为我分配静音车厢」选项，此举能减少乘客因乘车环境不同产生的矛盾吗？",
+      "question_url": "https://www.zhihu.com/question/2111750607044474652?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "value",
+      "background": "12月1日，12306购票页在原有「优先分配静音车厢」外新增「请不要为我分配静音车厢」选项，不额外收费；此前不少带娃、需通话的旅客被随机分入静音车厢而陷入被动。",
+      "focus": "双向勾选把矛盾从事后劝阻前移到购票分流，但静音车厢「静不下来」靠分流能否解决。",
+      "consensus": "双方都不否认：新增选项不否定静音车厢价值，只是把选择权双向化，且任何车厢都须守住公共文明底线。",
+      "sides": [
+        {
+          "label": "分流派",
+          "claim": "矛盾源于规则未经同意就落到头上，带娃、需通话者被随机分入静音车厢才产生摩擦；提前勾选分流，能把冲突前移到购票页，几乎不增加治理成本。",
+          "evidence": [
+            {
+              "title": "有人高铁上开免提打 1 小时电话,前排乘客发声制止却被反问「和你有什么关系」,这种情况怎样处理最有效? - 知乎",
+              "url": "https://www.zhihu.com/question/2093618455018562817/answer/2093657336317584835?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "《治安管理处罚法》第二十三条第一款第（三）项：扰乱公共汽车、电车、火车、船舶、航空器或者其他公共交通工具上的秩序的，处…"
+            }
+          ]
+        },
+        {
+          "label": "治本派",
+          "claim": "多一个勾选框只解决错配入口，不触及供给端：静音约定靠自觉、劝阻无强制力、客服口径不一，违约几无代价，安静仍难兑现。",
+          "evidence": [
+            {
+              "title": "乘客在高铁静音车厢连打二十分钟电话,乘务员举牌多次劝阻均被忽视,静音车厢的柔性劝阻该升级为硬性管理吗? - 知乎",
+              "url": "https://www.zhihu.com/question/2040800838864593443/answer/2042263314978312387?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "也别说什么硬性管理了，即便是小惩大戒的《治安管理处罚法》，那也不至于为了一个噪音扰民就把乘客给抓去拘留，铁路公安也没那…"
+            },
+            {
+              "title": "12306 新增「请不要为我分配静音车厢」选项,此举能减少乘客因乘车环境不同产生的矛盾吗? - 知乎",
+              "url": "https://www.zhihu.com/question/2111750607044474652/answer/2111754946014193134?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "说实话，静音车厢有当然可以，但是也不要过分强调。 噪音能减少，但减少的不是吵不吵，而是不少人根本不知道自己进了一个有额…"
+            }
+          ]
+        }
+      ],
+      "gap": "国铁集团就G1666次静音车厢打牌事件的内部核查处理结果及静音车厢统一执行标尺，出处为国铁集团或12306官方通报。",
+      "reading": [
+        {
+          "title": "乘客在高铁静音车厢连打二十分钟电话,乘务员举牌多次劝阻均被忽视,静音车厢的柔性劝阻该升级为硬性管理吗? - 知乎",
+          "url": "https://www.zhihu.com/question/2040800838864593443/answer/2042263314978312387?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "系统梳理静音难静的规则与执行缺口"
+        },
+        {
+          "title": "有人高铁上开免提打 1 小时电话,前排乘客发声制止却被反问「和你有什么关系」,这种情况怎样处理最有效? - 知乎",
+          "url": "https://www.zhihu.com/question/2093618455018562817/answer/2093657336317584835?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "把新选项解释为契约前置的清晰逻辑"
+        }
+      ],
+      "web_evidence": null
+    }
+  ]
+}
