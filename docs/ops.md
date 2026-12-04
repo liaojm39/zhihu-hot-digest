@@ -80,7 +80,7 @@ tcb cloudrun deploy \
 
 - 开关：`ENRICH_ENABLED=0` 停富化但保留账本；删除 `app.py` 末尾接入块即完全回滚。
 - 硬底线：`ENRICH_QUOTA_RESERVE`（模块默认 `15`，无需配置），富化最多用到 `80-15`，
-  给后续刷新与核验留额度。其余可调项见 `backend/接入与验证_2026-12-04.md`（工作区交付文档）。
+  给后续刷新与核验留额度。其余可调项与默认值见 `backend/app_integration.py::default_config()`，不变量由 `backend/test_integration.py` 与 `tests/test_backend_enrichment.py` 锁死。
 - 可观测：`HEALTHZ_VERBOSE=1` 时 `/healthz` 增加 `quota_ledger` 与 `enrichment` 两块只读指标。
 - 镜像：`.dockerignore` / `Dockerfile` 已放行 `backend/`，新增运行时文件须同步这两处。
 - 回归：`python -m unittest backend.test_backend backend.test_integration`（34 项），
