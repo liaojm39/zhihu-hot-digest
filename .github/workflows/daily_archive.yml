@@ -22,12 +22,14 @@ jobs:
       - name: Pull live brief and build daily archive
         env:
           PYTHONDONTWRITEBYTECODE: "1"
+          # 公开共享 JSON（由离线定时任务生成并上传到 CloudBase 云存储），Actions 只读、不持有生成密钥。
+          DIGEST_REMOTE_BASE_URL: "https://genuine-dove-d8gywlbm2e6dbc1b8.api.tcloudbasegateway.com/v1/storages/object/public/zhihu-digest-data"
         run: |
           TODAY=$(TZ=Asia/Shanghai date +%Y-%m-%d)
           echo "归档目标日期（北京时间）：${TODAY}"
-          # 只拉取线上已生成的当日简报；Actions 不持有生成密钥，也不消耗上游配额。
+          # 只读取共享的当日简报 JSON；Actions 不持有生成密钥，也不消耗上游配额。
           python scripts/daily_archive.py --date "${TODAY}" \
-            --from-url "https://zhihu-hot-digest-348140-5-1533039364.sh.run.tcloudbase.com" \
+            --from-json-url "${DIGEST_REMOTE_BASE_URL}/digest/brief_${TODAY}.json" \
             --update-fallback
           python scripts/build_timeline.py --with-related-past
           python -m jobs.weekly_digest

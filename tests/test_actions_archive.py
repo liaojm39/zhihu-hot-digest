@@ -90,10 +90,44 @@ class TestActionsArchive(AppStateTestCase):
             with self.assertRaises(ValueError):
                 daily_archive.fetch_remote_brief(BASE, DATE)
 
-    def test_workflow_has_no_generation_secrets_or_quota_consumption(self):
+    def test_shared_json_archive_needs_no_secret_and_never_generates(self):
+        json_url = f"{BASE}/digest/brief_{DATE}.json"
+        with mock.patch.dict(os.environ, {"ZHIHU_ACCESS_SECRET": ""}, clear=False), \
+                mock.patch("urllib.request.urlopen", return_value=io.BytesIO(
+                    json.dumps(healthy_brief(), ensure_ascii=False).encode("utf-8"))) as opened, \
+                mock.patch.object(app, "build_brief", side_effect=AssertionError("Actions 不得自行生成")):
+            code = daily_archive.main(["--date", DATE, "--from-json-url", json_url])
+        self.assertEqual(code, 0)
+        request = opened.call_args.args[0]
+        self.assertEqual(request.full_url, json_url)
+        archived = json.loads((self.tmp_path / "archive" / f"{DATE}.json").read_text(encoding="utf-8"))
+        self.assertEqual(archived["date"], DATE)
+        self.assertEqual(archived["source"], "cache")
+
+    def test_invalid_shared_json_preserves_existing_archive(self):
+        archive = self.tmp_path / "archive" / f"{DATE}.json"
+        archive.parent.mkdir()
+        before = json.dumps({"date": DATE, "items": [{"title": "既有健康归档"}]}, ensure_ascii=False)
+        archive.write_text(before, encoding="utf-8")
+        cases = [
+            healthy_brief(source="fallback"),
+            healthy_brief(date="2026-12-04"),
+            healthy_brief(items=healthy_brief()["items"][:4]),
+        ]
+        json_url = f"{BASE}/digest/brief_{DATE}.json"
+        for brief in cases:
+            with self.subTest(source=brief.get("source"), date=brief.get("date")), \
+                    mock.patch("urllib.request.urlopen", return_value=io.BytesIO(
+                        json.dumps(brief, ensure_ascii=False).encode("utf-8"))), \
+                    mock.patch.object(app, "build_brief", side_effect=AssertionError("失败时不得回退生成")):
+                self.assertEqual(daily_archive.main(["--date", DATE, "--from-json-url", json_url]), 1)
+            self.assertEqual(archive.read_text(encoding="utf-8"), before)
+
+    def test_workflow_reads_shared_json_without_generation_secrets(self):
         workflow = (ROOT / ".github" / "workflows" / "daily_archive.yml").read_text(encoding="utf-8")
         self.assertIn("python scripts/daily_archive.py --date \"${TODAY}\"", workflow)
-        self.assertIn('--from-url "https://zhihu-hot-digest-348140-5-1533039364.sh.run.tcloudbase.com"', workflow)
+        self.assertIn('--from-json-url "${DIGEST_REMOTE_BASE_URL}/digest/brief_${TODAY}.json"', workflow)
+        self.assertIn("DIGEST_REMOTE_BASE_URL", workflow)
         for forbidden in ("secrets.", "QUOTA_WEB_SEARCH_DAILY", "INCREMENTAL_REFRESH", "GEN_BUDGET_SECONDS"):
             self.assertNotIn(forbidden, workflow)
 
