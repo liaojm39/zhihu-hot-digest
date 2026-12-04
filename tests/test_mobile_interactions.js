@@ -250,14 +250,11 @@ test('非法陀螺仪读数不驱动卡片，深读和不可见状态下不保�
   assert.strictEqual(h.state().tiltBaseline, undefined);
 });
 
-test('历史归档固定跟随 main，不再钉住生成页面时的提交', () => {
-  const assignment = html.match(/const archiveRepo = ([^;]+);/);
-  assert(assignment, '缺少独立的归档仓库地址');
-  const repo = 'https://github.com/youcare7/zhihu-hot-digest/blob/50795d0190379b66cc4a755e534f9cfb168d6865';
-  const archiveRepo = vm.runInNewContext(assignment[1], { repo });
-  assert.strictEqual(archiveRepo, 'https://github.com/youcare7/zhihu-hot-digest/blob/main');
-  assert(!html.includes("anchor.href = current ? '#top' : repo + '/data/archive/'"),
-    '归档不能使用内嵌旧提交');
+test('历史归档在本站简报路由打开，不跳转 GitHub 源码', () => {
+  assert(html.includes("anchor.href = current ? '#top' : '/archive/' + issueDate + '/';"),
+    '归档卡片必须指向同日的站内简报路由');
+  assert(!html.includes('archiveRepo'), '归档不应再依赖 GitHub 仓库地址');
+  assert(!html.includes("repo + '/data/archive/'"), '归档不能使用内嵌旧提交');
 });
 
 (async () => {

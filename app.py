@@ -3099,6 +3099,70 @@ def timeline_js():
 
 
 # ---------------------------------------------------------------------------
+# 历史归档 /archive/YYYY-MM-DD/：只读真实归档，绝不回落到今日或兜底数据。
+# 页面复用 demo/index.html，相对路径的 data.js / timeline.js / assets 由下方路由提供。
+# ---------------------------------------------------------------------------
+def load_archive(issue_date: str) -> dict | None:
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", issue_date):
+        return None
+    try:
+        datetime.date.fromisoformat(issue_date)
+        data = json.loads((DATA_DIR / "archive" / f"{issue_date}.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError, json.JSONDecodeError):
+        return None
+    if (not isinstance(data, dict) or data.get("date") != issue_date
+            or not isinstance(data.get("items"), list) or not data["items"]):
+        return None
+    # 归档是已完成快照，不能触发首页的冷恢复轮询。
+    data.pop("refreshing", None)
+    data.pop("retry_after", None)
+    return data
+
+
+def archive_not_found():
+    return Response(
+        "归档不存在",
+        status=404,
+        mimetype="text/plain",
+        headers={"Cache-Control": "no-store, max-age=0", "X-Content-Type-Options": "nosniff"},
+    )
+
+
+@app.route("/archive/<issue_date>/")
+def archive_index(issue_date):
+    if load_archive(issue_date) is None:
+        return archive_not_found()
+    return send_file(INDEX_PATH)
+
+
+@app.route("/archive/<issue_date>/data.js")
+def archive_data_js(issue_date):
+    data = load_archive(issue_date)
+    if data is None:
+        return archive_not_found()
+    payload = _js_safe_json(json.dumps(data, ensure_ascii=False))
+    return Response(
+        f"window.BRIEF_DATA = {payload};",
+        mimetype="application/javascript",
+        headers={"Cache-Control": "no-store, max-age=0", "X-Content-Type-Options": "nosniff"},
+    )
+
+
+@app.route("/archive/<issue_date>/timeline.js")
+def archive_timeline_js(issue_date):
+    if load_archive(issue_date) is None:
+        return archive_not_found()
+    return timeline_js()
+
+
+@app.route("/archive/<issue_date>/assets/<path:filename>")
+def archive_assets(issue_date, filename):
+    if load_archive(issue_date) is None:
+        return archive_not_found()
+    return assets(filename)
+
+
+# ---------------------------------------------------------------------------
 # 功能示例页 /showcase/：人工整理快照与程序生成数据彻底分开
 # 首页 / 兜底只用管线产物；跨平台核验等人工整理内容只在这里展示，并明确标注。
 # 页面复用 demo/index.html，其 data.js / timeline.js / assets 均为相对路径，

@@ -884,8 +884,7 @@ const timelineArchives = Array.isArray(window.TIMELINE_DATA?.archives)
 const previousArchives = timelineArchives.length ? timelineArchives : embeddedBrief.archive;
 const archive = [{ date, counts }, ...previousArchives.filter((entry) => entry.date !== date)]
   .sort((first, second) => second.date.localeCompare(first.date));
-const { mascot, repo } = embeddedBrief;
-const archiveRepo = repo.replace(/\/blob\/[0-9a-f]{40}(?=\/|$)/i, '/blob/main');
+const { mascot } = embeddedBrief;
 const isDemo = serviceBrief?.source === 'demo' || briefText(serviceBrief?.notice).includes('模拟数据');
 const serviceDigest = briefObject(serviceBrief?.digest);
 const dateNode = document.querySelector('.copy .story-meta time');
@@ -1437,7 +1436,7 @@ archive.forEach(({ date: issueDate, counts }) => {
     anchor.classList.add('this-issue');
     anchor.dataset.state = 'dispute';
   }
-  anchor.href = current ? '#top' : archiveRepo + '/data/archive/' + issueDate + '.json';
+  anchor.href = current ? '#top' : '/archive/' + issueDate + '/';
   const issue = element('time', 'archive-date', issueDate.slice(5).replace('-', '.'));
   issue.dateTime = issueDate;
   const breakdown = element('span', 'archive-breakdown');
