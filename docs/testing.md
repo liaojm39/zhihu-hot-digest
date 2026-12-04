@@ -51,11 +51,13 @@ python tests/test_verification_scripts.py      # 验收脚本有界等待、兜�
 python tests/test_web_evidence.py              # 全网证据核验试点：单条、四态、补跑去重、配额 0 跳过
 ```
 
-前端行为另有两项 Node 测试（仅开发验收需要 Node.js，线上运行时不增加依赖）：
+前端行为由 `npm run test:frontend` 统一运行 10 个 Node 脚本（仅开发验收需要 Node.js，线上运行时不增加依赖），CI 的 node job 直接调用同一命令。覆盖恢复轮询、手机手势、Swiss 卡片交互契约、平台引证白名单、两派证据、三态统计、缺口链接、扩展、周报与归档上下文：
 
 ```bash
+npm run test:frontend                 # 全部前端行为测试
 node tests/test_frontend_recovery.js  # 异常轮询、空缓存、首次恢复、健康缓存不循环刷新
-node tests/test_paged_navigation.js   # 分页导航与目录行为
+node tests/test_paged_navigation.js   # 卡片版交互静态契约 + 标题处理纯函数边界
+node tests/test_guard_stats.js        # 首页三态统计与名称一致性（正则兼容 CRLF / LF）
 ```
 
 其余验收脚本：
