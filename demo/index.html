@@ -345,7 +345,8 @@ a{color:inherit;text-underline-offset:.2em}
 .deck-hint,.hero-foot{font-size:.8125rem;font-weight:650;color:var(--hero-muted)}
 .deck-hint{margin-block-start:8px;text-align:center}
 .tilt-control{display:block;margin:4px auto 0;min-height:44px;padding:0 12px;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:.25em}
-.tilt-control[hidden]{display:none}
+.tilt-feedback{max-width:32em;margin:6px auto 0;line-height:1.5}
+.tilt-control[hidden],.tilt-feedback[hidden]{display:none}
 .hero-foot{display:flex;justify-content:flex-end;border-block-start:1px solid var(--hero-line);margin-block-start:16px}
 .hero-foot a{display:inline-flex;align-items:center;min-height:44px;gap:13px}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
@@ -737,6 +738,7 @@ dialog[data-presentation="card"] .shell{width:calc(100% - 64px)}
           </div>
           <p class="deck-hint" id="gesture-hint">拖动或用方向键换卡</p>
           <button type="button" class="tilt-control" id="enable-card-tilt" hidden>启用手机倾斜预览</button>
+          <p class="deck-hint tilt-feedback" id="tilt-feedback" role="status" hidden></p>
           <p class="sr-only" id="announcement" aria-live="polite"></p>
         </div>
       </div>
@@ -883,6 +885,7 @@ const previousArchives = timelineArchives.length ? timelineArchives : embeddedBr
 const archive = [{ date, counts }, ...previousArchives.filter((entry) => entry.date !== date)]
   .sort((first, second) => second.date.localeCompare(first.date));
 const { mascot, repo } = embeddedBrief;
+const archiveRepo = repo.replace(/\/blob\/[0-9a-f]{40}(?=\/|$)/i, '/blob/main');
 const isDemo = serviceBrief?.source === 'demo' || briefText(serviceBrief?.notice).includes('模拟数据');
 const serviceDigest = briefObject(serviceBrief?.digest);
 const dateNode = document.querySelector('.copy .story-meta time');
@@ -1176,17 +1179,51 @@ byId('previous').addEventListener('click', () => oneCard(-1));
 byId('next').addEventListener('click', () => oneCard(1));
 openButton.addEventListener('click', () => openStoryCard(active, openButton));
 
+const holdPreviewDelay = 400;
+function clearCardHold() {
+  if (!pointer) return;
+  clearTimeout(pointer.holdTimer);
+  pointer.holdTimer = undefined;
+  pointer.heldCard?.removeAttribute('data-card-held');
+}
+
+function suppressStageClick() {
+  draggedClick = true;
+  setTimeout(() => { draggedClick = false; }, 120);
+}
+
+function cancelStageInteraction() {
+  const hadPointer = Boolean(pointer);
+  clearCardHold();
+  if (hadPointer) {
+    pointer = null;
+    stage.classList.remove('is-dragging');
+    setTarget(Math.round(target));
+    suppressStageClick();
+  }
+  resetDeviceTilt();
+}
+
 stage.addEventListener('pointerdown', (event) => {
-  if (!event.isPrimary || event.button !== 0) return;
+  if (!event.isPrimary || event.button !== 0 || detail.open) return;
+  if (pointer) cancelStageInteraction();
   draggedClick = false;
-  const heldCard = event.pointerType === 'touch' ? event.target.closest('.card') : null;
+  const heldCard = event.pointerType === 'touch' ? event.target.closest('.card[aria-current="true"]') : null;
+  if (event.pointerType === 'touch') resetDeviceTilt();
   pointer = {
     id: event.pointerId, x: event.clientX, y: event.clientY, target, heldCard,
     cardDistance: stage.clientWidth < 405 ? 68 : 97,
-    velocity: 0, lastX: event.clientX, lastMove: event.timeStamp, dragging: false, scrolling: false,
+    velocity: 0, lastX: event.clientX, lastMove: event.timeStamp,
+    dragging: false, scrolling: false, previewed: false, holdTimer: undefined,
   };
-  heldCard?.setAttribute('data-card-held', '');
-  if (heldCard) tiltCardAt(event);
+  if (heldCard) {
+    pointer.holdTimer = setTimeout(() => {
+      if (pointer?.id !== event.pointerId || pointer.dragging || pointer.scrolling || detail.open || document.hidden) return;
+      pointer.previewed = true;
+      heldCard.setAttribute('data-card-held', '');
+      tiltCardAt({ target: heldCard, clientX: pointer.x, clientY: pointer.y });
+    }, holdPreviewDelay);
+  }
 });
 stage.addEventListener('pointermove', (event) => {
   if (pointer?.id !== event.pointerId) {
@@ -1198,17 +1235,17 @@ stage.addEventListener('pointermove', (event) => {
   const y = event.clientY - pointer.y;
   if (!pointer.dragging) {
     if (Math.abs(y) > 10 && Math.abs(y) > Math.abs(x)) {
-      resetCardTilt();
-      pointer.heldCard?.removeAttribute('data-card-held');
+      clearCardHold();
+      resetDeviceTilt();
       pointer.scrolling = true;
       return;
     }
     if (Math.abs(x) < 9) {
-      if (pointer.heldCard) tiltCardAt(event);
+      if (pointer.previewed && pointer.heldCard) tiltCardAt(event);
       return;
     }
-    resetCardTilt();
-    pointer.heldCard?.removeAttribute('data-card-held');
+    clearCardHold();
+    resetDeviceTilt();
     pointer.dragging = true;
     stage.setPointerCapture(event.pointerId);
     stage.classList.add('is-dragging');
@@ -1223,22 +1260,19 @@ stage.addEventListener('pointermove', (event) => {
 
 function finishPointer(event) {
   if (pointer?.id !== event.pointerId) return;
-  const { heldCard, dragging, scrolling, velocity, lastMove } = pointer;
+  const { heldCard, dragging, scrolling, velocity, lastMove, previewed } = pointer;
+  clearCardHold();
   pointer = null;
   const cancelled = event.type !== 'pointerup';
-  if (event.pointerType === 'touch' || cancelled) resetCardTilt();
-  if (dragging || scrolling || cancelled) {
-    draggedClick = true;
-    setTimeout(() => { draggedClick = false; }, 120);
-  }
+  if (event.pointerType === 'touch' || cancelled) resetDeviceTilt();
+  if (dragging || scrolling || cancelled || previewed) suppressStageClick();
   if (dragging) {
     const flick = !cancelled && !reducedMotion.matches && event.timeStamp - lastMove < 90;
     const drift = flick ? Math.max(-.65, Math.min(.65, velocity * 82)) : 0;
     setTarget(Math.round(target + drift));
     stage.classList.remove('is-dragging');
   }
-  if (heldCard && !dragging && !scrolling && !cancelled) openStoryCard(cards.indexOf(heldCard));
-  heldCard?.removeAttribute('data-card-held');
+  if (heldCard && !dragging && !scrolling && !cancelled && !previewed) openStoryCard(cards.indexOf(heldCard));
 }
 stage.addEventListener('pointerup', finishPointer);
 stage.addEventListener('pointercancel', finishPointer);
@@ -1251,25 +1285,38 @@ stage.addEventListener('contextmenu', (event) => {
 stage.addEventListener('pointerleave', (event) => {
   resetCardTilt();
   if (pointer?.id === event.pointerId && !pointer.dragging) {
-    pointer.heldCard?.removeAttribute('data-card-held');
+    clearCardHold();
     pointer = null;
+    resetDeviceTilt();
+    suppressStageClick();
   }
 });
 
 const deviceOrientation = window.DeviceOrientationEvent;
 const tiltRequiresPermission = typeof deviceOrientation?.requestPermission === 'function';
-let tiltEnabled = !tiltRequiresPermission;
+const coarsePointer = matchMedia('(pointer: coarse)');
+const tiltFeedback = byId('tilt-feedback');
+let tiltEnabled = !tiltRequiresPermission && Boolean(deviceOrientation) && window.isSecureContext;
 let tiltBaseline;
+let tiltPermissionPending = false;
+function canUseDeviceTilt() {
+  return Boolean(deviceOrientation && window.isSecureContext && !finePointer.matches && !reducedMotion.matches &&
+    (navigator.maxTouchPoints > 0 || coarsePointer.matches));
+}
+function resetDeviceTilt() {
+  tiltBaseline = undefined;
+  resetCardTilt();
+}
 function orientCard(event) {
-  if (!tiltEnabled || finePointer.matches || reducedMotion.matches || pointer || detail.open || document.hidden) return;
+  if (!tiltEnabled || !canUseDeviceTilt() || pointer || detail.open || document.hidden) return;
   if (!Number.isFinite(event.beta) || !Number.isFinite(event.gamma)) return;
   const bounds = stage.getBoundingClientRect();
   if (bounds.bottom <= 0 || bounds.top >= innerHeight) {
-    tiltBaseline = undefined;
-    resetCardTilt();
+    resetDeviceTilt();
     return;
   }
-  const angle = screen.orientation?.angle ?? window.orientation ?? 0;
+  const rawAngle = screen.orientation?.angle ?? window.orientation ?? 0;
+  const angle = Number.isFinite(rawAngle) ? ((rawAngle % 360) + 360) % 360 : 0;
   if (!tiltBaseline || tiltBaseline.angle !== angle) tiltBaseline = { beta: event.beta, gamma: event.gamma, angle };
   const pitch = ((event.beta - tiltBaseline.beta + 540) % 360 - 180) * .72;
   const roll = ((event.gamma - tiltBaseline.gamma + 540) % 360 - 180) * .72;
@@ -1279,9 +1326,35 @@ function orientCard(event) {
 }
 if (deviceOrientation && window.isSecureContext) window.addEventListener('deviceorientation', orientCard, { passive: true });
 tiltControl.addEventListener('click', async () => {
-  try { tiltEnabled = await deviceOrientation.requestPermission() === 'granted'; } catch { tiltEnabled = false; }
-  tiltControl.hidden = true;
+  if (tiltPermissionPending || !tiltRequiresPermission || !canUseDeviceTilt()) return;
+  tiltPermissionPending = true;
+  tiltControl.disabled = true;
+  tiltFeedback.textContent = '';
+  updateHint();
+  try {
+    tiltEnabled = await deviceOrientation.requestPermission() === 'granted';
+    resetDeviceTilt();
+    tiltFeedback.textContent = tiltEnabled
+      ? '倾斜预览已开启，轻轻转动手机即可预览当前卡片。'
+      : '未获得倾斜权限，可点击按钮重试。';
+  } catch {
+    tiltEnabled = false;
+    resetDeviceTilt();
+    tiltFeedback.textContent = '倾斜权限请求失败，请检查浏览器设置后重试。';
+  } finally {
+    tiltPermissionPending = false;
+    tiltControl.disabled = false;
+    updateHint();
+  }
 });
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) cancelStageInteraction();
+  else resetDeviceTilt();
+});
+window.addEventListener('blur', cancelStageInteraction);
+window.addEventListener('pagehide', cancelStageInteraction);
+window.addEventListener('orientationchange', resetDeviceTilt, { passive: true });
+detail.addEventListener('close', resetDeviceTilt);
 
 let wheelDelta = 0;
 let wheelReset;
@@ -1364,7 +1437,7 @@ archive.forEach(({ date: issueDate, counts }) => {
     anchor.classList.add('this-issue');
     anchor.dataset.state = 'dispute';
   }
-  anchor.href = current ? '#top' : repo + '/data/archive/' + issueDate + '.json';
+  anchor.href = current ? '#top' : archiveRepo + '/data/archive/' + issueDate + '.json';
   const issue = element('time', 'archive-date', issueDate.slice(5).replace('-', '.'));
   issue.dateTime = issueDate;
   const breakdown = element('span', 'archive-breakdown');
@@ -2027,7 +2100,7 @@ function openReading(index, trigger, from, presentation = 'full') {
   const heroOrigin = presentation === 'full' ? clipFrom(from) : null;
   pendingDirectoryCard?.removeAttribute('data-opening');
   pendingDirectoryCard = undefined;
-  resetCardTilt();
+  cancelStageInteraction();
   pick(index, true);
   const origin = presentation === 'card' ? from.getBoundingClientRect() : heroOrigin;
   returnFocus = trigger;
@@ -2059,6 +2132,7 @@ function closeReading() {
   dialogAnimation?.cancel();
   const finish = () => {
     resetShareImage();
+    resetReferenceFocus();
     readingEntrance.clear();
     detail.close();
     delete detail.dataset.closing;
@@ -2330,18 +2404,27 @@ function readingChapters(story) {
 
 new ResizeObserver(renderStage).observe(stage);
 reducedMotion.addEventListener('change', () => {
-  resetCardTilt();
+  resetDeviceTilt();
   stopWheelScroll();
   if (reducedMotion.matches) {
+    cancelStageInteraction();
     stageSweep.getAnimations().forEach((animation) => animation.cancel());
     setTarget(target, true);
   }
   updateHint();
 });
-finePointer.addEventListener('change', updateHint);
+for (const query of [finePointer, coarsePointer]) {
+  query.addEventListener('change', () => {
+    resetDeviceTilt();
+    updateHint();
+  });
+}
 function updateHint() {
   byId('gesture-hint').textContent = finePointer.matches ? '拖动或用方向键换卡，点击打开' : '左右滑动换卡，按住预览';
-  tiltControl.hidden = !window.isSecureContext || !tiltRequiresPermission || tiltEnabled || finePointer.matches || reducedMotion.matches;
+  const tiltAvailable = canUseDeviceTilt();
+  tiltControl.hidden = !tiltAvailable || !tiltRequiresPermission || tiltEnabled;
+  tiltFeedback.hidden = !tiltAvailable || !tiltFeedback.textContent;
+  tiltControl.textContent = tiltPermissionPending ? '正在请求倾斜权限…' : (tiltFeedback.textContent ? '重试手机倾斜预览' : '启用手机倾斜预览');
 }
 updateHint();
 updateHeadline(active, 1, false);
