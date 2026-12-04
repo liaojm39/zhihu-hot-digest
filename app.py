@@ -19,7 +19,6 @@ import os
 import pathlib
 import re
 import sys
-import tempfile
 import threading
 import time
 import urllib.error
@@ -27,6 +26,11 @@ import urllib.parse
 import urllib.request
 
 from flask import Flask, Response, send_file, send_from_directory
+from core.zhihu_client import UpstreamError
+from storage.store import (
+    atomic_write_json as _shared_atomic_write_json,
+    atomic_write_text as _shared_atomic_write_text,
+)
 
 
 def _log(msg: str) -> None:
@@ -264,10 +268,6 @@ PROMPT_TEMPLATE = (
 )
 
 
-class UpstreamError(Exception):
-    """上游（知乎 API / 大模型）调用失败。"""
-
-
 try:  # 显式用北京时间，避免容器 UTC 导致缓存日期键/展示日期与读者差一天
     from zoneinfo import ZoneInfo
     CN_TZ = ZoneInfo("Asia/Shanghai")
@@ -480,28 +480,8 @@ _REFRESH_LOCK = _RefreshStateView()
 
 
 def _atomic_write_text(path: pathlib.Path, content: str) -> None:
-    """使用同目录唯一临时文件 + os.replace() 原子落盘，避免固定 .tmp 并发写冲突。"""
-    path.parent.mkdir(parents=True, exist_ok=True)
-    tmp_name: str | None = None
-    try:
-        with tempfile.NamedTemporaryFile(
-            mode="w",
-            encoding="utf-8",
-            dir=path.parent,
-            prefix=f".{path.name}.",
-            suffix=".tmp",
-            delete=False,
-        ) as fh:
-            tmp_name = fh.name
-            fh.write(content)
-        os.replace(tmp_name, path)
-    except Exception:
-        if tmp_name:
-            try:
-                os.unlink(tmp_name)
-            except OSError:
-                pass
-        raise
+    """统一走共享存储的原子写实现，保留本模块既有调用与测试入口。"""
+    _shared_atomic_write_text(path, content)
 
 
 # ---- 配额守卫：按接口、按自然日统计「请求尝试次数」，失败/超时/429 全部计入 ----
@@ -2438,24 +2418,8 @@ _GEN_LOCK = threading.Lock()   # 防止并发请求同时触发双倍生成（�
 
 
 def atomic_write_json(path: pathlib.Path, data: dict) -> None:
-    """原子写入 JSON 缓存，并对 Windows 瞬时文件锁做重试。
-
-    Windows 杀软/索引器会在新文件落盘后短暂持有句柄，daily_archive 与
-    build_timeline 早已加固；主服务的首访生成与后台刷新此前仍是裸写，
-    一遇 PermissionError 整批结果就丢失，只能继续服务兜底。此处补齐。
-    """
-    path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_name(path.name + ".tmp")
-    payload = json.dumps(data, ensure_ascii=False, indent=2)
-    for attempt in range(5):
-        try:
-            tmp.write_text(payload, encoding="utf-8")
-            os.replace(str(tmp), str(path))
-            return
-        except PermissionError:
-            if attempt == 4:
-                raise
-            time.sleep(0.4 * (attempt + 1))
+    """统一走共享存储的原子 JSON 写入，保留 Windows 文件锁重试。"""
+    _shared_atomic_write_json(path, data)
 
 
 def cache_path() -> pathlib.Path:
@@ -2862,18 +2826,19 @@ def _fallback_with_refresh_state(refreshing: bool = False) -> dict:
 def get_brief() -> dict:
     """缓存秒回；真实模式的冷缓存生成转入后台，避免网关等待整批构建。
 
+    READ_ONLY_WEB=1 时，Web 请求不触发后台生成，由离线任务负责写入缓存。
     mock 生成不联网且耗时极短，保留同步首访，方便本地一次跑通全链路。
-    真实模式无缓存时立即返回明确标记的静态兜底，后台只启动一个生成线程；
-    前端依据 refreshing / retry_after 轮询，缓存落盘后自动切换到当日简报。
     """
+    read_only = os.environ.get("READ_ONLY_WEB", "").strip().lower() in ("1", "true", "yes", "on")
     try:
         cached = load_today_cache()
         if cached:
-            # 后台刷新是尽力而为：它的任何异常都不能让「已命中的健康缓存」被丢掉。
-            try:
-                _maybe_background_refresh()
-            except Exception as exc:
-                _log(f"后台刷新触发失败（不影响本次缓存响应）：{exc}")
+            if not read_only:
+                # 后台刷新是尽力而为：它的任何异常都不能让「已命中的健康缓存」被丢掉。
+                try:
+                    _maybe_background_refresh()
+                except Exception as exc:
+                    _log(f"后台刷新触发失败（不影响本次缓存响应）：{exc}")
             return cached
         if MOCK_MODE:
             with _GEN_LOCK:
@@ -2881,6 +2846,8 @@ def get_brief() -> dict:
                 if cached:
                     return cached
                 return generate_and_cache()
+        if read_only:
+            return _fallback_with_refresh_state(refreshing=False)
 
         started = _start_background_refresh()
         if started:
@@ -3261,6 +3228,34 @@ def showcase_timeline_js():
 @app.route("/showcase/assets/<path:filename>")
 def showcase_assets(filename):
     return assets(filename)
+
+
+@app.route("/weekly/data.js")
+def weekly_data_js():
+    """每周聚合只读接口；缓存不可用时动态计算，不在请求路径写文件。"""
+    data = None
+    weekly_path = DATA_DIR / "weekly_latest.json"
+    try:
+        if weekly_path.is_file():
+            candidate = json.loads(weekly_path.read_text(encoding="utf-8"))
+            if isinstance(candidate, dict) and isinstance(candidate.get("dates"), list) \
+                    and isinstance(candidate.get("type_counts"), dict) \
+                    and isinstance(candidate.get("top_disputes"), list):
+                data = candidate
+    except (OSError, UnicodeError, json.JSONDecodeError) as exc:
+        _log(f"/weekly/data.js 缓存不可用，改为动态聚合：{exc}")
+    if data is None:
+        from jobs.weekly_digest import build_weekly_digest
+        data = build_weekly_digest()
+    payload = _js_safe_json(json.dumps(data, ensure_ascii=False))
+    return Response(
+        f"window.WEEKLY_DATA = {payload};",
+        mimetype="application/javascript",
+        headers={
+            "Cache-Control": "no-store, max-age=0",
+            "X-Content-Type-Options": "nosniff",
+        },
+    )
 
 
 # ---------------------------------------------------------------------------

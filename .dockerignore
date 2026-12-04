@@ -6,6 +6,12 @@
 !app.py
 !backend/
 !backend/**
+!core/
+!core/**
+!jobs/
+!jobs/**
+!storage/
+!storage/**
 !demo/
 !demo/index.html
 !demo/data.js
@@ -16,6 +22,7 @@
 !data/fallback.json
 !data/showcase.json
 !data/topic_timeline.json
+!data/weekly_latest.json
 !data/archive/
 
 # 当日缓存与线上快照是运行时产物，默认不打进镜像；

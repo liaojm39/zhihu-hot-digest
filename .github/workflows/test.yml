@@ -42,7 +42,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: 语法检查
-        run: python -m compileall -q app.py scripts tests
+        run: python -m compileall -q app.py core jobs storage scripts tests
 
       # 逐文件独立进程运行，而不是 unittest discover：
       # 1) test_timeline_pipeline / test_bugfix_timeline_contract / test_build_snapshot 是脚本式验收，
@@ -136,6 +136,7 @@ jobs:
           grep -q '^window.BRIEF_DATA = ' /tmp/data.js
 
           curl -fsS http://127.0.0.1:5000/timeline.js | grep -q '^window.TIMELINE_DATA = '
+          curl -fsS http://127.0.0.1:5000/weekly/data.js | grep -q '^window.WEEKLY_DATA = '
 
           # 功能示例页：人工整理快照必须带「功能示例」标记，与首页数据分开
           curl -fsS http://127.0.0.1:5000/showcase/ | grep -q '<script src="data.js'

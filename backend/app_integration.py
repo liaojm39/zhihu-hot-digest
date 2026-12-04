@@ -350,6 +350,7 @@ def install(app: Any, *, data_dir: str | Path | None = None,
         # 接 app.py 时强制 passthrough，否则一笔调用被扣两次。
         cfg = replace(cfg, quota_mode="passthrough")
     enabled = os.environ.get("ENRICH_ENABLED", "1") == "1"
+    read_only_web = os.environ.get("READ_ONLY_WEB", "").strip().lower() in ("1", "true", "yes", "on")
 
     ledger = _build_ledger(app, data_path, logfn)
     # ① 替换 _QUOTA：attempt/used/exhausted 签名与旧 QuotaGuard 完全一致。
@@ -373,7 +374,7 @@ def install(app: Any, *, data_dir: str | Path | None = None,
         enabled=enabled,
     )
 
-    if attach_get_brief and enabled and hasattr(app, "get_brief"):
+    if attach_get_brief and enabled and not read_only_web and hasattr(app, "get_brief"):
         original = app.get_brief
 
         def wrapped_get_brief(*args, **kwargs):
@@ -384,6 +385,6 @@ def install(app: Any, *, data_dir: str | Path | None = None,
         wrapped_get_brief.__name__ = "get_brief"
         app.get_brief = wrapped_get_brief
 
-    if auto_start and enabled:
+    if auto_start and enabled and not read_only_web:
         integration.start_background()
     return integration

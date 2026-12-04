@@ -11,6 +11,9 @@ COPY --chown=appuser:appuser app.py .
 COPY --chown=appuser:appuser demo ./demo
 COPY --chown=appuser:appuser data ./data
 COPY --chown=appuser:appuser backend ./backend
+COPY --chown=appuser:appuser core ./core
+COPY --chown=appuser:appuser jobs ./jobs
+COPY --chown=appuser:appuser storage ./storage
 
 # 缓存与配额计数会写入 /app/data；显式建目录并收紧权限为 0750（仅属主可写），
 # 以非 root 用户运行，避免容器内进程以 root 身份落盘。

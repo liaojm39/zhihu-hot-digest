@@ -1,4 +1,4 @@
-// 大版本分页交互的静态契约与滑动手势边界测试。
+// 当前卡片阅读架构的导航静态契约；手机拖动与长按由 test_mobile_interactions.js 覆盖。
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
@@ -7,43 +7,42 @@ const assert = require('assert');
 const html = fs.readFileSync(path.join(__dirname, '..', 'demo', 'index.html'), 'utf8');
 
 [
+  'id="brief"',
   'id="directory"',
-  'id="reader-pages"',
-  'id="prev-page"',
-  'id="next-page"',
-  'id="continuous-toggle"',
-  'data-filter="dispute"',
-  'data-filter="consensus"',
-  'data-filter="verify"',
-  'data-page="guard" data-title="来源与链接"',
-  'window.addEventListener(\'hashchange\', routeFromHash)',
-  'getSwipeDirection(start, end, now)',
-  'touchstart',
-  'touchend',
+  'id="directory-cards"',
+  'id="previous"',
+  'id="next"',
+  'id="detail"',
+  'id="close-reading"',
+  'id="archive-list"',
+  'id="weekly-list"',
+  'function openReading(',
+  'function openStoryCard(',
+  'function bindGallery(',
   'ArrowLeft',
   'ArrowRight',
-  'prefers-reduced-motion'
-].forEach(marker => assert(html.includes(marker), `缺少分页交互契约：${marker}`));
+  "stage.addEventListener('pointerdown'",
+  "stage.addEventListener('pointerup'",
+  'prefers-reduced-motion',
+  "const isDemo = serviceBrief?.source === 'demo'",
+  'function safeSourceLink(',
+].forEach(marker => assert(html.includes(marker), `缺少当前卡片导航契约：${marker}`));
 
+assert(!html.includes('id="reader-pages"'), '当前卡片架构不应回退到旧分页阅读器');
 assert(!html.includes('独立分页测试版'), '正式版本不得保留测试版提示');
 assert(!html.includes('>守卫</'), '导航不得继续使用难懂的“守卫”名称');
-assert(html.includes('isDemo = data.source === \'demo\''), '模拟数据禁链判断不得丢失');
-assert(html.includes('item.viewpoints || {}'), '旧缓存三派字段兼容不得丢失');
+assert(html.includes('function updateIssueContext()'), '归档上下文修复不得丢失');
 
-const swipe = html.match(/  function getSwipeDirection\(start, end, now\) \{[\s\S]*?\n  \}/);
-assert(swipe, '找不到手势判定函数');
-const context = {};
+const oneCard = html.match(/function oneCard\(direction\) \{[\s\S]*?\n\}/);
+assert(oneCard, '找不到单卡切换函数');
+const calls = [];
+const context = {
+  target: 1.4,
+  setTarget: value => calls.push(value),
+};
 vm.createContext(context);
-vm.runInContext(swipe[0] + '\nthis.getSwipeDirection = getSwipeDirection;', context);
-const direction = context.getSwipeDirection;
-const start = { x: 280, y: 200, time: 1000 };
+vm.runInContext(oneCard[0] + '\noneCard(1); oneCard(-1);', context);
+assert.deepStrictEqual(calls, [2, 0], '下一张与上一张必须基于当前整数位置步进');
 
-assert.strictEqual(direction(start, { x: 180, y: 205 }, 1400), 1, '明确左滑应进入下一页');
-assert.strictEqual(direction(start, { x: 390, y: 205 }, 1400), -1, '明确右滑应返回上一页');
-assert.strictEqual(direction(start, { x: 250, y: 205 }, 1400), 0, '短距离滑动不翻页');
-assert.strictEqual(direction(start, { x: 180, y: 310 }, 1400), 0, '垂直滚动不翻页');
-assert.strictEqual(direction(start, { x: 180, y: 205 }, 1900), 0, '慢速拖动不翻页');
-assert.strictEqual(direction(null, { x: 180, y: 205 }, 1400), 0, '缺失起点不翻页');
-
-console.log('分页静态契约 PASS：目录、深链、键盘、连续阅读与旧数据兼容均存在');
-console.log('滑动手势 PASS：左右翻页、短滑动、垂直滚动和超时边界共 6 组');
+console.log('PASS 当前卡片、目录、深读弹窗、归档与周报导航契约');
+console.log('PASS 上一张/下一张步进；键盘与手机手势入口保留');

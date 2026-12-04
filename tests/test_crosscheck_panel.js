@@ -1,4 +1,4 @@
-// 跨平台核验面板：「站外讨论」标签、可选字段空值不渲染、兼容旧人工快照的 weibo 字段。
+// 平台引证：链接安全、跨平台来源去重、平台筛选与不可信文本的安全 DOM 渲染。
 // 运行：node tests/test_crosscheck_panel.js
 const fs = require('fs');
 const path = require('path');
@@ -6,73 +6,100 @@ const vm = require('vm');
 const assert = require('assert');
 
 const html = fs.readFileSync(path.join(__dirname, '..', 'demo', 'index.html'), 'utf8');
-
 function extract(name) {
-  const re = new RegExp('  function ' + name + '\\([^)]*\\) \\{[\\s\\S]*?\\n  \\}');
-  const m = html.match(re);
+  const m = html.match(new RegExp('function ' + name + '\\([^)]*\\) \\{[\\s\\S]*?\\n\\}'));
   assert(m, '找不到 ' + name);
   return m[0];
 }
 
-// ---- 1. xpRows：纯函数行为 ----
-const ctx = {};
-vm.createContext(ctx);
-vm.runInContext(extract('xpRows') + '\nthis.xpRows = xpRows;', ctx);
-const xpRows = ctx.xpRows;
-// vm 上下文里创建的数组原型属于另一个 realm，deepStrictEqual 会连原型一起比较；
-// 比较前用 Array.from 拷成当前 realm 的普通数组，只比内容。
-const plain = (a) => Array.from(a);
-
-const legacy = xpRows({ weibo: '一街之隔两重天刷屏', zhihu: '拆商圈形成机制', fact: '实地走访核实' });
-assert.deepStrictEqual(plain(legacy.map(r => r.label)), ['站外讨论', '知乎'], '旧快照 weibo 字段应显示为「站外讨论」');
-assert.strictEqual(legacy[0].text, '一街之隔两重天刷屏');
-assert.strictEqual(legacy[0].key, 'weibo');
-
-assert.deepStrictEqual(plain(xpRows({ fact: '只有事实' })), [], '缺少 weibo / zhihu 时不渲染讨论行');
-assert.deepStrictEqual(plain(xpRows({ weibo: '   ', zhihu: '', fact: 'x' })), [], '空白值不渲染');
-assert.deepStrictEqual(plain(xpRows({ zhihu: '只有知乎' }).map(r => r.label)), ['知乎']);
-assert.deepStrictEqual(plain(xpRows(null)), []);
-assert.deepStrictEqual(plain(xpRows(undefined)), []);
-
-// ---- 2. makeStamp：真实渲染路径 ----
 function Node(tag) {
-  this.tagName = tag; this.children = []; this.className = ''; this.textContent = '';
-  this.attrs = {}; const self = this;
-  this.classList = { toggle() { return true; }, add() {}, remove() {}, contains() { return false; } };
-  this.appendChild = function (c) { self.children.push(c); return c; };
-  this.setAttribute = function (k, v) { self.attrs[k] = v; };
-  this.addEventListener = function () {};
+  this.tagName = tag;
+  this.children = [];
+  this.className = '';
+  this.textContent = '';
+  this.attrs = {};
+  this.dataset = {};
+  this.hidden = false;
+  this.listeners = {};
+  this.append = (...nodes) => this.children.push(...nodes);
+  this.replaceChildren = (...nodes) => { this.children = nodes; };
+  this.setAttribute = (key, value) => { this.attrs[key] = String(value); };
+  this.addEventListener = (type, handler) => { this.listeners[type] = handler; };
+  this.cloneNode = () => new Node(this.tagName);
 }
-function el(tag, cls, text) {
-  const n = new Node(tag);
-  if (cls) n.className = cls;
-  if (text !== undefined && text !== null) n.textContent = text;
-  return n;
-}
-const rctx = {
-  el, safeHref: (u) => u, XP_KIND: '程序生成', XP_HEAD: '程序生成 · 测试',
-  document: { createTextNode: (t) => { const n = new Node('#text'); n.textContent = t; return n; } },
+const document = {
+  createElement: tag => new Node(tag),
+  createDocumentFragment: () => new Node('#fragment'),
 };
-vm.createContext(rctx);
-vm.runInContext(extract('xpRows') + '\n' + extract('makeStamp') + '\nthis.makeStamp = makeStamp;', rctx);
+const article = new Node('article');
+const context = {
+  URL,
+  document,
+  article,
+  isDemo: false,
+  citationHighlight: null,
+  byId: () => ({ content: { cloneNode: () => new Node('svg') } }),
+};
+vm.createContext(context);
+vm.runInContext([
+  'element', 'safeSourceLink', 'citationPlatform', 'highlightedText', 'section',
+  'readingButton', 'sourceCard', 'platformSources', 'renderPlatformCitations',
+].map(extract).join('\n') + '\nthis.sources = platformSources; this.render = renderPlatformCitations;', context);
 
-function tags(wrap) {
-  const panel = wrap.children.find(c => c.className === 'xpanel');
-  if (!panel) return null;
-  return panel.children.filter(c => c.className.indexOf('xp-row') === 0)
-    .map(row => row.children[0].textContent);
-}
+const zhihu = 'https://www.zhihu.com/question/1/answer/2?utm_source=test#answer';
+const duplicate = 'https://www.zhihu.com/question/1/answer/2?utm_medium=email';
+const story = {
+  title: '原始问题',
+  highlights: { title: ['原始'] },
+  sides: [{ evidence: [
+    { title: '原回答 - 知乎', url: zhihu, excerpt: '知乎摘录' },
+    { title: '重复链接', url: duplicate },
+    { title: '危险协议', url: 'javascript:alert(1)' },
+    { title: '带凭据', url: 'https://user:pass@example.com/a' },
+    { title: '非标端口', url: 'https://example.com:8443/a' },
+  ] }],
+  cross_platform: { evidence: [
+    { title: '', url: 'https://weibo.com/1/2', excerpt: '第一句。第二句' },
+    { title: '<img src=x onerror=alert(1)>', url: 'https://news.example.com/a', platform: '示例媒体' },
+    { title: '空白', url: '   ' },
+  ] },
+};
 
+const sources = context.sources(story, 'https://www.zhihu.com/question/1');
+assert.strictEqual(sources.length, 3, '无效链接应丢弃，规范化后的重复链接只保留一次');
+assert.deepStrictEqual(Array.from(sources, source => source.platform), ['知乎', '微博', '示例媒体']);
+assert.strictEqual(sources[0].title, '原回答', '知乎标题后缀应移除');
+assert.strictEqual(sources[1].title, '第一句', '缺标题时使用摘录首句');
+assert.strictEqual(sources[2].title, '<img src=x onerror=alert(1)>', '恶意标题只能作为普通文本保留');
+assert.deepStrictEqual(Array.from(context.sources({}, null)), [], '空数据不生成引证');
 assert.deepStrictEqual(
-  tags(rctx.makeStamp('hot', '吵翻天', { crosscheck: { weibo: '旧', zhihu: '旧', fact: '旧', sources: [] } })),
-  ['站外讨论', '知乎', '核验'], '旧快照三行都显示，微博改名为站外讨论');
-assert.deepStrictEqual(
-  tags(rctx.makeStamp('miss', '缺证据', { crosscheck: { fact: '只核实到媒体报道', sources: [{ name: 'a', url: 'https://x.example' }] } })),
-  ['核验'], '程序生成的核验只有 fact 时只显示核验行');
-assert.strictEqual(tags(rctx.makeStamp('calm', '有定论', {})), null, '无 crosscheck 不生成面板');
+  Array.from(context.sources({ title: '只有原问题' }, 'https://www.zhihu.com/question/9'), source => source.platform),
+  ['知乎'], '没有知乎引证时补原问题入口');
+assert.strictEqual(context.sources({
+  title: '已有知乎', sides: [{ evidence: [{ title: '原回答', url: zhihu }] }],
+}, 'https://www.zhihu.com/question/9').length, 1, '已有知乎引证时不重复补原问题');
 
-// ---- 3. 页面不再出现「微博」标签与「微博情绪」入口文案 ----
-assert(!html.includes("['微博', 'weibo'"), '面板标签不应再写死「微博」');
-assert(!html.includes('微博情绪'), '入口按钮不应再写「微博情绪」');
+article.children = [];
+context.render(story, 'https://www.zhihu.com/question/1');
+assert.strictEqual(article.children.length, 1);
+const panel = article.children[0];
+assert.strictEqual(panel.className, 'platform-citations');
+assert.strictEqual(panel.children[0].textContent, '平台引证');
+const content = panel.children[1];
+const controls = content.children[0];
+const list = content.children[1];
+const empty = content.children[2];
+const status = content.children[3];
+assert.deepStrictEqual(Array.from(controls.children, button => button.textContent), ['全部', '知乎', '微博', '示例媒体']);
+assert.strictEqual(list.children.length, 3);
+assert.strictEqual(status.textContent, '3 条平台引证');
+controls.children[2].listeners.click();
+assert.deepStrictEqual(Array.from(list.children, row => row.hidden), [true, false, true]);
+assert.strictEqual(status.textContent, '1 条平台引证');
+assert.strictEqual(empty.hidden, true);
+assert.strictEqual(controls.children[2].attrs['aria-pressed'], 'true');
+assert.strictEqual(controls.children[1].attrs['aria-pressed'], 'false');
+assert(!html.includes('innerHTML'), '不可信数据不得通过 innerHTML 渲染');
+assert(html.includes('renderPlatformCitations(story, original)'), '深读文章必须接入平台引证');
 
-console.log('crosscheck panel tests passed');
+console.log('PASS 平台引证链接过滤、规范化去重、平台筛选与安全 DOM 渲染');

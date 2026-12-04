@@ -1,4 +1,4 @@
-// 防幻觉透明度面板与两派原文摘录的前端行为。
+// 当前首页三态统计与防幻觉展示边界；guard_stats 的后端计数由 test_guard_stats.py 覆盖。
 // 运行：node tests/test_guard_stats.js
 const fs = require('fs');
 const path = require('path');
@@ -6,47 +6,22 @@ const vm = require('vm');
 const assert = require('assert');
 
 const html = fs.readFileSync(path.join(__dirname, '..', 'demo', 'index.html'), 'utf8');
-function extract(name) {
-  const m = html.match(new RegExp('  function ' + name + '\\([^)]*\\) \\{[\\s\\S]*?\\n  \\}'));
-  assert(m, '找不到 ' + name);
-  return m[0];
-}
-function Node(tag) {
-  this.tagName = tag; this.children = []; this.className = ''; this.textContent = '';
-  const self = this; this.appendChild = function (c) { self.children.push(c); return c; };
-}
-function el(tag, cls, text) { const n = new Node(tag); if (cls) n.className = cls; if (text !== undefined && text !== null) n.textContent = text; return n; }
-const ctx = { el, URL, document: { createTextNode: (t) => { const n = new Node('#text'); n.textContent = t; return n; } } };
-vm.createContext(ctx);
-vm.runInContext(extract('guardStatsLines') + '\n' + extract('isZhihuUrl') + '\n' + extract('renderSideQuote')
-  + '\nthis.lines = guardStatsLines; this.quote = renderSideQuote;', ctx);
+const names = html.match(/const stateNames = \{[^\n]+\};/);
+const counting = html.match(/const stateCounts = \{[^\n]+\};\nfor \(const story of stories\) stateCounts\[story\.type\]\+\+;/);
+assert(names, '找不到三态名称');
+assert(counting, '找不到三态统计逻辑');
+const context = { stories: [
+  { type: 'dispute' }, { type: 'verify' }, { type: 'dispute' }, { type: 'consensus' }, { type: 'verify' },
+] };
+vm.createContext(context);
+vm.runInContext(names[0] + '\n' + counting[0] + '\nthis.names = stateNames; this.counts = stateCounts;', context);
+assert.deepStrictEqual({ ...context.names }, { dispute: '真分歧', consensus: '已共识', verify: '待验证' });
+assert.deepStrictEqual({ ...context.counts }, { dispute: 2, consensus: 1, verify: 2 });
+assert(html.includes('id="insight-breakdown"'), '首页必须有洞察三态统计容器');
+assert(html.includes('for (const [state, name] of Object.entries(stateNames))'), '三态名称与统计必须共用同一数据源');
+assert(html.includes("count.dataset.state = state"), '统计项必须携带三态样式标识');
+assert(!html.includes('guardStatsLines'), '不得回退到已移除的旧透明度面板');
+assert(!html.includes('renderSideQuote'), '不得回退到已移除的旧单方摘录面板');
+assert(!/guard_stats\s*[:=]/.test(html.replace(/<script id="brief-data"[\s\S]*?<\/script>/, '')), '页面脚本不得自行编造 guard_stats');
 
-// vm 上下文里创建的数组原型属于另一个 realm，deepStrictEqual 会连原型一起比较；
-// 比较前用 Array.from 拷成当前 realm 的普通数组，只比内容。
-const plain = (a) => Array.from(a);
-
-// ---- guardStatsLines ----
-const lines = ctx.lines({ reading_index_dropped: 3, reading_link_dropped: 2, reading_dup_dropped: 0,
-  sides_evidence_dropped: 1, sides_shared_removed: 1, dispute_downgraded: 2, dispute_no_evidence: 1,
-  crosscheck_source_dropped: 0 });
-assert.strictEqual(lines.length, 3, '跨平台核验为 0 时不显示该行');
-assert(lines[0].includes('越界或非整数编号 3 个') && lines[0].includes('非知乎链接 2 条'));
-assert(lines[1].includes('同时引用的回答 1 次'));
-assert(lines[2].includes('凑不出两派而降级 2 条') && lines[2].includes('找不到对应原回答而降级 1 条'));
-assert.strictEqual(ctx.lines({ crosscheck_source_dropped: 4 }).length, 4);
-assert.deepStrictEqual(plain(ctx.lines(null)), [], '没有统计时不显示');
-assert.deepStrictEqual(plain(ctx.lines('x')), []);
-assert(ctx.lines({ reading_index_dropped: -5, reading_link_dropped: 'abc' })[0].includes('编号 0 个'), '脏值按 0 处理');
-
-// ---- renderSideQuote ----
-const q = ctx.quote({ evidence: [{ url: 'https://news.ifeng.com/x', excerpt: '站外' },
-  { url: 'https://www.zhihu.com/question/1/answer/2', excerpt: '客流跟着品牌走' }] });
-assert.strictEqual(q.className, 'side-quote');
-assert.strictEqual(q.children[1].textContent, '「客流跟着品牌走」', '只取知乎链接的摘录');
-assert.strictEqual(ctx.quote({ evidence: [{ url: 'https://www.zhihu.com/question/1/answer/2' }] }), null, '无摘录不显示');
-assert.strictEqual(ctx.quote({ label: '甲' }), null, '旧数据不显示');
-
-// ---- 接线 ----
-assert(html.includes('var quoteLine = renderSideQuote(s);'));
-assert(html.includes("var guardStats = (!isCurated && !isShowcase) ? data.guard_stats : null;"), '人工快照与示例页不显示统计');
-console.log('guard stats tests passed');
+console.log('PASS 首页三态统计与名称一致，旧防幻觉面板未混入新阅读器');
