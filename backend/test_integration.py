@@ -265,10 +265,12 @@ class IntegrationTests(unittest.TestCase):
             self.assertTrue(callable(app.get_brief))
             data = app.get_brief()          # 请求路径：不阻塞、不抛异常
             self.assertIsInstance(data, dict)
-            for _ in range(50):
+            # CI 共享 runner 偶发调度抖动：后台线程完成首轮可能超过 2.5s，
+            # 放宽到 10s 窗口仍严格验证「非阻塞 + 最终触发」语义。
+            for _ in range(100):
                 if integ._last_report is not None:
                     break
-                time.sleep(0.05)
+                time.sleep(0.1)
             self.assertIsNotNone(integ._last_report)
         finally:
             integ.stop()
