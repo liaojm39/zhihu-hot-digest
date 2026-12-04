@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """共享 JSON 存储、Web 只读与受保护离线任务入口的回归测试。"""
+import io
 import json
 import os
 import pathlib
@@ -151,6 +152,130 @@ class TestSharedData(AppStateTestCase):
         self.assertTrue(response.json["ok"])
         self.assertEqual(response.json["brief"]["date"], DATE)
         self.assertEqual(response.json["weekly"], weekly)
+
+
+def quota_state_payload(**changes):
+    payload = {
+        "date": DATE,
+        "counters": {
+            "date": DATE,
+            "counts": {"zhida": 10, "web_search": 5},
+        },
+        "ledger": {
+            "date": DATE,
+            "counts": {"zhida": 10},
+            "resources": {"zhida": {"used": 10, "stages": {}}},
+        },
+    }
+    payload.update(changes)
+    return payload
+
+
+class TestQuotaStatePersistence(AppStateTestCase):
+    """配额计数持久化：容器重建后从共享存储恢复当日计数，防止重复烧配额。"""
+
+    def setUp(self):
+        super().setUp()
+        app.DATA_DIR = self.tmp_path
+        app.DATA_REMOTE_BASE_URL = REMOTE_BASE
+        app.DATA_REMOTE_TTL_SECONDS = 60
+        app._REMOTE_DATA_CACHE.clear()
+
+    def tearDown(self):
+        app._REMOTE_DATA_CACHE.clear()
+        super().tearDown()
+
+    def _sync(self, payload):
+        body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+        with mock.patch("urllib.request.urlopen", return_value=io.BytesIO(body)):
+            app._sync_remote_quota_state()
+
+    def test_quota_remote_url_is_dateless_json(self):
+        self.assertEqual(
+            app._remote_data_url("quota"),
+            f"{REMOTE_BASE}/digest/quota_state.json",
+        )
+
+    def test_sync_merges_counters_taking_day_max(self):
+        day = app.today_str()
+        local = {"date": day, "counts": {"zhida": 30, "hot_list": 3}}
+        (self.tmp_path / "quota_counters.json").write_text(
+            json.dumps(local, ensure_ascii=False), encoding="utf-8")
+        self._sync(quota_state_payload())
+        merged = json.loads(
+            (self.tmp_path / "quota_counters.json").read_text(encoding="utf-8"))
+        self.assertEqual(merged["date"], day)
+        self.assertEqual(merged["counts"]["zhida"], 30)      # 本地更大，保留
+        self.assertEqual(merged["counts"]["web_search"], 5)  # 远端新增，恢复
+        self.assertEqual(merged["counts"]["hot_list"], 3)
+
+    def test_sync_takes_remote_when_local_missing(self):
+        day = app.today_str()
+        self._sync(quota_state_payload())
+        counters = json.loads(
+            (self.tmp_path / "quota_counters.json").read_text(encoding="utf-8"))
+        self.assertEqual(counters["counts"]["zhida"], 10)
+        ledger = json.loads(
+            (self.tmp_path / "quota_ledger.json").read_text(encoding="utf-8"))
+        self.assertEqual(ledger["date"], day)
+
+    def test_sync_ignores_other_day_and_malformed_payload(self):
+        day = app.today_str()
+        local = {"date": day, "counts": {"zhida": 7}}
+        (self.tmp_path / "quota_counters.json").write_text(
+            json.dumps(local, ensure_ascii=False), encoding="utf-8")
+        self._sync(quota_state_payload(
+            counters={"date": "2026-12-01", "counts": {"zhida": 99}},
+            ledger={"date": "2026-12-01", "resources": {}},
+        ))
+        after = json.loads(
+            (self.tmp_path / "quota_counters.json").read_text(encoding="utf-8"))
+        self.assertEqual(after["counts"]["zhida"], 7)  # 跨日状态不得覆盖今天
+        self.assertFalse((self.tmp_path / "quota_ledger.json").exists())
+
+        for bad in (None, [], {"counters": {"date": 123, "counts": {}}}, {"ledger": "x"}):
+            with self.subTest(bad=bad):
+                body = json.dumps(bad).encode("utf-8")
+                with mock.patch("urllib.request.urlopen", return_value=io.BytesIO(body)):
+                    app._sync_remote_quota_state()  # 不得抛异常
+                self.assertEqual(json.loads(
+                    (self.tmp_path / "quota_counters.json").read_text(encoding="utf-8")
+                )["counts"]["zhida"], 7)
+
+    def test_collect_quota_state_packages_counters_and_ledger(self):
+        day = app.today_str()
+        (self.tmp_path / "quota_ledger.json").write_text(json.dumps(
+            {"date": day, "counts": {"zhida": 12}, "resources": {}},
+            ensure_ascii=False), encoding="utf-8")
+        state = app._collect_quota_state()
+        self.assertEqual(state["date"], day)
+        self.assertEqual(state["counters"]["date"], day)
+        self.assertIn("zhida", state["counters"]["counts"])
+        self.assertEqual(state["ledger"]["counts"]["zhida"], 12)
+        # 跨日账本不得打包（防止把昨天状态上传到今天的键下）
+        (self.tmp_path / "quota_ledger.json").write_text(json.dumps(
+            {"date": "2026-12-01", "counts": {}}, ensure_ascii=False), encoding="utf-8")
+        state = app._collect_quota_state()
+        self.assertIsNone(state["ledger"])
+
+    def test_job_result_includes_quota_state(self):
+        quota = quota_state_payload()
+        with app._STATE_LOCK:
+            app._JOB_STATE.update({
+                "running": False, "ok": True, "error": "",
+                "date": DATE, "brief": brief(), "weekly": None,
+                "quota": quota, "finished_at": "2026-12-05 09:00:00",
+            })
+        app.JOB_TRIGGER_TOKEN = "job-test-token"
+        try:
+            response = app.app.test_client().get(
+                "/jobs/daily/result",
+                headers={"Authorization": "Bearer job-test-token"},
+            )
+        finally:
+            app.JOB_TRIGGER_TOKEN = ""
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.json["quota"], quota)
 
 
 if __name__ == "__main__":

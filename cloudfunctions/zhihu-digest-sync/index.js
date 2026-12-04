@@ -91,6 +91,11 @@ exports.main = async (event) => {
   if (weekly && Array.isArray(weekly.dates)) {
     files.push(["digest/weekly_latest.json", weekly]);
   }
+  // 配额状态（直答/搜索当日计数 + 账本快照）：容器重建后据此恢复计数，防止超额。
+  const quota = job.quota;
+  if (quota && typeof quota === "object" && (quota.counters || quota.ledger)) {
+    files.push(["digest/quota_state.json", quota]);
+  }
 
   const uploaded = [];
   for (const [key, value] of files) {

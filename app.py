@@ -2684,7 +2684,8 @@ def _scheduled_digest_job() -> None:
         finished = datetime.datetime.now(CN_TZ).strftime("%Y-%m-%d %H:%M:%S")
         _set_job_state(
             running=False, ok=True, error="", date=brief.get("date", ""),
-            brief=brief, weekly=weekly, finished_at=finished,
+            brief=brief, weekly=weekly, quota=_collect_quota_state(),
+            finished_at=finished,
         )
         _log(f"离线简报任务完成：{brief.get('date')}，成功 { _count_ok(brief) } 条")
     except Exception as exc:
@@ -2894,6 +2895,8 @@ def _remote_data_url(kind: str, value: str = "") -> str:
         path = f"digest/archive/{value}.json"
     elif kind == "weekly":
         path = "digest/weekly_latest.json"
+    elif kind == "quota":
+        path = "digest/quota_state.json"
     else:
         return ""
     url = f"{DATA_REMOTE_BASE_URL}/{path}"
@@ -2931,6 +2934,107 @@ def _fetch_remote_data(kind: str, value: str = "", *, validator=None) -> dict | 
     except Exception as exc:
         _log(f"共享数据拉取失败（{kind} {value or '-'}），回落本地：{exc}")
         return None
+
+
+def _valid_remote_quota_state(data) -> bool:
+    """共享配额状态的结构校验：公开存储上的内容不可信，字段不合法就整体丢弃。"""
+    if not isinstance(data, dict):
+        return False
+    counters = data.get("counters")
+    if counters is not None and (
+            not isinstance(counters, dict)
+            or not isinstance(counters.get("date"), str)
+            or not isinstance(counters.get("counts"), dict)):
+        return False
+    ledger = data.get("ledger")
+    if ledger is not None and (
+            not isinstance(ledger, dict)
+            or not isinstance(ledger.get("date"), str)):
+        return False
+    return counters is not None or ledger is not None
+
+
+def _ledger_zhida_used(ledger: dict) -> int | None:
+    """从账本快照里提取直答已用量；结构不符时返回 None（不当作 0）。"""
+    try:
+        used = (ledger.get("resources") or {}).get("zhida", {}).get("used")
+        if isinstance(used, int) and not isinstance(used, bool) and used >= 0:
+            return used
+    except Exception:
+        pass
+    return None
+
+
+def _sync_remote_quota_state() -> None:
+    """启动时从共享存储恢复当日配额计数：容器重建/重新部署后计数不再清零。
+
+    合并规则（同一天）：逐项取较大值，宁可保守也不超额消耗；本地缺失时直接
+    采用远端状态。任何失败都静默回落本地计数，绝不影响站点启动。
+    必须在 backend 账本接入之前调用，保证 _build_ledger 读到的就是合并后状态。
+    """
+    try:
+        data = _fetch_remote_data("quota", validator=_valid_remote_quota_state)
+        if not isinstance(data, dict):
+            return
+        day = today_str()
+        counters = data.get("counters")
+        counters_path = DATA_DIR / "quota_counters.json"
+        if isinstance(counters, dict) and counters.get("date") == day:
+            remote_counts = counters.get("counts") or {}
+            merged = {}
+            for k in QUOTA_LIMITS:
+                v = remote_counts.get(k)
+                merged[k] = v if isinstance(v, int) and not isinstance(v, bool) and v > 0 else 0
+            try:
+                local = json.loads(counters_path.read_text(encoding="utf-8"))
+                local_counts = local.get("counts") or {}
+                if local.get("date") == day and isinstance(local_counts, dict):
+                    for k in QUOTA_LIMITS:
+                        v = local_counts.get(k)
+                        if isinstance(v, int) and not isinstance(v, bool) and v > merged.get(k, 0):
+                            merged[k] = v
+            except Exception:
+                pass
+            _atomic_write_text(
+                counters_path,
+                json.dumps({"date": day, "counts": merged}, ensure_ascii=False),
+            )
+            _log(f"配额计数已从共享存储恢复：{ {k: v for k, v in merged.items() if v} }")
+        ledger = data.get("ledger")
+        ledger_path = DATA_DIR / "quota_ledger.json"
+        if isinstance(ledger, dict) and ledger.get("date") == day:
+            remote_used = _ledger_zhida_used(ledger)
+            local_used = None
+            try:
+                local_used = _ledger_zhida_used(
+                    json.loads(ledger_path.read_text(encoding="utf-8")))
+            except Exception:
+                pass
+            # 同一天取直答已用量较大的一份（保守策略）；本地缺失时直接用远端。
+            if remote_used is not None and (local_used is None or remote_used >= local_used):
+                _atomic_write_text(
+                    ledger_path, json.dumps(ledger, ensure_ascii=False))
+    except Exception as exc:
+        _log(f"配额状态恢复失败（沿用本地计数，不影响启动）：{exc}")
+
+
+def _collect_quota_state() -> dict:
+    """打包当前配额状态，由云函数上传到共享存储；失败时返回已收集的部分。"""
+    state = {"date": today_str(), "counters": None, "ledger": None}
+    try:
+        state["counters"] = {
+            "date": state["date"],
+            "counts": {k: _QUOTA.used(k) for k in QUOTA_LIMITS},
+        }
+    except Exception as exc:
+        _log(f"配额状态收集失败（counters）：{exc}")
+    try:
+        ledger = json.loads((DATA_DIR / "quota_ledger.json").read_text(encoding="utf-8"))
+        if isinstance(ledger, dict) and ledger.get("date") == state["date"]:
+            state["ledger"] = ledger
+    except Exception:
+        pass
+    return state
 
 
 def _valid_remote_brief(data, target_date: str) -> bool:
@@ -3163,6 +3267,7 @@ def daily_job_result():
         "ok_items": _count_ok(state.get("brief") or {}),
         "brief": state.get("brief"),
         "weekly": state.get("weekly"),
+        "quota": state.get("quota"),
     })
 
 
@@ -3531,6 +3636,9 @@ def log_startup_diagnostics() -> None:
 
 
 log_startup_diagnostics()
+
+# ---- 配额计数持久化：容器重建/重新部署后当日计数不再清零（共享存储恢复）----
+_sync_remote_quota_state()
 
 # ---- 自动富化 + 配额账本（backend/；失败不影响站点启动，可整体回滚）----
 try:
