@@ -67,6 +67,29 @@ def load_existing_brief(target_date):
     return data if valid_archive_brief(data, target_date) else None
 
 
+def fetch_remote_brief_json(json_url, target_date, timeout=30):
+    """直接读取共享存储中的当日 JSON；不合格时抛错，绝不触发生成或消耗上游配额。"""
+    parsed = urllib.parse.urlparse(str(json_url or "").strip())
+    if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password:
+        raise ValueError("共享归档地址必须是合法的 HTTPS URL")
+    request = urllib.request.Request(
+        str(json_url).strip(), headers={"User-Agent": "zhd-daily-archive/1.0"}
+    )
+    with urllib.request.urlopen(request, timeout=timeout) as response:
+        raw = response.read(8_000_001)
+    if len(raw) > 8_000_000:
+        raise ValueError("共享简报 JSON 超过 8 MB，拒绝解析")
+    brief = json.loads(raw.decode("utf-8"))
+    if not valid_archive_brief(brief, target_date):
+        items = brief.get("items") if isinstance(brief, dict) and isinstance(brief.get("items"), list) else []
+        healthy = sum(1 for item in items if has_healthy_background(item))
+        raise ValueError(
+            f"共享简报未通过归档门槛：source={brief.get('source') if isinstance(brief, dict) else None} "
+            f"date={brief.get('date') if isinstance(brief, dict) else None} 健康解读={healthy}"
+        )
+    return brief
+
+
 def fetch_remote_brief(base_url, target_date, timeout=30):
     """读取线上当日 data.js；不合格时抛错，绝不触发生成或消耗上游配额。"""
     parsed = urllib.parse.urlparse(str(base_url or "").strip())
@@ -177,6 +200,8 @@ def main(argv=None):
     parser.add_argument("--date", default=None)
     parser.add_argument("--from-url", default=None, metavar="BASE_URL",
                         help="仅从线上 HTTPS /data.js 拉取当日简报，失败时绝不自行生成")
+    parser.add_argument("--from-json-url", default=None, metavar="JSON_URL",
+                        help="直接从共享 HTTPS JSON 拉取当日简报，失败时绝不自行生成")
     parser.add_argument("--update-fallback", action="store_true",
                         help="归档成功后，用当日简报刷新 data/fallback.json 与 demo/data.js")
     args = parser.parse_args(argv)
@@ -185,7 +210,13 @@ def main(argv=None):
         print("拒绝归档：目标日期格式必须为 YYYY-MM-DD")
         return 1
 
-    if args.from_url:
+    if args.from_json_url:
+        try:
+            brief = fetch_remote_brief_json(args.from_json_url, target_date)
+        except (OSError, ValueError, json.JSONDecodeError) as exc:
+            print(f"拒绝归档：共享简报拉取或校验失败：{exc}")
+            return 1
+    elif args.from_url:
         try:
             brief = fetch_remote_brief(args.from_url, target_date)
         except (OSError, ValueError) as exc:

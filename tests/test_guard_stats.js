@@ -7,8 +7,7 @@ const assert = require('assert');
 
 const html = fs.readFileSync(path.join(__dirname, '..', 'demo', 'index.html'), 'utf8');
 const names = html.match(/const stateNames = \{[^\n]+\};/);
-// demo/index.html 在 Windows 检出为 CRLF、在 CI 为 LF；正则放宽换行，避免同一份代码跨平台误判。
-const counting = html.match(/const stateCounts = \{[^\n]+\};\r?\nfor \(const story of stories\) stateCounts\[story\.type\]\+\+;/);
+const counting = html.match(/const stateCounts = \{[^\n]+\};\nfor \(const story of stories\) stateCounts\[story\.type\]\+\+;/);
 assert(names, '找不到三态名称');
 assert(counting, '找不到三态统计逻辑');
 const context = { stories: [

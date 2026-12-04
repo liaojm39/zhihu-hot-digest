@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import copy
 import datetime
+import hmac
 import ipaddress
 import json
 import math
@@ -25,7 +26,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-from flask import Flask, Response, send_file, send_from_directory
+from flask import Flask, Response, jsonify, request, send_file, send_from_directory
 from core.zhihu_client import UpstreamError
 from storage.store import (
     atomic_write_json as _shared_atomic_write_json,
@@ -103,6 +104,12 @@ MODEL_NAME = os.environ.get("MODEL_NAME", "").strip()
 # 可选远程时间线 JSON（未配置或拉取失败时自动回落本地 DATA_DIR/topic_timeline.json）
 TIMELINE_REMOTE_URL = os.environ.get("TIMELINE_REMOTE_URL", "").strip()
 TIMELINE_CACHE_TTL_SECONDS = _env_int("TIMELINE_CACHE_TTL_SECONDS", 600, minimum=0)
+
+# 可选共享 JSON 存储：离线任务写 current/archive/weekly，Web 冷启动先同步，绝不因换版本丢数据。
+DATA_REMOTE_BASE_URL = os.environ.get("DATA_REMOTE_BASE_URL", "").strip().rstrip("/")
+DATA_REMOTE_FETCH_TIMEOUT = float(_env_int("DATA_REMOTE_FETCH_TIMEOUT", 10, minimum=1))
+DATA_REMOTE_TTL_SECONDS = float(_env_int("DATA_REMOTE_TTL_SECONDS", 60, minimum=0))
+JOB_TRIGGER_TOKEN = os.environ.get("JOB_TRIGGER_TOKEN", "").strip()
 
 HOT_LIST_LIMIT = 10          # 热榜固定取 10 条
 SEARCH_COUNT = 10            # 每条热点的搜索素材上限
@@ -445,13 +452,13 @@ def _refresh_active() -> bool:
         return _REFRESH_IN_PROGRESS
 
 
-def _refresh_claim() -> bool:
-    """短临界区内抢占刷新权；已有线程在跑或仍在冷却期返回 False。"""
+def _refresh_claim(force: bool = False) -> bool:
+    """短临界区内抢占刷新权；已有线程在跑返回 False，冷却期仅在 force=False 时拦截。"""
     global _REFRESH_IN_PROGRESS
     with _STATE_LOCK:
         if _REFRESH_IN_PROGRESS:
             return False
-        if _REFRESH_NOT_BEFORE > time.monotonic():
+        if not force and _REFRESH_NOT_BEFORE > time.monotonic():
             return False
         _REFRESH_IN_PROGRESS = True
         return True
@@ -2636,14 +2643,65 @@ def _set_refresh_cooldown() -> None:
         _REFRESH_NOT_BEFORE = time.monotonic() + REFRESH_COOLDOWN_SECONDS
 
 
-def _start_background_refresh() -> bool:
+_JOB_STATE: dict = {
+    "running": False,
+    "finished_at": "",
+    "ok": False,
+    "error": "",
+    "date": "",
+    "brief": None,
+    "weekly": None,
+}
+
+
+def _set_job_state(**updates) -> None:
+    with _STATE_LOCK:
+        _JOB_STATE.update(updates)
+
+
+def _scheduled_digest_job() -> None:
+    """云函数定时触发的离线任务：强制绕过一次冷却，但沿用防劣化与配额保护。"""
+    _set_job_state(
+        running=True, ok=False, error="", date="",
+        brief=None, weekly=None, finished_at="",
+    )
+    claimed = False
+    try:
+        if not _start_background_refresh(force=True):
+            raise RuntimeError("已有生成任务在运行或直答配额已触顶")
+        claimed = True
+        # _background_refresh 在同一后台线程内完成；这里等待线程结束后再聚合周报。
+        while _refresh_active():
+            time.sleep(1.0)
+        brief = load_today_cache() or {}
+        if not _valid_remote_brief(brief, today_str()):
+            raise RuntimeError("离线任务结束后仍无有效当日简报")
+        from jobs.weekly_digest import build_weekly_digest
+        weekly = build_weekly_digest()
+        weekly_path = DATA_DIR / "weekly_latest.json"
+        if isinstance(weekly, dict) and isinstance(weekly.get("dates"), list):
+            atomic_write_json(weekly_path, weekly)
+        finished = datetime.datetime.now(CN_TZ).strftime("%Y-%m-%d %H:%M:%S")
+        _set_job_state(
+            running=False, ok=True, error="", date=brief.get("date", ""),
+            brief=brief, weekly=weekly, finished_at=finished,
+        )
+        _log(f"离线简报任务完成：{brief.get('date')}，成功 { _count_ok(brief) } 条")
+    except Exception as exc:
+        if claimed:
+            _refresh_release()
+        _set_job_state(running=False, ok=False, error=str(exc)[:300])
+        _log(f"离线简报任务失败：{exc}")
+
+
+def _start_background_refresh(force: bool = False) -> bool:
     """尝试启动唯一后台生成线程；冷却中、已有线程或直答配额触顶时返回 False。"""
     if _QUOTA.exhausted("zhida"):
         _log(
             f"当日直答调用已达 {QUOTA_LIMITS['zhida']} 次上限，跳过后台刷新，继续服务现有缓存"
         )
         return False
-    if not _refresh_claim():
+    if not _refresh_claim(force=force):
         return False
     try:
         threading.Thread(target=_background_refresh, daemon=True).start()
@@ -2823,6 +2881,81 @@ def _fallback_with_refresh_state(refreshing: bool = False) -> dict:
     return data
 
 
+_REMOTE_DATA_CACHE: dict = {}
+
+
+def _remote_data_url(kind: str, value: str = "") -> str:
+    """把共享存储 Base URL 展开为具体 JSON 地址；未配置或非法时返回空串。"""
+    if not DATA_REMOTE_BASE_URL:
+        return ""
+    if kind == "brief":
+        path = f"digest/brief_{value}.json"
+    elif kind == "archive":
+        path = f"digest/archive/{value}.json"
+    elif kind == "weekly":
+        path = "digest/weekly_latest.json"
+    else:
+        return ""
+    url = f"{DATA_REMOTE_BASE_URL}/{path}"
+    parsed = urllib.parse.urlparse(url)
+    if parsed.scheme == "https" and parsed.hostname and not parsed.username and not parsed.password:
+        return url
+    _log(f"共享数据地址非法，忽略：{url!r}")
+    return ""
+
+
+def _fetch_remote_data(kind: str, value: str = "", *, validator=None) -> dict | None:
+    """从共享 JSON 存储读取数据；带短 TTL 内存缓存，任何失败都不影响本地兜底。"""
+    url = _remote_data_url(kind, value)
+    if not url:
+        return None
+    cache_key = f"{kind}:{value or '-'}"
+    now_mono = time.monotonic()
+    with _STATE_LOCK:
+        cached = _REMOTE_DATA_CACHE.get(cache_key)
+        if cached and DATA_REMOTE_TTL_SECONDS > 0 \
+                and now_mono - cached["fetched_at"] < DATA_REMOTE_TTL_SECONDS:
+            return cached["data"]
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "zhihu-hot-digest/1.0"})
+        with urllib.request.urlopen(req, timeout=DATA_REMOTE_FETCH_TIMEOUT) as resp:
+            raw = resp.read(8_000_001)
+        if len(raw) > 8_000_000:
+            raise ValueError("共享 JSON 超过 8 MB")
+        data = json.loads(raw.decode("utf-8"))
+        if validator is not None and not validator(data):
+            raise ValueError("共享 JSON 校验失败")
+        with _STATE_LOCK:
+            _REMOTE_DATA_CACHE[cache_key] = {"data": data, "fetched_at": time.monotonic()}
+        return data
+    except Exception as exc:
+        _log(f"共享数据拉取失败（{kind} {value or '-'}），回落本地：{exc}")
+        return None
+
+
+def _valid_remote_brief(data, target_date: str) -> bool:
+    return (
+        isinstance(data, dict)
+        and data.get("date") == target_date
+        and isinstance(data.get("items"), list)
+        and bool(data["items"])
+        and _count_ok(data) > 0
+    )
+
+
+def _load_remote_today_brief() -> dict | None:
+    """冷启动时同步离线任务已发布的当日简报；成功会原子写本地缓存。"""
+    target_date = today_str()
+    data = _fetch_remote_data("brief", target_date, validator=lambda d: _valid_remote_brief(d, target_date))
+    if data is None:
+        return None
+    try:
+        atomic_write_json(cache_path(), data)
+    except Exception as exc:
+        _log(f"共享简报本地缓存写入失败（不影响本次响应）：{exc}")
+    return data
+
+
 def get_brief() -> dict:
     """缓存秒回；真实模式的冷缓存生成转入后台，避免网关等待整批构建。
 
@@ -2846,6 +2979,11 @@ def get_brief() -> dict:
                 if cached:
                     return cached
                 return generate_and_cache()
+        # 离线任务已把当日简报发布到共享 JSON 存储时，新容器冷启动直接同步，
+        # 不再让访客流量等待生成，也不会因换版本回到旧日期兜底。
+        remote = _load_remote_today_brief()
+        if remote is not None:
+            return remote
         if read_only:
             return _fallback_with_refresh_state(refreshing=False)
 
@@ -2963,6 +3101,71 @@ def healthz():
     )
 
 
+def _job_token_ok() -> bool:
+    """定时任务接口仅允许持有共享任务令牌的内部调用，绝不用上游知乎密钥做网页令牌。"""
+    if not JOB_TRIGGER_TOKEN:
+        return False
+    expected = f"Bearer {JOB_TRIGGER_TOKEN}"
+    provided = request.headers.get("Authorization", "")
+    return hmac.compare_digest(provided.encode("utf-8"), expected.encode("utf-8"))
+
+
+def _job_response(payload: dict, status: int = 200):
+    resp = jsonify(payload)
+    resp.headers["Cache-Control"] = "no-store, max-age=0"
+    resp.headers["X-Content-Type-Options"] = "nosniff"
+    return resp, status
+
+
+@app.route("/jobs/daily", methods=["POST"])
+def trigger_daily_job():
+    """受保护的离线生成入口：立即返回 202，长耗时在 gunicorn 后台线程内完成。"""
+    if not _job_token_ok():
+        return _job_response({"ok": False, "error": "unauthorized"}, 401)
+    if not (ZHIHU_ACCESS_SECRET or MOCK_MODE):
+        return _job_response({"ok": False, "error": "generation secret is not configured"}, 503)
+    with _STATE_LOCK:
+        if _JOB_STATE.get("running"):
+            return _job_response({"ok": True, "running": True, "started": False}, 202)
+    try:
+        threading.Thread(target=_scheduled_digest_job, daemon=True).start()
+        return _job_response({"ok": True, "running": True, "started": True}, 202)
+    except Exception as exc:
+        return _job_response({"ok": False, "error": str(exc)[:300]}, 500)
+
+
+@app.route("/jobs/daily/result", methods=["GET"])
+def daily_job_result():
+    """云函数轮询任务结果；brief/weekly 只在成功完成后返回，用于发布共享 JSON。"""
+    if not _job_token_ok():
+        return _job_response({"ok": False, "error": "unauthorized"}, 401)
+    with _STATE_LOCK:
+        state = dict(_JOB_STATE)
+    if state.get("running"):
+        return _job_response({
+            "ok": False,
+            "running": True,
+            "error": "",
+            "date": state.get("date", ""),
+        }, 202)
+    if not state.get("ok"):
+        return _job_response({
+            "ok": False,
+            "running": False,
+            "error": state.get("error", "unknown job failure"),
+            "finished_at": state.get("finished_at", ""),
+        }, 500)
+    return _job_response({
+        "ok": True,
+        "running": False,
+        "date": state.get("date", ""),
+        "finished_at": state.get("finished_at", ""),
+        "ok_items": _count_ok(state.get("brief") or {}),
+        "brief": state.get("brief"),
+        "weekly": state.get("weekly"),
+    })
+
+
 def _js_safe_json(payload: str) -> str:
     """把 JSON 文本转义成可安全内联进 <script> 的 JS 字面量。
 
@@ -3074,13 +3277,33 @@ def load_archive(issue_date: str) -> dict | None:
         return None
     try:
         datetime.date.fromisoformat(issue_date)
-        data = json.loads((DATA_DIR / "archive" / f"{issue_date}.json").read_text(encoding="utf-8"))
-    except (OSError, ValueError, json.JSONDecodeError):
+    except ValueError:
         return None
+    data = None
+    try:
+        data = json.loads((DATA_DIR / "archive" / f"{issue_date}.json").read_text(encoding="utf-8"))
+    except (OSError, UnicodeError, json.JSONDecodeError):
+        data = None
+    # 新容器只打包历史基线；归档任务提交共享 JSON 后，运行中服务无需等下次部署即可补齐。
+    if not (isinstance(data, dict) and data.get("date") == issue_date
+            and isinstance(data.get("items"), list) and data["items"]):
+        remote = _fetch_remote_data(
+            "archive",
+            issue_date,
+            validator=lambda d: (
+                isinstance(d, dict) and d.get("date") == issue_date
+                and isinstance(d.get("items"), list) and bool(d["items"])
+            ),
+        )
+        if remote is not None:
+            data = remote
+            try:
+                atomic_write_json(DATA_DIR / "archive" / f"{issue_date}.json", data)
+            except Exception as exc:
+                _log(f"远程归档本地缓存写入失败（不影响本次响应）：{exc}")
     if (not isinstance(data, dict) or data.get("date") != issue_date
             or not isinstance(data.get("items"), list) or not data["items"]):
         return None
-    # 归档是已完成快照，不能触发首页的冷恢复轮询。
     data.pop("refreshing", None)
     data.pop("retry_after", None)
     return data
@@ -3232,18 +3455,26 @@ def showcase_assets(filename):
 
 @app.route("/weekly/data.js")
 def weekly_data_js():
-    """每周聚合只读接口；缓存不可用时动态计算，不在请求路径写文件。"""
-    data = None
+    """每周聚合只读接口：优先同步共享 JSON，失败时回落本地缓存/动态计算。"""
+    data = _fetch_remote_data(
+        "weekly",
+        validator=lambda d: (
+            isinstance(d, dict) and isinstance(d.get("dates"), list)
+            and isinstance(d.get("type_counts"), dict)
+            and isinstance(d.get("top_disputes"), list)
+        ),
+    )
     weekly_path = DATA_DIR / "weekly_latest.json"
-    try:
-        if weekly_path.is_file():
-            candidate = json.loads(weekly_path.read_text(encoding="utf-8"))
-            if isinstance(candidate, dict) and isinstance(candidate.get("dates"), list) \
-                    and isinstance(candidate.get("type_counts"), dict) \
-                    and isinstance(candidate.get("top_disputes"), list):
-                data = candidate
-    except (OSError, UnicodeError, json.JSONDecodeError) as exc:
-        _log(f"/weekly/data.js 缓存不可用，改为动态聚合：{exc}")
+    if data is None:
+        try:
+            if weekly_path.is_file():
+                candidate = json.loads(weekly_path.read_text(encoding="utf-8"))
+                if isinstance(candidate, dict) and isinstance(candidate.get("dates"), list) \
+                        and isinstance(candidate.get("type_counts"), dict) \
+                        and isinstance(candidate.get("top_disputes"), list):
+                    data = candidate
+        except (OSError, UnicodeError, json.JSONDecodeError) as exc:
+            _log(f"/weekly/data.js 缓存不可用，改为动态聚合：{exc}")
     if data is None:
         from jobs.weekly_digest import build_weekly_digest
         data = build_weekly_digest()
