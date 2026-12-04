@@ -9,6 +9,8 @@ import pathlib
 import re
 import sys
 import time
+import urllib.parse
+import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -63,6 +65,37 @@ def load_existing_brief(target_date):
     except Exception:
         return None
     return data if valid_archive_brief(data, target_date) else None
+
+
+def fetch_remote_brief(base_url, target_date, timeout=30):
+    """读取线上当日 data.js；不合格时抛错，绝不触发生成或消耗上游配额。"""
+    parsed = urllib.parse.urlparse(str(base_url or "").strip())
+    if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password:
+        raise ValueError("线上归档地址必须是合法的 HTTPS URL")
+    endpoint = str(base_url).strip().rstrip("/")
+    if not endpoint.endswith("/data.js"):
+        endpoint += "/data.js"
+    request = urllib.request.Request(endpoint, headers={"User-Agent": "zhd-daily-archive/1.0"})
+    with urllib.request.urlopen(request, timeout=timeout) as response:
+        raw = response.read(8_000_001)
+    if len(raw) > 8_000_000:
+        raise ValueError("线上 data.js 超过 8 MB，拒绝解析")
+    text = raw.decode("utf-8").strip()
+    prefix = "window.BRIEF_DATA ="
+    if not text.startswith(prefix):
+        raise ValueError("线上响应不是 window.BRIEF_DATA")
+    payload = text[len(prefix):].strip()
+    if payload.endswith(";"):
+        payload = payload[:-1]
+    brief = json.loads(payload)
+    if not valid_archive_brief(brief, target_date):
+        items = brief.get("items") if isinstance(brief, dict) and isinstance(brief.get("items"), list) else []
+        healthy = sum(1 for item in items if has_healthy_background(item))
+        raise ValueError(
+            f"线上简报未通过归档门槛：source={brief.get('source') if isinstance(brief, dict) else None} "
+            f"date={brief.get('date') if isinstance(brief, dict) else None} 健康解读={healthy}"
+        )
+    return brief
 
 
 def atomic_write(path, data):
@@ -142,6 +175,8 @@ def refresh_fallback(brief, data_dir, demo_dir) -> bool:
 def main(argv=None):
     parser = argparse.ArgumentParser()
     parser.add_argument("--date", default=None)
+    parser.add_argument("--from-url", default=None, metavar="BASE_URL",
+                        help="仅从线上 HTTPS /data.js 拉取当日简报，失败时绝不自行生成")
     parser.add_argument("--update-fallback", action="store_true",
                         help="归档成功后，用当日简报刷新 data/fallback.json 与 demo/data.js")
     args = parser.parse_args(argv)
@@ -150,16 +185,23 @@ def main(argv=None):
         print("拒绝归档：目标日期格式必须为 YYYY-MM-DD")
         return 1
 
-    brief = load_existing_brief(target_date)
-    if brief is None:
-        if not (os.environ.get("ZHIHU_ACCESS_SECRET") or "").strip():
-            print(
-                "拒绝归档：未检测到 ZHIHU_ACCESS_SECRET 且本地无当日可用 brief 缓存，"
-                "请在 GitHub Actions Secrets 中配置密钥"
-            )
+    if args.from_url:
+        try:
+            brief = fetch_remote_brief(args.from_url, target_date)
+        except (OSError, ValueError) as exc:
+            print(f"拒绝归档：线上简报拉取或校验失败：{exc}")
             return 1
-        print(f"开始实时生成：预算 {app.GEN_BUDGET_SECONDS}s / {app.HOT_LIST_LIMIT} 条")
-        brief = app.build_brief()
+    else:
+        brief = load_existing_brief(target_date)
+        if brief is None:
+            if not (os.environ.get("ZHIHU_ACCESS_SECRET") or "").strip():
+                print(
+                    "拒绝归档：未检测到 ZHIHU_ACCESS_SECRET 且本地无当日可用 brief 缓存，"
+                    "请在 GitHub Actions Secrets 中配置密钥"
+                )
+                return 1
+            print(f"开始实时生成：预算 {app.GEN_BUDGET_SECONDS}s / {app.HOT_LIST_LIMIT} 条")
+            brief = app.build_brief()
 
     if brief.get("source") not in ("live", "cache"):
         print(

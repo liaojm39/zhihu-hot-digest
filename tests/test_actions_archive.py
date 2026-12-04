@@ -1,0 +1,102 @@
+# -*- coding: utf-8 -*-
+"""P0：Actions 只拉取线上当日简报归档，绝不自行生成或消耗上游配额。"""
+import io
+import json
+import os
+import pathlib
+import sys
+import unittest
+from unittest import mock
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "scripts"))
+
+import app  # noqa: E402
+import daily_archive  # noqa: E402
+from tests._app_state import AppStateTestCase  # noqa: E402
+
+DATE = "2026-12-05"
+BASE = "https://zhihu-hot-digest-348140-5-1533039364.sh.run.tcloudbase.com"
+
+
+def healthy_brief(**changes):
+    brief = {
+        "date": DATE,
+        "source": "cache",
+        "items": [{
+            "rank": rank,
+            "title": f"热点 {rank}",
+            "question_url": f"https://www.zhihu.com/question/{rank}",
+            "type": "verify",
+            "background": "完整背景",
+            "focus": "焦点",
+            "gap": "证据缺口",
+            "reading": [],
+        } for rank in range(1, 6)],
+    }
+    brief.update(changes)
+    return brief
+
+
+def data_js(brief):
+    return ("window.BRIEF_DATA = " + json.dumps(brief, ensure_ascii=False) + ";").encode("utf-8")
+
+
+class TestActionsArchive(AppStateTestCase):
+    def setUp(self):
+        super().setUp()
+        app.DATA_DIR = self.tmp_path
+
+    def test_remote_archive_needs_no_secret_and_never_generates(self):
+        with mock.patch.dict(os.environ, {"ZHIHU_ACCESS_SECRET": ""}, clear=False), \
+                mock.patch("urllib.request.urlopen", return_value=io.BytesIO(data_js(healthy_brief()))) as opened, \
+                mock.patch.object(app, "build_brief", side_effect=AssertionError("Actions 不得自行生成")):
+            code = daily_archive.main(["--date", DATE, "--from-url", BASE])
+        self.assertEqual(code, 0)
+        request = opened.call_args.args[0]
+        self.assertEqual(request.full_url, BASE + "/data.js")
+        self.assertEqual(opened.call_args.kwargs["timeout"], 30)
+        archived = json.loads((self.tmp_path / "archive" / f"{DATE}.json").read_text(encoding="utf-8"))
+        self.assertEqual(archived["date"], DATE)
+        self.assertEqual(archived["source"], "cache")
+        self.assertEqual(len(archived["items"]), 5)
+        self.assertEqual(archived["items"][0]["question_url"], "https://www.zhihu.com/question/1")
+
+    def test_invalid_remote_brief_preserves_existing_archive(self):
+        archive = self.tmp_path / "archive" / f"{DATE}.json"
+        archive.parent.mkdir()
+        before = json.dumps({"date": DATE, "items": [{"title": "既有健康归档"}]}, ensure_ascii=False)
+        archive.write_text(before, encoding="utf-8")
+        cases = [
+            healthy_brief(source="fallback"),
+            healthy_brief(source="demo"),
+            healthy_brief(date="2026-12-04"),
+            healthy_brief(items=healthy_brief()["items"][:4]),
+        ]
+        for brief in cases:
+            with self.subTest(source=brief["source"], date=brief["date"], items=len(brief["items"])), \
+                    mock.patch("urllib.request.urlopen", return_value=io.BytesIO(data_js(brief))), \
+                    mock.patch.object(app, "build_brief", side_effect=AssertionError("失败时不得回退生成")):
+                self.assertEqual(daily_archive.main(["--date", DATE, "--from-url", BASE]), 1)
+            self.assertEqual(archive.read_text(encoding="utf-8"), before)
+
+    def test_remote_rejects_non_https_and_malformed_javascript(self):
+        with mock.patch("urllib.request.urlopen") as opened:
+            with self.assertRaises(ValueError):
+                daily_archive.fetch_remote_brief("file:///etc/passwd", DATE)
+        opened.assert_not_called()
+        with mock.patch("urllib.request.urlopen", return_value=io.BytesIO(b"not javascript")):
+            with self.assertRaises(ValueError):
+                daily_archive.fetch_remote_brief(BASE, DATE)
+
+    def test_workflow_has_no_generation_secrets_or_quota_consumption(self):
+        workflow = (ROOT / ".github" / "workflows" / "daily_archive.yml").read_text(encoding="utf-8")
+        self.assertIn("python scripts/daily_archive.py --date \"${TODAY}\"", workflow)
+        self.assertIn('--from-url "https://zhihu-hot-digest-348140-5-1533039364.sh.run.tcloudbase.com"', workflow)
+        for forbidden in ("secrets.", "QUOTA_WEB_SEARCH_DAILY", "INCREMENTAL_REFRESH", "GEN_BUDGET_SECONDS"):
+            self.assertNotIn(forbidden, workflow)
+
+
+if __name__ == "__main__":
+    unittest.main()

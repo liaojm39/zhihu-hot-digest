@@ -46,10 +46,7 @@ def main(argv: list[str] | None = None) -> int:
 
     brief = app.generate_and_cache()
     items = brief.get("items") or []
-    ok_count = sum(
-        1 for item in items
-        if isinstance(item, dict) and item.get("background") != app.NO_BACKGROUND
-    )
+    ok_count = app._count_ok(brief)
     print(json.dumps({
         "ok": ok_count > 0,
         "mode": args.mode,

@@ -140,6 +140,17 @@ class TestReadOnlyAndJobs(AppStateTestCase):
         self.assertFalse(result["ok"])
         self.assertEqual(result["ok_items"], 0)
 
+    def test_offline_job_uses_shared_health_counter(self):
+        brief = {"date": "2026-12-05", "items": []}
+        output = io.StringIO()
+        with mock.patch.object(app, "generate_and_cache", return_value=brief), \
+                mock.patch.object(app, "_count_ok", return_value=3) as counter, \
+                contextlib.redirect_stdout(output):
+            code = run_digest.main(["--mode", "morning"])
+        self.assertEqual(code, 0)
+        self.assertEqual(json.loads(output.getvalue())["ok_items"], 3)
+        counter.assert_called_once_with(brief)
+
     def test_enrich_reports_failure_without_written_result(self):
         app._ENRICH = SimpleNamespace(run_once=lambda: None)
         output = io.StringIO()
