@@ -871,6 +871,14 @@ const stories = hasServiceBrief ? serviceItems.map((item) => ({
 })) : embeddedBrief.stories;
 
 const date = hasServiceBrief ? briefText(serviceBrief.date) || embeddedBrief.date : embeddedBrief.date;
+function updateIssueContext() {
+  const isArchive = location.pathname.startsWith('/archive/');
+  const period = isArchive ? '归档' : '今日';
+  document.title = isArchive ? date + ' 归档 · 热榜深潜简报' : '热榜深潜简报 · 今日热点';
+  document.getElementById('insight-title').textContent = period + '洞察';
+  document.getElementById('directory-title').textContent = period + '目录';
+}
+updateIssueContext();
 const counts = stories.reduce((totals, story) => {
   if (Object.hasOwn(totals, story.type)) totals[story.type] += 1;
   return totals;
@@ -1493,7 +1501,7 @@ function bindGallery(track, name) {
   updateControls();
 }
 
-bindGallery(directory, '今日目录');
+bindGallery(directory, byId('directory-title').textContent);
 bindGallery(byId('archive-list'), '合订本');
 
 function safeSourceLink(url) {
@@ -2367,8 +2375,8 @@ const homeScroll = trackChapters(window, byId('home-mast'), byId('home-panel'), 
 });
 homeScroll.setChapters([
   { node: byId('brief'), label: '热点卡片', value: date.slice(5).replace('-', '.'), note: '本期热榜', tone: 'paper', anchor: '#top' },
-  { node: byId('insight'), label: '今日洞察', value: String(stories.length) + ' 条热榜', note: Object.entries(stateNames).map(([key, name]) => stateCounts[key] + ' ' + name).join(' / '), tone: 'strong', anchor: '#top' },
-  { node: byId('directory'), label: '今日目录', value: '全部 ' + stories.length + ' 条', note: '展开任意热榜查看观点和出处', tone: 'soft', anchor: '#directory' },
+  { node: byId('insight'), label: byId('insight-title').textContent, value: String(stories.length) + ' 条热榜', note: Object.entries(stateNames).map(([key, name]) => stateCounts[key] + ' ' + name).join(' / '), tone: 'strong', anchor: '#top' },
+  { node: byId('directory'), label: byId('directory-title').textContent, value: '全部 ' + stories.length + ' 条', note: '展开任意热榜查看观点和出处', tone: 'soft', anchor: '#directory' },
   { node: byId('archive'), label: '合订本', value: String(archive.length) + ' 期', note: '按日期查看归档', tone: 'strong', anchor: '#archive' },
   { node: byId('sources'), label: '来源与链接', value: '知乎热榜', note: '知乎原问题、引用回答与项目归档', tone: 'paper', anchor: '#sources' },
 ]);
