@@ -1,0 +1,742 @@
+{
+  "date": "2026-12-04",
+  "source": "cache",
+  "generated_at": "2026-12-04 22:47",
+  "notice": "由知乎开放平台 API 实时生成，AI 内容仅供参考。",
+  "digest": {
+    "total": 10,
+    "dispute": 4,
+    "consensus": 1,
+    "verify": 5,
+    "claim_counts": {
+      "fact": 0,
+      "inference": 1,
+      "impression": 0,
+      "value": 3
+    },
+    "headline": "本次 10 条热榜的检索样本中，模型判为真分歧 4 条、已形成共识 1 条、待验证 5 条。",
+    "insights": [
+      "4 条真分歧均被标为非事实类分歧，涉及推测对推测、价值判断；这类判断需要结合具体主张与价值观差异理解。",
+      "5 条待验证：可能缺一手材料、问题前提需纠正，或生成与结构校验未通过；请结合原问题、共识与缺口逐项判断。",
+      "1 条已形成共识——仅指本次检索样本中未见清晰对立，不代表全站民调。"
+    ],
+    "guard_summary": "今日拦截：延伸阅读编号越界 1 次、两派依据绑定失败 2 次、核验信源编号非法 1 次，共 4 处未达标内容未进入简报。"
+  },
+  "guard_stats": {
+    "reading_index_dropped": 1,
+    "reading_link_dropped": 0,
+    "reading_dup_dropped": 0,
+    "sides_evidence_dropped": 2,
+    "sides_shared_removed": 0,
+    "dispute_downgraded": 0,
+    "dispute_no_evidence": 0,
+    "crosscheck_source_dropped": 1,
+    "items_reused": 0,
+    "items_generated": 10
+  },
+  "items": [
+    {
+      "rank": 1,
+      "title": "如何评价minimax M4登顶国模sota，前端能力比肩opus5.5，算是有力反驳了蒸馏论吗？",
+      "question_url": "https://www.zhihu.com/question/2112081389369806955?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "inference",
+      "background": "2026年12月3日，MiniMax发布2.74万亿参数MoE模型M4，官方称其在昇腾950DT上推理效率追平GB300上的同级模型，30项评测27项居开源第一，前端与Opus 5.5接近；权重承诺稍后开放，目前仅有API。",
+      "focus": "M4的原创架构与国产芯优化，是否足以反驳“国产模型靠蒸馏起家”的指控，争的是证据门槛。",
+      "consensus": "M4为2.74万亿参数、660亿激活、百万上下文，采用MSA2稀疏注意力与SSD卸载KV；官方基准多数领先开源同行，权重尚未放出，仅有API可用。",
+      "sides": [
+        {
+          "label": "部分反驳派",
+          "claim": "M4自蒸自家专家模型，架构与昇腾工程优化属原创，蒸馏指控既无实锤也难成立；但需等权重开源后第三方复现才能完整定论。",
+          "evidence": [
+            {
+              "title": "如何评价minimax M4登顶国模sota,前端能力比肩opus5.5,算是有力反驳了蒸馏论吗? - 知乎",
+              "url": "https://www.zhihu.com/question/2112081389369806955/answer/2112210607520981842?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "・画面表现能力极强，与当前最强的 Opus 5.5 基本在同一水平线。"
+            },
+            {
+              "title": "实测MiniMax的2.7万亿大模型M4 - 至暗之后,终见曙光。 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2112161484172162279?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "两家在技术路线上也有一些非常有意思的区别。 比如两家都在做KV Cache的极致压缩，也都大量使用了SSD。"
+            }
+          ]
+        },
+        {
+          "label": "蒸馏存疑派",
+          "claim": "实测页面漂亮但逻辑不通、长任务与代码能力弱、表现“精神分裂”，更像针对性蒸馏或不平衡后训练的结果。",
+          "evidence": [
+            {
+              "title": "如何评价Minimax 发布的模型 M4? - 知乎",
+              "url": "https://www.zhihu.com/question/2111840738552047329/answer/2111932050160759446?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "从最终结果上看，M4模型对我明确要求的内容执行得还是挺完整的，包括飞船外观、交互逻辑、视觉表现等方面都按我要求做了，但…"
+            },
+            {
+              "title": "深度丨算力受限与蒸馏收紧之后,MiniMax带着M4重回基座牌桌 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2112298110458278994?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "过去大半年，国内大模型的牌桌开始分化：大厂收缩基础预训练战线转向流量入口，创业公司大多放弃昂贵的超大模型竞赛，退守垂直…"
+            }
+          ]
+        }
+      ],
+      "gap": "MiniMax M4权重发布包（含许可证与复现脚本），出处：MiniMax官方GitHub仓库或Hugging Face模型页，发布时间待定。",
+      "reading": [
+        {
+          "title": "如何评价minimax M4登顶国模sota,前端能力比肩opus5.5,算是有力反驳了蒸馏论吗? - 知乎",
+          "url": "https://www.zhihu.com/question/2112081389369806955/answer/2112210607520981842?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "把蒸馏拆成两层并给出可检验的反驳边界"
+        },
+        {
+          "title": "深度丨算力受限与蒸馏收紧之后,MiniMax带着M4重回基座牌桌 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2112298110458278994?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "最细的实测记录，暴露前端与长任务的真实短板"
+        }
+      ],
+      "viewpoints": {
+        "support": "M4自蒸自家专家模型，架构与昇腾工程优化属原创，蒸馏指控既无实锤也难成立；但需等权重开源后第三方复现才能完整定论。",
+        "oppose": "实测页面漂亮但逻辑不通、长任务与代码能力弱、表现“精神分裂”，更像针对性蒸馏或不平衡后训练的结果。",
+        "undecided": "M4为2.74万亿参数、660亿激活、百万上下文，采用MSA2稀疏注意力与SSD卸载KV；官方基准多数领先开源同行，权重尚未放出，仅有API可用。"
+      },
+      "gap_query": "MiniMax M4 权重 开源 许可证",
+      "kanshan": {
+        "gif": "assets/ks-ball.webp",
+        "line": "M4的原创架构与国产芯优化，是否足以反驳“国产模型靠蒸馏起家”的指控，争的是证…"
+      },
+      "item_generated_at": "2026-12-04 22:41",
+      "gap_link_checked": 1796395647.6519482,
+      "gap_link": {
+        "title": "如何评价minimax M4登顶国模sota,前端能力比肩opus5.5,算是…",
+        "url": "https://www.zhihu.com/question/2112081389369806955/answer/2112262349818222358?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "author": "Mr.feng",
+        "excerpt": "新闻说，12 月 3 号晚上，MiniMax 在华为昇腾 950DT 上跑了一个 2.74 万亿参数的模型。",
+        "votes": 3,
+        "matched": [
+          "MiniMax",
+          "权重",
+          "开源"
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "title": "金正恩逛天津拎走特产麻花、参观乳品公司现场喝牛奶，他首次对华国事访问为何去了天津？",
+      "question_url": "https://www.zhihu.com/question/2111901218402591505?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "2026年12月1日至2日，金正恩以执政以来首次「国事访问」规格访华，在北京会谈、茶叙并参访中央党校后，于12月2日至3日赴天津考察规划展览馆、天津港、古文化街和有关企业，12月4日朝中社发布相关照片。",
+      "focus": "核心问题不是「为什么去天津」的解释，而是标题里的两个细节与前提是否属实：麻花细节是否有官方出处、「首次国事访问」表述是…",
+      "consensus": "新华社、央视、中新网报道确认：此访为国事访问，行程含中央党校及天津规划展览馆、天津港、古文化街和有关企业，目的是了解基础设施建设、城市规划、公共文化设施、民生…",
+      "sides": [],
+      "gap": "新华社、朝中社、央视12月2日至4日全部原发通稿与图片说明，核对「麻花」「现场喝牛奶」是否有原始表述，以及「首次国事访问」的官方口径；出处为新华社通稿、朝中社中文网、央视新闻客户端。",
+      "reading": [
+        {
+          "title": "一顿猛夸!结束北京会晤,他没有第一时间回国,转身去了这座城市 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2112148585550828484?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "逐条核对时间线与网传细节的出处，最接近「验证」所需"
+        },
+        {
+          "title": "金正恩逛天津拎走特产麻花、参观乳品公司现场喝牛奶,他首次对华国事访问为何去了天津? - 知乎",
+          "url": "https://www.zhihu.com/question/2111901218402591505/answer/2112119020271019777?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "以官方通稿措辞拆解天津三站各自对应的问题意识"
+        }
+      ],
+      "viewpoints": {
+        "support": "站内暂无明确该立场声音",
+        "oppose": "站内暂无明确该立场声音",
+        "undecided": "站内暂无明确该立场声音"
+      },
+      "gap_query": "新华社 朝中社 天津 通稿 国事访问",
+      "web_evidence": {
+        "query": "金正恩逛天津拎走特产麻花 参观乳品公司现场喝牛奶 他首次对华国事访问为何去了… 新华社 朝中社 央视12月2日至4日全部原发通稿与图片说明 核对 麻花 现场喝…",
+        "checked_at": "2026-12-04 22:41",
+        "status": "error"
+      },
+      "kanshan": {
+        "gif": "assets/ks-idle.webp",
+        "line": "核心问题不是「为什么去天津」的解释，而是标题里的两个细节与前提是否属实：麻花细…"
+      },
+      "item_generated_at": "2026-12-04 22:41",
+      "crosscheck": {
+        "fact": "材料仅能核实到12月1日金正恩乘专列抵京、此次首次称国事访问、12月4日朝中社发天津参观照片；天津为何被选难以核实。",
+        "sources": [
+          {
+            "name": "loner",
+            "url": "https://www.zhihu.com/question/2111901218402591505/answer/2112119020271019777?utm_medium=openapi_platform&utm_source=b38f6831b176",
+            "role": "时间线锚点"
+          },
+          {
+            "name": "讲者普拉斯",
+            "url": "https://zhuanlan.zhihu.com/p/2112148585550828484?utm_medium=openapi_platform&utm_source=b38f6831b176",
+            "role": "行程与照片转述"
+          }
+        ],
+        "zhihu": "围绕天津城市定位与行程信号做原因推测",
+        "verdict": "各条讨论都围绕天津行程安排与城市定位，属同一话题的不同解读；缺官方行程说明，才能把讨论拉回同一层面。"
+      },
+      "cross_platform": {
+        "multi": false,
+        "temp": [
+          "仅 知乎 单平台命中 · 无跨平台温差"
+        ],
+        "evidence": [
+          {
+            "platform": "知乎",
+            "role": "时间线锚点",
+            "tier": 2,
+            "author": "loner",
+            "excerpt": "先把能核对的时间线摆上。金正恩12月1日乘专列到北京，这是他执政以来第七次访华，也是第一次被称作「国事访问」。以前几次，中方口径是工作访问。",
+            "published_at": "",
+            "url": "https://www.zhihu.com/question/2111901218402591505/answer/2112119020271019777?utm_medium=openapi_platform&utm_source=b38f6831b176"
+          },
+          {
+            "platform": "知乎",
+            "role": "行程与照片转述",
+            "tier": 2,
+            "author": "讲者普拉斯",
+            "excerpt": "就在12月4日，朝中社发布了一组照片，正是在天津参观的金正恩，他一路上品尝着天津的美食，观赏着天津的历史文物以及城市规划，甚至还开心的喝着当地产的牛奶，连连赞…",
+            "published_at": "",
+            "url": "https://zhuanlan.zhihu.com/p/2112148585550828484?utm_medium=openapi_platform&utm_source=b38f6831b176"
+          }
+        ]
+      },
+      "gap_link_checked": 1796395647.6519482
+    },
+    {
+      "rank": 3,
+      "title": "博主称遭谢娜盗图融AI发营业图，谢娜摄影师承认并道歉，你怎么看明星用AI发营业照的行为？",
+      "question_url": "https://www.zhihu.com/question/2111546754600657359?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "value",
+      "background": "12月1日谢娜发布港风“随拍”，次日摄影博主王燃Rann指认其中一图为AI融图，沿用其原图机位、构图与姿态且未授权。摄影师Seria致歉并删图，谢娜尚未单独回应。",
+      "focus": "争议核心不在AI能否用于营业照，而在艺人发布方该为AI融图的授权与“随拍”表述承担多大责任。",
+      "consensus": "双方均不否认：争议图以王燃原作为基底做AI融图、事前无授权；摄影师已致歉删图；AI只是工具，标注AI生成不能豁免侵权责任。",
+      "sides": [
+        {
+          "label": "摄影师主责派",
+          "claim": "图由摄影师制作，疏漏在素材授权审核；谢娜对后期来源不知情，属被误导，主责在摄影师，艺人删除即可。",
+          "evidence": [
+            {
+              "title": "如何看待谢娜AI盗图引发的争议? - 知乎",
+              "url": "https://www.zhihu.com/question/2111723548289013259/answer/2112234791630272108?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "大概看了下来龙去脉，就公开信息看，无论是谢娜本人，还是这位摄影师，都表现的很不专业。"
+            }
+          ]
+        },
+        {
+          "label": "艺人把关派",
+          "claim": "账号与出镜人都是谢娜，发布方负有来源核实义务；用了AI还称“随拍”易误导公众，不能把责任全推给摄影师。",
+          "evidence": [
+            {
+              "title": "谢娜AI盗图主题:当「真实感」可以一键合成,谁该为被拿走的劳动负责? - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2112299786279843283?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "12月1日，1.26亿粉丝的谢娜发了一组「港风街头随拍」，配文五个感叹号。"
+            }
+          ]
+        }
+      ],
+      "gap": "谢娜本人或其团队对争议图的公开说明；可查其微博、工作室账号及12月2日后媒体报道，或《人工智能生成合成内容标识办法》适用说明。",
+      "reading": [
+        {
+          "title": "博主称遭谢娜盗图融AI发营业图,谢娜摄影师承认并道歉,你怎么看明星用AI发营业照的行为? - 知乎",
+          "url": "https://www.zhihu.com/question/2111546754600657359/answer/2111564891286934782?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "清晰区分工具使用与素材授权，点出责任链"
+        },
+        {
+          "title": "谢娜AI盗图主题:当「真实感」可以一键合成,谁该为被拿走的劳动负责? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2112299786279843283?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "从艺人价值自觉角度切入，提供反思框架"
+        }
+      ],
+      "viewpoints": {
+        "support": "图由摄影师制作，疏漏在素材授权审核；谢娜对后期来源不知情，属被误导，主责在摄影师，艺人删除即可。",
+        "oppose": "账号与出镜人都是谢娜，发布方负有来源核实义务；用了AI还称“随拍”易误导公众，不能把责任全推给摄影师。",
+        "undecided": "双方均不否认：争议图以王燃原作为基底做AI融图、事前无授权；摄影师已致歉删图；AI只是工具，标注AI生成不能豁免侵权责任。"
+      },
+      "gap_query": "谢娜 工作室 声明 人工智能生成合成内容标识办法",
+      "kanshan": {
+        "gif": "assets/ks-ball.webp",
+        "line": "争议核心不在AI能否用于营业照，而在艺人发布方该为AI融图的授权与“随拍”表述…"
+      },
+      "item_generated_at": "2026-12-04 22:42",
+      "punch": "AI融图可以，别把别人的机位当免费素材，也别把融图说成随拍。",
+      "vote": {
+        "blue": "图是摄影师做的，授权也是摄影师审的，谢娜不知情还第一时间删了，责任该落在制作端。",
+        "orange": "账号是你的、流量是你的，发之前不核素材来源，出事后全推给摄影师说不过去。",
+        "melon": "一张街拍从发布到道歉只用了48小时，速度挺快，就是授权环节永远慢半拍。"
+      },
+      "quotes": [
+        "街景谁都能拍，但机位构图姿态照搬，这不叫参考叫复制",
+        "删图道歉都挺快，就是授权这一步永远在事后补"
+      ],
+      "lou": {
+        "angle": "别只吵谁道歉，该问的是：艺人团队发图前，有没有一张素材授权台账。",
+        "tips": [
+          "开篇：AI能换掉照片里的人，换不掉原创者的机位和构图",
+          "追问制作链：摄影师审素材、艺人审发布，两个关口为何同时失守",
+          "落到合规：授权前置、AI标识、相似性检索，缺一环就会重演"
+        ],
+        "personas": {
+          "考研党": "背著作权法独创性表达时，这案例简直是送分题，机位构图都算",
+          "上班族": "甲方乙方扯皮见多了，这次是素材授权没人管，锅还得有人背",
+          "业内人士": "AI垫图不是免罪符，商用发布必须做素材溯源和相似性检索"
+        }
+      },
+      "gap_link_checked": 1796395647.6519482,
+      "gap_link": {
+        "title": "使用AI生成内容发布时,应该如何合规标识? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2108937730365379502?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "author": "知见研究所",
+        "excerpt": "结论先行：发布AI生成合成内容，应主动声明并使用平台提供的标识功能；不要删除或隐藏标识。",
+        "votes": 0,
+        "matched": [
+          "《人工智能生成合成内容标识办法》",
+          "声明"
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "title": "俄罗斯一处核中心发生「严重意外」，造成 5 名工作人员死亡，具体情况如何？",
+      "question_url": "https://www.zhihu.com/question/2112217130133409806?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "2026年12月3日傍晚，俄罗斯下诺夫哥罗德州萨罗夫市的全俄实验物理科学研究所（RFNC-VNIIEF）一处非核生产厂区在计划内作业时发生火药装药爆炸并引发火灾，造成5名员工死亡。该机构隶属俄国家原子能公司核武器综合体，官方称辐射水平正常、未波及裂变材料设施。",
+      "focus": "事故性质已定（非核厂区火药爆炸），但具体工序、死者岗位及责任归属均未披露，调查结论缺位。",
+      "consensus": "站内一致认可：事发非核生产厂区，属常规火药爆炸而非核泄漏或辐射事故，5人死亡、辐射读数正常、未波及裂变材料设施，官方否认与无人机袭击有关。",
+      "sides": [],
+      "gap": "调查委员会对萨罗夫12月3日事故的正式调查报告（含事故车间、工序与责任认定），出处为俄紧急情况部与俄国家原子能公司联合调查结果",
+      "reading": [
+        {
+          "title": "俄罗斯一处核中心发生「严重意外」,造成 5 名工作人员死亡,具体情况如何? - 知乎",
+          "url": "https://www.zhihu.com/question/2112217130133409806/answer/2112306904231850762?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "新华社权威通报，含爆炸原因与官方定性"
+        }
+      ],
+      "viewpoints": {
+        "support": "站内暂无明确该立场声音",
+        "oppose": "站内暂无明确该立场声音",
+        "undecided": "站内暂无明确该立场声音"
+      },
+      "gap_query": "萨罗夫 事故 调查委员会 报告",
+      "web_evidence": {
+        "query": "俄罗斯一处核中心发生 严重意外 造成 5 名工作人员死亡 具体情况如何 调查委员会对萨罗夫12月3日事故的正式调查报告 含事故车间 工序与责任认定 出处为俄紧…",
+        "checked_at": "2026-12-04 22:42",
+        "status": "found",
+        "title": "俄罗斯一处核研究中心发生“意外情况”已致5人死亡-中新网",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742921.shtml",
+        "source": "www.chinanews.com.cn",
+        "published_at": "2026-12-04"
+      },
+      "kanshan": {
+        "gif": "assets/ks-idle.webp",
+        "line": "事故性质已定（非核厂区火药爆炸），但具体工序、死者岗位及责任归属均未披露，调查…"
+      },
+      "item_generated_at": "2026-12-04 22:42",
+      "crosscheck": {
+        "fact": "可核实：12月3日晚萨罗夫核中心非核生产厂区发生事故并引发火灾，5名员工死亡；辐射正常，裂变材料设施未受波及。缺事故原因官方结论及伤者情况。",
+        "sources": [
+          {
+            "name": "中国新闻网",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34624998",
+            "role": "官方通报转述"
+          }
+        ],
+        "verdict": "各平台指向同一事件：非核厂区事故致5人死亡、无辐射威胁；事故原因未公布，需等官方调查结果才能统一讨论层面。"
+      },
+      "cross_platform": {
+        "multi": false,
+        "temp": [
+          "仅 主流媒体 单平台命中 · 无跨平台温差"
+        ],
+        "evidence": [
+          {
+            "platform": "主流媒体",
+            "role": "官方通报转述",
+            "tier": 2,
+            "author": "上游新闻",
+            "excerpt": "当地时间12月4日,俄罗斯萨罗夫联邦核中心(全俄罗斯实验物理科学研究所)新闻处称,当地时间3日傍晚,俄罗斯下诺夫哥罗德州萨罗夫市核中心生产区域在进行计划内作业…",
+            "published_at": "",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34624998"
+          }
+        ]
+      },
+      "gap_link_checked": 1796395647.6519482,
+      "gap_link": {
+        "title": "俄罗斯一处核中心发生「严重意外」,造成 5 名工作人员死亡,具体情况如何?",
+        "url": "https://www.zhihu.com/question/2112217130133409806/answer/2112257734183760421?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "author": "刘昭廷",
+        "excerpt": "俄罗斯至今仍依靠该中心开展核武器可靠性、安全性和相关技术研究。",
+        "votes": 89,
+        "matched": [
+          "萨罗夫",
+          "事故",
+          "调查委员会"
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "title": "山西一饭店「天价包子」单个售价 198 元，老板称有东阿驴肉、泰州蟹黄等顶级食材，撑得起这个定价吗？",
+      "question_url": "https://www.zhihu.com/question/2111483068796105152?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "山西长治一家饭店挂出198元一个的驴肉蟹黄包子价目表，被网友拍视频质疑炒作。老板回应称，包子含泰州蟹黄约40克、东阿驴肉约20克，另用台湾酱油、俄罗斯食盐、新疆面粉，上市半年仅售出30多个，但未提供销售记录。",
+      "focus": "老板宣称的顶级食材是否属实、成本能否支撑198元，目前只有商家自述和媒体转述，缺少可核验的进货凭证与销售记录。",
+      "consensus": "双方都不否认明码标价、消费者可自愿购买；争议集中在食材是否与宣传相符、高价是否只是引流噱头。",
+      "sides": [],
+      "gap": "市场监管部门对涉事门店食材来源、进货票据的检查通报，或商家公开的进货凭证与销售记录；出处为长治市市场监管部门及涉事饭店。",
+      "reading": [
+        {
+          "title": "山西一饭店「天价包子」单个售价 198 元,老板称有东阿驴肉、泰州蟹黄等顶级食材,撑得起这个定价吗? - 知乎",
+          "url": "https://www.zhihu.com/question/2111483068796105152/answer/2111709437585011081?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "从市场与监管边界给出可操作判断框架"
+        },
+        {
+          "title": "男子旅游遇天价海鲜,炒蛏子和螃蟹两个菜 661 元,店家称明码标价,这价格合理吗?怎样从法律角度解读? - 知乎",
+          "url": "https://www.zhihu.com/question/1958816336974148143/answer/1959939672286410124?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "按老板自述用量逐项算成本，是唯一量化拆解"
+        }
+      ],
+      "viewpoints": {
+        "support": "站内暂无明确该立场声音",
+        "oppose": "站内暂无明确该立场声音",
+        "undecided": "站内暂无明确该立场声音"
+      },
+      "gap_query": "长治 市场监管 包子 进货票据",
+      "web_evidence": {
+        "query": "山西一饭店 天价包子 单个售价 198 元 老板称有东阿驴肉 泰州蟹黄等顶级… 市场监管部门对涉事门店食材来源 进货票据的检查通报 或商家公开的进货凭证与销售…",
+        "checked_at": "2026-12-04 22:42",
+        "status": "found",
+        "title": "晋快评 | 一个198元的包子,不妨让市场来“尝”_腾讯新闻",
+        "url": "https://new.qq.com/rain/a/20261202A0E28I00",
+        "source": "new.qq.com",
+        "published_at": "2026-12-02"
+      },
+      "kanshan": {
+        "gif": "assets/ks-sleepy.webp",
+        "line": "老板宣称的顶级食材是否属实、成本能否支撑198元，目前只有商家自述和媒体转述…"
+      },
+      "item_generated_at": "2026-12-04 22:42",
+      "crosscheck": {
+        "fact": "可核实：长治一店198元驴肉蟹黄包子，老板自述食材产地与用量、半年售30多个但未提供销售记录；食材真实性、成本核算与销售数据均无第三方证实。",
+        "sources": [
+          {
+            "name": "纵览新闻转述报道",
+            "url": "https://new.qq.com/rain/a/20261202A0E28I00",
+            "role": "当事人声明"
+          },
+          {
+            "name": "晋快评",
+            "url": "https://www.zhihu.com/question/2111483068796105152/answer/2111709437585011081?utm_medium=openapi_platform&utm_source=b38f6831b176",
+            "role": "评论定调"
+          }
+        ],
+        "weibo": "网友质疑噱头引流，也有人认为明码标价各取所需",
+        "zhihu": "站内多从锚定营销与成本拆解切入，认为溢价偏高",
+        "verdict": "各平台共识是明码标价的高价包子，争议在食材宣传是否属实；缺销售凭证与监管核查结果，讨论难落到同一起点。"
+      },
+      "cross_platform": {
+        "multi": true,
+        "temp": [
+          "全网 2 平台在榜",
+          "门户站点 · T2 专业",
+          "知乎 · T2 专业",
+          "暂缺 T1 权威信源"
+        ],
+        "evidence": [
+          {
+            "platform": "门户站点",
+            "role": "当事人声明",
+            "tier": 2,
+            "author": "黄河新闻网",
+            "excerpt": "问AI · 顶级食材宣传何时需监管介入?近日,山西长治一家饭店因一个标价198元的驴肉蟹黄包子引发关注。有人诧异,什么包子能卖这个价。",
+            "published_at": "",
+            "url": "https://new.qq.com/rain/a/20261202A0E28I00"
+          },
+          {
+            "platform": "知乎",
+            "role": "评论定调",
+            "tier": 2,
+            "author": "大宝",
+            "excerpt": "这是典型的营销噱头，单是从老板自述，就可以看出几个明显的破绽来：\n12月1日下午，纵览新闻记者联系到该家饭店，接电话的男子称姓田，是饭店的老板。",
+            "published_at": "",
+            "url": "https://www.zhihu.com/question/2111483068796105152/answer/2111709437585011081?utm_medium=openapi_platform&utm_source=b38f6831b176"
+          }
+        ]
+      },
+      "gap_link_checked": 1796395647.6519482
+    },
+    {
+      "rank": 6,
+      "title": "大衣怎么就突然卖不动了，你认为人们不买大衣的原因是什么？",
+      "question_url": "https://www.zhihu.com/question/2111215123067048395?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "consensus",
+      "claim_type": "",
+      "background": "近期「大衣卖不动」成为冬装消费话题。知乎讨论中，用户从气候偏暖、实用性差、款式基础、性价比低、行业同质化等角度解释销量下滑，也有人提到广东等南方地区冬季短、穿不上大衣。",
+      "focus": "人们不买大衣，是需求端变了（天气、场景、性价比），还是供给端没跟上？",
+      "consensus": "站内基本认同大衣销量下滑不是单一原因：气候偏暖推迟购买、羽绒服在保暖和便利上替代、通勤开车场景不便、款式同质化与性价比受质疑，多方指向需求收缩。",
+      "sides": [],
+      "gap": "缺销售端可核验数据：全国重点零售企业服装类月度零售额、主要大衣品牌（如波司登、太平鸟等）季度财报中大衣品类销量与库存，出处为国家统计局社零数据、各公司季报及电商平台品类销售榜。",
+      "reading": [
+        {
+          "title": "大衣怎么就突然卖不动了,你认为人们不买大衣的原因是什么? - 知乎",
+          "url": "https://www.zhihu.com/question/2111215123067048395/answer/2112300871325311230?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "从重量、开车场景讲实用性短板，最具代表性"
+        },
+        {
+          "title": "大衣怎么就突然卖不动了,你认为人们不买大衣的原因是什么? - 知乎",
+          "url": "https://www.zhihu.com/question/2111215123067048395/answer/2112304924881072517?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "给出「天气不冷、购买推迟」的核心归因"
+        }
+      ],
+      "viewpoints": {
+        "support": "站内暂无明确该立场声音",
+        "oppose": "站内暂无明确该立场声音",
+        "undecided": "站内暂无明确该立场声音"
+      },
+      "gap_query": "大衣 销量 财报 社零 服装零售",
+      "kanshan": {
+        "gif": "assets/ks-hi.webp",
+        "line": "人们不买大衣，是需求端变了（天气、场景、性价比），还是供给端没跟上？"
+      },
+      "item_generated_at": "2026-12-04 22:42"
+    },
+    {
+      "rank": 7,
+      "title": "在目前手机横行的时代，出门旅游带单反相机，并挂一个70-200这样的粗大镜头，是否显得可笑呢？",
+      "question_url": "https://www.zhihu.com/question/2109048497232146751?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "value",
+      "background": "知乎热榜讨论：手机摄影普及后，旅游时是否还值得背单反加重型长焦（如70-200）出行。回答者从焦段用途、拍摄目的、出片收益等角度展开争论，核心是对「带重型器材旅游」的价值评判分歧。",
+      "focus": "旅游带70-200这类重型器材，效用能否抵过负重的成本？争议实质是拍摄目的与器材取舍的价值排序。",
+      "consensus": "双方都承认手机已能覆盖多数随手记录场景，70-200擅长远距离人像与局部提炼，并非日常旅游常用焦段。",
+      "sides": [
+        {
+          "label": "器材有用派",
+          "claim": "70-200在远距离人像、局部提炼和客片创作上手机难以替代，是否可笑取决于拍摄目的而非器材体积。",
+          "evidence": [
+            {
+              "title": "在目前手机横行的时代,出门旅游带单反相机,并挂一个70-200这样的粗大镜头,是否显得可笑呢? - 知乎",
+              "url": "https://www.zhihu.com/question/2109048497232146751/answer/2111125771947356803?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "看你要拍啥？ 一般扫街或者5米内特写确实用不到70200，那是35焦距的活儿。"
+            },
+            {
+              "title": "在目前手机横行的时代,出门旅游带单反相机,并挂一个70-200这样的粗大镜头,是否显得可笑呢? - 知乎",
+              "url": "https://www.zhihu.com/question/2109048497232146751/answer/2109076669000696648?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "先不说你用“单反”这么落后的词。 旅游带的是 70-200 的，是最不可笑的。"
+            }
+          ]
+        },
+        {
+          "label": "轻便实用派",
+          "claim": "70-200并非常用旅游镜头，旅游应优先轻便与焦段覆盖，挂重型长焦多是炫耀而非真需要。",
+          "evidence": [
+            {
+              "title": "在目前手机横行的时代,出门旅游带单反相机,并挂一个70-200这样的粗大镜头,是否显得可笑呢? - 知乎",
+              "url": "https://www.zhihu.com/question/2109048497232146751/answer/2111820257677533242?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "70200本身就不是常用的旅游镜头，它更适合用于人像摄影。 毕竟你要明白，镜头焦距越长，视角越小，景深也越浅。"
+            },
+            {
+              "title": "出去旅游有70200还要24120吗? - 知乎",
+              "url": "https://www.zhihu.com/question/644287856/answer/3397116275?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "出去旅游70-200挂机，你确认你不是炫耀，而是真的需要吗？"
+            }
+          ]
+        }
+      ],
+      "gap": "各品牌70-200与对应手机长焦在同一旅游场景的实拍样张对比（含重量、焦段、画质数据），可查相机评测机构如DPReview、DxOMark的镜头与手机评测库。",
+      "reading": [
+        {
+          "title": "在目前手机横行的时代,出门旅游带单反相机,并挂一个70-200这样的粗大镜头,是否显得可笑呢? - 知乎",
+          "url": "https://www.zhihu.com/question/2109048497232146751/answer/2109076669000696648?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "从拍摄目的与收益角度拆解，视角不同于单纯比器材"
+        },
+        {
+          "title": "出去旅游有70200还要24120吗? - 知乎",
+          "url": "https://www.zhihu.com/question/644287856/answer/3397116275?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "直接质疑挂机70-200的必要性，代表反方核心论点"
+        }
+      ],
+      "viewpoints": {
+        "support": "70-200在远距离人像、局部提炼和客片创作上手机难以替代，是否可笑取决于拍摄目的而非器材体积。",
+        "oppose": "70-200并非常用旅游镜头，旅游应优先轻便与焦段覆盖，挂重型长焦多是炫耀而非真需要。",
+        "undecided": "双方都承认手机已能覆盖多数随手记录场景，70-200擅长远距离人像与局部提炼，并非日常旅游常用焦段。"
+      },
+      "gap_query": "70-200 手机长焦 实拍对比 评测",
+      "kanshan": {
+        "gif": "assets/ks-ball.webp",
+        "line": "旅游带70-200这类重型器材，效用能否抵过负重的成本？"
+      },
+      "item_generated_at": "2026-12-04 22:43",
+      "gap_link_checked": 1796395647.6519482
+    },
+    {
+      "rank": 8,
+      "title": "金正恩结束访华乘专列离开天津，此次访华对朝鲜有哪些重要意义？",
+      "question_url": "https://www.zhihu.com/question/2112118375400988763?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "金正恩以国事访问规格访华，行程含北京会晤与天津参观，期间考察地方城市并参访企业。金日成、金正日也曾访问天津，此次天津环节被普遍视为有对朝经济与城市治理经验的参照意味。",
+      "focus": "此次访华对朝鲜的实质意义究竟是经济转型信号、外交规格突破，还是核问题上的私下谅解，缺乏可核事实。",
+      "consensus": "天津行程确有历史沿革：金日成1987年、金正日2004与2010年曾访津，此次是金正恩首次以国事访问名义访华并到访天津。",
+      "sides": [],
+      "gap": "中朝双方关于此次访问的官方联合声明或公报全文，以及朝鲜核潜艇相关议题的任何官方表述；见中国外交部、朝鲜中央通讯社发布稿。",
+      "reading": [
+        {
+          "title": "金正恩第7次访华,朝鲜44年才等到一次国事规格,夫人8年来首次跟随 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2111210748059849253?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "梳理历次访华与国事规格变化，可作横向对照"
+        },
+        {
+          "title": "金正恩逛天津拎走特产麻花、参观乳品公司现场喝牛奶,他首次对华国事访问为何去了天津? - 知乎",
+          "url": "https://www.zhihu.com/question/2111901218402591505/answer/2112147164520526289?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "解释天津行程的安排逻辑与历史延续性"
+        }
+      ],
+      "viewpoints": {
+        "support": "站内暂无明确该立场声音",
+        "oppose": "站内暂无明确该立场声音",
+        "undecided": "站内暂无明确该立场声音"
+      },
+      "gap_query": "外交部 中朝 联合公报 朝中社",
+      "web_evidence": {
+        "query": "金正恩结束访华乘专列离开天津 此次访华对朝鲜有哪些重要意义 中朝双方关于此次访问的官方联合声明或公报全文 以及朝鲜核潜艇相关议题的任何官方表述 见中国外交部…",
+        "checked_at": "2026-12-04 22:43",
+        "status": "error"
+      },
+      "kanshan": {
+        "gif": "assets/ks-idle.webp",
+        "line": "此次访华对朝鲜的实质意义究竟是经济转型信号、外交规格突破，还是核问题上的私下谅…"
+      },
+      "item_generated_at": "2026-12-04 22:43",
+      "gap_link_checked": 1796395647.6519482,
+      "gap_link": {
+        "title": "【韩联社】朝中副外长在京举行外交磋商 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/672716863?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "author": "八刀",
+        "excerpt": "韩联社首尔12月17日电 据朝中社16日报道，朝鲜外务省副相朴明浩与中国外交部副部长孙卫东15日在北京举行磋商。",
+        "votes": 0,
+        "matched": [
+          "外交部",
+          "中朝",
+          "朝中社"
+        ]
+      }
+    },
+    {
+      "rank": 9,
+      "title": "国产抗日 FPS《烽火十四》发布全新实机演示，去掉后退键的设计有意思吗？",
+      "question_url": "https://www.zhihu.com/question/2112140130655942400?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "2026年12月4日，烽火工作室发布《烽火十四》12分钟新实机演示，回应项目取消猜测。演示结尾画面只显示W、A、D键，被部分玩家解读为「去掉后退键」，由此引发议论。",
+      "focus": "「去掉后退键」到底是游戏机制还是宣传符号，以及这款抗战FPS在实机画面上是否如实呈现。",
+      "consensus": "所谓「去掉后退键」只是演示片尾的宣传符号，并非游戏内禁止后退的系统设定；制作组未发布过相关机制说明。",
+      "sides": [],
+      "gap": "烽火工作室对「去掉后退键」及实机画面是否开启DLSS5的官方说明，可在Steam商店页《烽火十四》公告或官方微博/B站账号查找。",
+      "reading": [
+        {
+          "title": "国产抗日 FPS《烽火十四》发布全新实机演示,去掉后退键的设计有意思吗? - 知乎",
+          "url": "https://www.zhihu.com/question/2112140130655942400/answer/2112199785713357034?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "点破提问前提错误，厘清片尾按键的真实含义"
+        },
+        {
+          "title": "如何评价国产抗日题材 FPS 游戏《烽火十四》发布首支先导预告片? - 知乎",
+          "url": "https://www.zhihu.com/question/1980307100778325712/answer/1980589818900678484?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "指出演示全程开DLSS5，是画面争议的关键一手质疑"
+        }
+      ],
+      "viewpoints": {
+        "support": "站内暂无明确该立场声音",
+        "oppose": "站内暂无明确该立场声音",
+        "undecided": "站内暂无明确该立场声音"
+      },
+      "gap_query": "烽火十四 官方公告 DLSS5",
+      "web_evidence": {
+        "query": "国产抗日 FPS 烽火十四 发布全新实机演示 去掉后退键的设计有意思吗 烽火工作室对 去掉后退键 及实机画面是否开启DLSS5的官方说明 可在Steam商店页…",
+        "checked_at": "2026-12-04 22:43",
+        "status": "found",
+        "title": "抗日题材《烽火十四》新实机:\"没有后退\"!只有WAD键! 《地铁2039》实机+《漫威钢铁侠》正式预告|游戏_网易订阅",
+        "url": "https://www.163.com/dy/article/LDAA2JVL05466355.html",
+        "source": "www.163.com",
+        "published_at": "2026-12-04"
+      },
+      "kanshan": {
+        "gif": "assets/ks-sleepy.webp",
+        "line": "「去掉后退键」到底是游戏机制还是宣传符号，以及这款抗战FPS在实机画面上是否如…"
+      },
+      "item_generated_at": "2026-12-04 22:43",
+      "gap_link_checked": 1796395647.6519482
+    },
+    {
+      "rank": 10,
+      "title": "为什么倚天中，张三丰一生心血创出的武功太极拳剑不如九阴中最下乘的武学？",
+      "question_url": "https://www.zhihu.com/question/2000248993305892299?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "value",
+      "background": "知乎热议金庸《倚天屠龙记》武学设定：张三丰百岁所创太极拳剑，是否真的不如《九阴真经》中最下乘的九阴白骨爪。讨论由原著评语与实战表现延伸至金庸修订意图。",
+      "focus": "太极拳剑与九阴白骨爪孰高孰低，这一比较应按原著旁白评语、实战战绩还是武学境界来判",
+      "consensus": "双方都承认九阴白骨爪源自《九阴真经》，是梅超风、陈玄风缺内功心法而练偏的速成阴毒武功；也都承认太极拳剑在倚天中实战表现并不突出。",
+      "sides": [
+        {
+          "label": "评语战绩派",
+          "claim": "原著明言太极拳『后世虽属寻常』、太极剑仅『近世登峰造极』，笑傲中更与恒山剑法互有优劣，九阴则是五绝争抢的天下武学总纲，故太极难敌九阴。",
+          "evidence": [
+            {
+              "title": "为什么倚天中,张三丰一生心血创出的武功太极拳剑不如九阴中最下乘的武学? - 知乎",
+              "url": "https://www.zhihu.com/question/2000248993305892299/answer/2084096502536917764?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "周芷若是低配丐版黄蓉，她练速成九阴主打一个花里胡哨，欺软怕硬，打那些和她拼招式的看着和谁都能打，实际上硬桥硬马拼内力…"
+            }
+          ]
+        },
+        {
+          "label": "境界护张派",
+          "claim": "太极讲无招胜有招、以柔克刚，境界高于九阴白骨爪这种练偏的速成邪功，修订版更让太极正面破爪，金庸本意是抬高太极拳剑。",
+          "evidence": [
+            {
+              "title": "为什么倚天中,张三丰一生心血创出的武功太极拳剑不如九阴中最下乘的武学? - 知乎",
+              "url": "https://www.zhihu.com/question/2000248993305892299/answer/2045270738844792711?utm_medium=openapi_platform&utm_source=b38f6831b176",
+              "excerpt": "其实我跟题主的看法相反，金庸在修订过后已经很给太极拳剑面子了，让太极拳正面破了九阴白骨爪 首先关于九阴白骨爪是九阴真经…"
+            }
+          ]
+        }
+      ],
+      "gap": "金庸《倚天屠龙记》连载版、三联版、新修版三版原文中太极拳剑与九阴白骨爪的对战描写及旁白评语，见各版实体书或金庸作品集修订说明",
+      "reading": [
+        {
+          "title": "为什么倚天中,张三丰一生心血创出的武功太极拳剑不如九阴中最下乘的武学? - 知乎",
+          "url": "https://www.zhihu.com/question/2000248993305892299/answer/2084096502536917764?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "以原著评语逐条拆解太极与九阴的定位差距"
+        },
+        {
+          "title": "为什么倚天中,张三丰一生心血创出的武功太极拳剑不如九阴中最下乘的武学? - 知乎",
+          "url": "https://www.zhihu.com/question/2000248993305892299/answer/2045270738844792711?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "reason": "从修订意图反驳标题前提，提供相反视角"
+        }
+      ],
+      "viewpoints": {
+        "support": "原著明言太极拳『后世虽属寻常』、太极剑仅『近世登峰造极』，笑傲中更与恒山剑法互有优劣，九阴则是五绝争抢的天下武学总纲，故太极难敌九阴。",
+        "oppose": "太极讲无招胜有招、以柔克刚，境界高于九阴白骨爪这种练偏的速成邪功，修订版更让太极正面破爪，金庸本意是抬高太极拳剑。",
+        "undecided": "双方都承认九阴白骨爪源自《九阴真经》，是梅超风、陈玄风缺内功心法而练偏的速成阴毒武功；也都承认太极拳剑在倚天中实战表现并不突出。"
+      },
+      "gap_query": "倚天屠龙记 新修版 太极拳剑 九阴白骨爪 原文",
+      "kanshan": {
+        "gif": "assets/ks-stroll.webp",
+        "line": "太极拳剑与九阴白骨爪孰高孰低，这一比较应按原著旁白评语、实战战绩还是武学境界来判"
+      },
+      "item_generated_at": "2026-12-04 22:44",
+      "gap_link_checked": 1796395647.6519482,
+      "gap_link": {
+        "title": "小说《倚天屠龙记》中宋青书的武功怎么样? - 知乎",
+        "url": "https://www.zhihu.com/question/605117867/answer/2102689163107746414?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "author": "辰猫暮雪",
+        "excerpt": "武当诸侠直到近年方始收徒，【但拣选甚严】，若非【根骨资质、品行性情无一不佳】，决不能投入武当门下。",
+        "votes": 13,
+        "matched": [
+          "《倚天屠龙记》",
+          "新修版",
+          "九阴白骨爪"
+        ]
+      }
+    }
+  ]
+}

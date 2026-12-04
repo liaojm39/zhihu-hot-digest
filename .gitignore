@@ -5,6 +5,9 @@
 data/brief_*.json
 data/item_pool_*.json
 data/quota_counters.json
+data/quota_ledger.json
+data/enrichment_state.json
+data/enrichment_run.lock
 data/*.tmp
 
 # 复核留档（本地实测样本，不入库）

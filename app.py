@@ -2979,6 +2979,13 @@ def healthz():
                 and _GAP_NO_MATERIAL not in str(it.get("gap") or "")
                 and it.get("background") != NO_BACKGROUND),
         })
+        # 自动富化 + 配额账本只读指标（接入失败时静默跳过，不触发任何写操作）
+        _enrich = globals().get("_ENRICH")
+        if _enrich is not None:
+            try:
+                payload.update(_enrich.health())
+            except Exception as exc:
+                payload["enrichment_health_error"] = str(exc)[:120]
     return Response(
         json.dumps(payload, ensure_ascii=False),
         mimetype="application/json",
@@ -3234,6 +3241,14 @@ def log_startup_diagnostics() -> None:
 
 
 log_startup_diagnostics()
+
+# ---- 自动富化 + 配额账本（backend/；失败不影响站点启动，可整体回滚）----
+try:
+    from backend.app_integration import install
+    _ENRICH = install(sys.modules[__name__])
+except Exception as exc:
+    _log(f"自动富化模块接入失败，沿用原有 QuotaGuard：{exc}")
+    _ENRICH = None
 
 
 if __name__ == "__main__":

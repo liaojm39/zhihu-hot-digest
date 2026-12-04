@@ -4,6 +4,8 @@
 !Dockerfile
 !requirements.txt
 !app.py
+!backend/
+!backend/**
 !demo/
 !demo/index.html
 !demo/data.js

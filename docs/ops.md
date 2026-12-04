@@ -71,6 +71,21 @@ tcb cloudrun deploy \
 - 排查提示：`HEALTHZ_VERBOSE=1` 时 `/healthz` 返回 `punch_count` / `lou_count` / `crosscheck_count` / `cross_platform_count` / `web_evidence_found_count` / `field_coverage` 及 `web_search_calls_today` / `web_search_daily_limit`，可直接判断某个 pass 是否静默跳过，无需再拉 `/data.js` 数字段。核验 pass 提前结束的日志会按真实原因区分「全网搜索配额耗尽 / 直答配额耗尽 / 整批时间预算已耗尽」。
 - 来源保护：后台刷新只跳过来源标注为人工整理（`provenance: "curated"`）的缓存；程序生成的跨平台核验不会阻止刷新。
 
+### 自动富化与配额账本（`backend/`）
+
+独立于 `build_brief()` 的补富化链路：直接读当日缓存 → 只补缺失字段 → 字段级增量合并 →
+覆盖分变好才写回，绕开全量重生成的整份防劣化比较（空富化结果被反复丢弃的死锁）。
+配额改用 `QuotaLedger`（日硬限额 + 阶段软预算 + 预扣/归还 + 产出回执 + 跨进程文件锁），
+`install()` 在 `app.py` 模块末尾运行时替换 `_QUOTA`，旧 `quota_counters.json` 当日计数自动迁移。
+
+- 开关：`ENRICH_ENABLED=0` 停富化但保留账本；删除 `app.py` 末尾接入块即完全回滚。
+- 硬底线：`ENRICH_QUOTA_RESERVE`（模块默认 `15`，无需配置），富化最多用到 `80-15`，
+  给后续刷新与核验留额度。其余可调项见 `backend/接入与验证_2026-12-04.md`（工作区交付文档）。
+- 可观测：`HEALTHZ_VERBOSE=1` 时 `/healthz` 增加 `quota_ledger` 与 `enrichment` 两块只读指标。
+- 镜像：`.dockerignore` / `Dockerfile` 已放行 `backend/`，新增运行时文件须同步这两处。
+- 回归：`python -m unittest backend.test_backend backend.test_integration`（34 项），
+  CI 通过 `tests/test_backend_enrichment.py` 纳入全绿门禁。
+
 ## 分步验证命令
 
 ```bash
