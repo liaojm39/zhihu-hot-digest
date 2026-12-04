@@ -104,18 +104,16 @@ def run_tests():
             payload = json.loads(body[len("window.TIMELINE_DATA = "):-1])
             assert payload["topics"][0]["title"] == "</script><script>alert(1)</script>"
 
-            # 前端契约（v2.8 卡片风合订本页，2026-11-24 合并版）：
-            # 独立分区 + 顶栏导航入口 + timeline.js 数据脚本 + hash 路由分支。
+            # 前端契约：新版 Swiss 卡片首页 + 合订本归档 + timeline.js 数据脚本。
             html = app.INDEX_PATH.read_text(encoding="utf-8")
-            assert 'id="timeline"' in html
-            assert 'data-go="timeline"' in html
+            assert 'id="archive"' in html
+            assert 'id="directory"' in html
             assert 'src="timeline.js' in html
             assert 'window.TIMELINE_DATA' in html
-            assert 'function buildTimeline()' in html
-            assert 'function renderTimeline(' in html
-            assert "if (value === 'timeline') { renderTimeline(false); return; }" in html
-            # XSS 防线：时间轴渲染只经 el() 的 textContent，禁止 innerHTML 拼接。
-            timeline_block = html.split('// ---------- 合订本', 1)[1]
+            assert 'const timelineArchives' in html
+            assert 'archive.forEach' in html
+            # XSS 防线：新版归档同样只经 textContent，禁止 innerHTML 拼接。
+            timeline_block = html.split('archive.forEach', 1)[1]
             assert 'innerHTML' not in timeline_block
             assert 'textContent' in timeline_block
             # 防幻觉红线：前端不得保留种子话题专属标记，数据里不得有 curated_seed。

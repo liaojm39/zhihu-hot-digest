@@ -222,15 +222,15 @@ with tempfile.TemporaryDirectory(prefix="bugfix-merge-") as temp:
 # 4. 前端渲染契约
 # ---------------------------------------------------------------------------
 html = app.INDEX_PATH.read_text(encoding="utf-8")
-block = html.split("// ---------- 合订本", 1)[1]
-check("前端有 URL 白名单", "function safeTimelineUrl(" in block)
-check("前端渲染站外信源", "node.ext_ref" in block and "node-refs" in block)
-check("前端高赞视角可点击", "timelineLink(node.key_answer.url" in block)
-check("前端优先用 date_label", "node.date_label || node.date" in block)
-check("前端状态类白名单", "function timelineState(" in block)
-check("时间线区块无 innerHTML", "innerHTML" not in block)
-check("时间线区块仍用 textContent", "textContent" in block)
-check("CSS 有 .node-refs 样式", ".node-refs {" in html)
+block = html.split("archive.forEach", 1)[1]
+check("前端有 URL 白名单", "function safeSourceLink(" in html)
+check("前端读取归档三态", "entry.status_counts" in html)
+check("归档日期可点击", "anchor.href = current ? '#top'" in block)
+check("前端格式化归档日期", "issueDate.slice(5).replace('-', '.')" in block)
+check("前端状态类白名单", "const stateNames = { dispute:" in html)
+check("合订本区块无 innerHTML", "innerHTML" not in block)
+check("合订本区块仍用 textContent", "textContent" in block)
+check("CSS 有归档三态样式", ".archive-count" in html)
 
 # ---------------------------------------------------------------------------
 # 5. app.py 原子写入 PermissionError 重试

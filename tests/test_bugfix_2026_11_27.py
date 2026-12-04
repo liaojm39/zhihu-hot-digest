@@ -205,31 +205,34 @@ class TestFrontendContract(unittest.TestCase):
         self.html = (ROOT / "demo" / "index.html").read_text(encoding="utf-8")
 
     def test_digest_is_rendered(self):
-        self.assertIn("data.digest", self.html)
-        self.assertIn("dg.headline", self.html)
-        self.assertIn("dg.insights", self.html)
-        self.assertIn("id=\"digest-card\"", self.html)
+        self.assertIn("serviceDigest?.headline", self.html)
+        self.assertIn("serviceDigest?.insights", self.html)
+        self.assertIn("id=\"insight-summary\"", self.html)
+        self.assertIn("id=\"insight-breakdown\"", self.html)
 
     def test_stamp_is_not_a_dead_button(self):
-        self.assertIn("btn.disabled = !cc", self.html)
-        self.assertIn("本条暂无跨平台核验", self.html)
-        self.assertIn("function toggleXp", self.html)
+        self.assertIn("function renderPlatformCitations", self.html)
+        self.assertIn("function sourceCard", self.html)
+        self.assertIn("const card = element('a', 'citation-card reference-keycap')", self.html)
+        self.assertIn("card.href = reference.url", self.html)
 
     def test_unsafe_and_missing_fields_guarded(self):
-        self.assertIn("if (item.kanshan && item.kanshan.gif)", self.html)
-        self.assertIn("goLink.href = safeHref(item.question_url)", self.html)
-        self.assertNotIn("goLink.href = item.question_url", self.html)
-        self.assertIn("String(cc[r[1]] || '')", self.html)
-        self.assertIn("String(item.kanshan.line || '')", self.html)
-        self.assertIn("u = String(u || '')", self.html)
+        self.assertIn("if (isDemo) return null", self.html)
+        self.assertIn("const original = safeZhihuLink(story.question_url)", self.html)
+        self.assertNotIn("link.href = story.question_url", self.html)
+        self.assertIn("briefObject(item.kanshan)", self.html)
+        self.assertIn("story.kanshan?.line", self.html)
+        self.assertIn("if (story.lou?.angle)", self.html)
 
     def test_local_preview_marked_as_demo(self):
-        self.assertIn("indexOf('本地预览')", self.html)
+        self.assertIn("serviceBrief?.source === 'demo'", self.html)
+        self.assertIn("模拟数据", self.html)
+        self.assertIn("if (isDemo) return null", self.html)
 
     def test_pr11_xp_rendering_preserved(self):
-        """队友 PR#11 的多平台聚合渲染必须保留，不能因整合被冲掉。"""
-        for symbol in ["XP_TIER_LABEL", "renderXpTemp", "renderXpVerdict",
-                       "renderXpEvidenceBlock"]:
+        """多平台聚合在新版深读页中继续以真实引证卡呈现。"""
+        for symbol in ["function platformSources", "story.cross_platform?.evidence",
+                       "function citationPlatform", "function renderPlatformCitations"]:
             self.assertIn(symbol, self.html)
 
 

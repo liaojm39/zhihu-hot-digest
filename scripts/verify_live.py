@@ -52,18 +52,21 @@ def main():
         print(f"  请求失败：{e}")
         return 2
     check("HTTP 200", code == 200, f"status={code}")
-    # 当前前端封面在 <section id="cover">，标题/日期分别为 cover-title / cover-date。
-    # 旧版 id="digest" / id="today-heading" / id="cover-insights" 均已不存在，
-    # 继续用旧锚点会天天误报「线上仍是 v1」。
-    has_cover_mount = (
+    # 同时兼容旧版封面与 2026-12-04 Swiss 卡片首页的挂载点。
+    has_legacy_cover = (
         'id="cover"' in html
         and 'id="cover-title"' in html
         and 'id="cover-date"' in html
     )
-    check("含今日封面挂载点（id=cover/cover-title/cover-date）", has_cover_mount)
-    check("含 unslop 署名（合规披露）", "unslop" in html)
+    has_swiss_cover = (
+        'id="brief"' in html
+        and 'id="headline"' in html
+        and 'id="brief-date"' in html
+    )
+    check("含今日封面挂载点（旧版或 Swiss 卡片）", has_legacy_cover or has_swiss_cover)
+    check("含 AI 内容披露", "unslop" in html or "AI 整理内容仅供参考" in html)
     check("不含「仅为 Flask」（旧版页脚）", "仅为 Flask" not in html)
-    check("含 TYPE_LABEL 或 .sides（v2 渲染逻辑）", ("TYPE_LABEL" in html) or ("sides" in html))
+    check("含三态渲染逻辑", any(marker in html for marker in ("TYPE_LABEL", ".sides", "stateNames")))
     print(f"  前端字符数：{len(html)}")
 
     # ---------- GET /data.js ----------

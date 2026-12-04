@@ -246,8 +246,9 @@ class TestTimelineEntityMatching(unittest.TestCase):
             app_mod.api_search = orig_search
 
         html = app_mod.INDEX_PATH.read_text(encoding="utf-8")
-        self.assertIn("related_past", html)
-        self.assertIn("按编辑时间排序，不代表事件进程", html)
+        self.assertIn('src="timeline.js', html)
+        self.assertIn("window.TIMELINE_DATA?.archives", html)
+        self.assertIn("entry.status_counts", html)
 
 
 if __name__ == "__main__":

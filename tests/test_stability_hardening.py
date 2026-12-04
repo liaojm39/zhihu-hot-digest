@@ -40,7 +40,7 @@ class TestStabilityHardening(AppStateTestCase):
             "'ttl': app.CACHE_TTL_SECONDS, 'cooldown': app.REFRESH_COOLDOWN_SECONDS}))"
         )
         res = subprocess.run([sys.executable, "-c", probe], cwd=str(ROOT), env=env,
-                             capture_output=True, text=True)
+                             capture_output=True, text=True, encoding="utf-8", errors="replace")
         self.assertEqual(res.returncode, 0, res.stderr)
         vals = json.loads(res.stdout.strip().splitlines()[-1])
         self.assertEqual(vals["web"], 0)
