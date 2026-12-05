@@ -1,6 +1,6 @@
-# 热榜深潜简报
+# 热榜深潜
 
-> **10 分钟，看懂今天大家在吵什么。**
+> **指尖一滑，翻卡识热点**
 
 [![Tests](https://github.com/youcare7/zhihu-hot-digest/actions/workflows/test.yml/badge.svg)](https://github.com/youcare7/zhihu-hot-digest/actions/workflows/test.yml)
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
