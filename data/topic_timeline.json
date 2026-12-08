@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07 05:43",
-  "archive_files": 14,
-  "tracked_days": 17,
+  "generated_at": "2026-12-08 11:26",
+  "archive_files": 15,
+  "tracked_days": 18,
   "missing_dates": [
     "2026-11-22",
     "2026-11-23",
@@ -239,6 +239,68 @@
     }
   ],
   "archives": [
+    {
+      "date": "2026-12-08",
+      "date_label": "12月8日",
+      "item_count": 10,
+      "status_counts": {
+        "dispute": 6,
+        "consensus": 2,
+        "verify": 2
+      },
+      "items": [
+        {
+          "title": "独居老人收到上百个到付包裹，被骗4万多，顺丰明知商家「坑老」仍承接业务，暴露了哪些问题？该如何维权？",
+          "status": "dispute",
+          "url": "https://www.zhihu.com/question/2113276539303487391?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "女子以个人原因主动辞职，一个多月后查出早已怀孕，想回公司上班被拒，仲裁也被驳回，这个裁决合理吗？",
+          "status": "dispute",
+          "url": "https://www.zhihu.com/question/2113032793701750646?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "广州一小学把周三设为「粤语日」，当天上下课铃声换成粤语，这个做法你支持吗？能帮助孩子说好粤语吗？",
+          "status": "consensus",
+          "url": "https://www.zhihu.com/question/2113327369889003137?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "中科院发布网传中国天眼付费参观的情况通报，国家天文台存在管理失职，全面停止相关活动，哪些信息值得关注？",
+          "status": "dispute",
+          "url": "https://www.zhihu.com/question/2113363648899051990?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "C919、C929等国产大飞机亮相中国航展，中国商飞首日获超200架订单，怎样看待这一成绩？",
+          "status": "dispute",
+          "url": "https://www.zhihu.com/question/2113301822706410700?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "华人厨师在纽约地铁遇袭身亡后，特朗普喊话称可帮助纽约摆脱犯罪，释放了什么信号？这是在避重就轻吗？",
+          "status": "verify",
+          "url": "https://www.zhihu.com/question/2113205883715055769?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "既然律师需要付律所工位费来上班，那为什么律所还存在上下级关系，大家不都是租客吗？",
+          "status": "dispute",
+          "url": "https://www.zhihu.com/question/2112112803897263829?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "儿子今年初二，最近我发现他偷偷吸烟，告诉他太小不能吸，他说朋友都吸，我该怎么制止他？",
+          "status": "consensus",
+          "url": "https://www.zhihu.com/question/2112914618263905757?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "如何看视频博主「无穷小亮的科普日常」所讨论的「基围虾」问题？",
+          "status": "verify",
+          "url": "https://www.zhihu.com/question/2113016033703368335?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "title": "你觉得漫威现在最大的问题，是剧本拉胯，还是选角、特效节奏跟不上大家期待？",
+          "status": "dispute",
+          "url": "https://www.zhihu.com/question/2107159006787670549?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "date_label": "12月7日",

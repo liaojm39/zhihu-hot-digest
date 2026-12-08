@@ -1,0 +1,499 @@
+{
+  "date": "2026-12-08",
+  "source": "cache",
+  "archived_at": "2026-12-08 11:26",
+  "items": [
+    {
+      "rank": 1,
+      "title": "独居老人收到上百个到付包裹，被骗4万多，顺丰明知商家「坑老」仍承接业务，暴露了哪些问题？该如何维权？",
+      "question_url": "https://www.zhihu.com/question/2113276539303487391?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "value",
+      "background": "广东梅州85岁独居老人半年签收107个顺丰货到付款快递，累计支付4万多元购买保健品，银行卡仅剩3.33元。家属追查发现寄件地址模糊、电话不通，顺丰网点被指明知商家套路老人仍承接代收业务。",
+      "focus": "争议核心不在老人被骗的事实，而在顺丰是否该为'明知仍配合'承担超出'送货收钱'的责任。",
+      "consensus": "双方都不否认：老人确实收到107个到付件并支付4万多元，商家寄件信息虚假导致家属难以追责，顺丰代收货款环节客观存在。",
+      "sides": [
+        {
+          "claim": "顺丰网点明知商家在骗老人，仍教其模糊地址、放行异常订单，并拿'保护隐私'挡住家属查询，这不是管理疏忽而是逐利下的主动配合，应承担连带责任",
+          "evidence": [
+            {
+              "excerpt": "暗访镜头里，涉事网点负责人留下一句大实话：“我们最好做个不知情方，这样合作才能长久。",
+              "published_at": "2026-12-07",
+              "time_kind": "answer_updated",
+              "title": "独居老人收到上百个到付包裹,被骗4万多,顺丰明知商家「坑老」仍承接业务,暴露了哪些问题?该如何维权? - 知乎",
+              "url": "https://www.zhihu.com/question/2113276539303487391/answer/2113298021601564356?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "以前顺丰是收货是没有那么严格的，只要地址电话有就可以寄，但是近几年比较严格，就算是老客户，省会城市每次寄件快递员上门的…",
+              "published_at": "2026-12-07",
+              "time_kind": "answer_updated",
+              "title": "独居老人收到上百个到付包裹,被骗4万多,顺丰明知商家「坑老」仍承接业务,暴露了哪些问题?该如何维权? - 知乎",
+              "url": "https://www.zhihu.com/question/2113276539303487391/answer/2113304430233794489?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "制度纵容派"
+        },
+        {
+          "claim": "货到付款让老人绕开平台审核和支付提醒，快递员上门完成现金收割，这条通道本身就是骗局关键一环，不断根就还会有下一个老人",
+          "evidence": [
+            {
+              "excerpt": "看完这个新闻，我只剩下一个极其简单粗暴的想法：建议把“货到付款”这个业务，全面取消。",
+              "published_at": "2026-12-07",
+              "time_kind": "answer_updated",
+              "title": "独居老人收到上百个到付包裹,被骗4万多,顺丰明知商家「坑老」仍承接业务,暴露了哪些问题?该如何维权? - 知乎",
+              "url": "https://www.zhihu.com/question/2113276539303487391/answer/2113293985657644015?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "这套手艺不只在扫码场景：卸载 360 要过一串挽留弹窗，用户得点\"继续卸载\"\"狠心卸载\"\"忍痛卸载\"。请神容易送神难。",
+              "published_at": "2026-12-08",
+              "time_kind": "answer_updated",
+              "title": "界面替你下单:谁在用 UI 套路收割便民二维码 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2113553696760119352?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "模式取消派"
+        }
+      ],
+      "gap": "顺丰总部对涉事网点的内部调查结论及邮政管理部门是否立案，出处为顺丰官方公告或国家邮政局执法公示",
+      "reading": [
+        {
+          "reason": "拆解代收货款资质与资金流向，看清'不知情方'说法为何站不住脚",
+          "title": "独居老人收到上百个到付包裹,被骗4万多,顺丰明知商家「坑老」仍承接业务,暴露了哪些问题?该如何维权? - 知乎",
+          "url": "https://www.zhihu.com/question/2113276539303487391/answer/2113304430233794489?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "逐条对应快递市场管理办法条文与维权路径，可操作性强",
+          "title": "107个快递薅光养老钱:以为是孩子寄来的。每一个到付包裹,他都签了字、掏了钱 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2113285346792304748?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 2,
+      "title": "女子以个人原因主动辞职，一个多月后查出早已怀孕，想回公司上班被拒，仲裁也被驳回，这个裁决合理吗？",
+      "question_url": "https://www.zhihu.com/question/2113032793701750646?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "fact",
+      "background": "2026年3月18日，女职工智某以“个人原因”主动辞职，4月17日办结离职手续，4月27日得知辞职前已怀孕。5月8日她要求恢复劳动关系被拒，5月15日申请仲裁，仲裁委驳回了她的请求。",
+      "focus": "主动辞职后发现怀孕，能否以“重大误解”或“孕期特殊保护”为由要求恢复劳动关系？",
+      "consensus": "仲裁裁决认定：本案不存在用人单位违法解除或侵权的前提，故不适用孕期特殊保护条款；怀孕系自身生理状况，不构成对辞职行为性质认识错误的“重大误解”。",
+      "sides": [
+        {
+          "claim": "劳动者主动辞职属自主处分权益，法律保护的是不被公司辞退，而非辞职后反悔。若允许事后撤销，将损害企业用工秩序与职场契约严肃性。",
+          "evidence": [
+            {
+              "excerpt": "辞职信她自己写的，离职手续也是她办的，公司从头到尾没逼她、没骗她。公司也没主动辞她，所以有什么不合理的呢？",
+              "published_at": "2026-12-07",
+              "time_kind": "answer_updated",
+              "title": "女子以个人原因主动辞职,一个多月后查出早已怀孕,想回公司上班被拒,仲裁也被驳回,这个裁决合理吗? - 知乎",
+              "url": "https://www.zhihu.com/question/2113032793701750646/answer/2113204239635837194?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "这根神经是什么？是”我做的决定，到底能不能改”。 80-90 后这一代人，特别熟悉这种感觉。",
+              "published_at": "2026-12-07",
+              "time_kind": "answer_updated",
+              "title": "辞职后第十天发现怀孕,想回公司被驳回:那封确认邮件,为什么没有撤回键 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2113373152789139894?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "裁决合理派"
+        },
+        {
+          "claim": "辞职时确实不知怀孕，孕期女职工应受法律特殊保护，公司应给予恢复劳动关系的机会，避免因信息不对称导致权益受损。",
+          "evidence": [
+            {
+              "excerpt": "但如果劳动者误以为下半年会被裁员，于是打了辞职申请，且被批准生效。",
+              "published_at": "2026-12-07",
+              "time_kind": "answer_updated",
+              "title": "女子以个人原因主动辞职,一个多月后查出早已怀孕,想回公司上班被拒,仲裁也被驳回,这个裁决合理吗? - 知乎",
+              "url": "https://www.zhihu.com/question/2113032793701750646/answer/2113221685855925733?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "智某于2026年3月18日以“个人原因”向某贸易公司提出辞职，4月17日办结全部离职手续。",
+              "published_at": "2026-12-07",
+              "time_kind": "answer_updated",
+              "title": "刚提出辞职,发现怀孕了,可以反悔吗? - 知乎",
+              "url": "https://www.zhihu.com/question/624835932/answer/2113246813666927616?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "同情反悔派"
+        }
+      ],
+      "gap": "缺少该案仲裁裁决书原文或官方发布链接，以核实仲裁委说理部分是否完整涵盖“重大误解”认定标准与孕期保护条款适用边界。",
+      "reading": [
+        {
+          "reason": "律师从法律实务角度分析辞职后发现怀孕能否复职，提供专业判断…",
+          "title": "女员工签完离职协议后发现怀孕要反悔,法院回了8个字! - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2012477500685571125?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "详细拆解“重大误解”与“三期保护”的法律适用逻辑，揭示裁决…",
+          "title": "辞职后第十天发现怀孕,想回公司被驳回:那封确认邮件,为什么没有撤回键 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2113373152789139894?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": {
+        "checked_at": "2026-12-08 09:12",
+        "published_at": "2026-12-07",
+        "query": "女子以个人原因主动辞职 一个多月后查出早已怀孕 想回公司上班被拒 仲裁也被驳… 缺少该案仲裁裁决书原文或官方发布链接 以核实仲裁委说理部分是否完整涵盖 重大误…",
+        "source": "news.qq.com",
+        "status": "found",
+        "time_kind": "source_updated",
+        "title": "女子以“个人原因”提出辞职,一个多月后发现早就怀孕,希望重回公司遭拒;仲裁委:驳回其仲裁请求_腾讯新闻",
+        "url": "https://news.qq.com/rain/a/20261207A09QKI00"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "广州一小学把周三设为「粤语日」，当天上下课铃声换成粤语，这个做法你支持吗？能帮助孩子说好粤语吗？",
+      "question_url": "https://www.zhihu.com/question/2113327369889003137?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "consensus",
+      "claim_type": "",
+      "background": "广州市越秀区豪贤路小学将周三设为「粤语日」，当天上下课铃换成副校长录制的粤语铃声，并配套粤声领航员、粤语推广官等激励。校方今年10月摸底1042名学生，能流利讲粤语者仅约五成，课堂仍坚持普通话教学。",
+      "focus": "真正要回答的不是「支不支持」，而是铃声这类听觉浸润能否让听不懂、不敢开口的孩子从听懂走到主动开口。",
+      "consensus": "站内对「鼓励课间说粤语、课堂守普通话」几乎无人反对，分歧只在于形式是否过度；校方也强调不强制、不增负、不独尊粤语。",
+      "sides": [],
+      "gap": "豪贤路小学「粤语日」实施前后学生粤语口语的对比测评或年度效果评估，可向校方或越秀区教育局索取；目前公开材料只有2026年10月一次摸底。",
+      "reading": [
+        {
+          "reason": "给出摸底数据和「翻译式粤语」的具体病根，信息密度最高",
+          "title": "广州一小学把周三设为「粤语日」,当天上下课铃声换成粤语,这个做法你支持吗?能帮助孩子说好粤语吗? - 知乎",
+          "url": "https://www.zhihu.com/question/2113327369889003137/answer/2113346967833142002?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "代表反对一方最完整的论证，可对照看待争议边界",
+          "title": "如何评价广州华师附小推行粤语日? - 知乎",
+          "url": "https://www.zhihu.com/question/419352873/answer/1462113676?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 4,
+      "title": "中科院发布网传中国天眼付费参观的情况通报，国家天文台存在管理失职，全面停止相关活动，哪些信息值得关注？",
+      "question_url": "https://www.zhihu.com/question/2113363648899051990?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "inference",
+      "background": "2026年10月有网民反映游客付费入住特定酒店可进入'中国天眼'基地参观，中科院12月7日通报认定国家天文台管理失职、天宇公司违规允许有偿参观，15名责任人被处理，全面停止相关活动。",
+      "focus": "争议在于这是个别环节的违规，还是整条监管链条的系统性失守及其责任归属。",
+      "consensus": "中科院已发布通报，确认违规事实并采取全面停止有偿参观、15人被处理的措施，此部分无争议。",
+      "sides": [
+        {
+          "claim": "事件是少数环节执行制度不严所致，通报已列明责任人和整改措施，属于可整改的具体违规。",
+          "evidence": [
+            {
+              "excerpt": "第二条就是今后严格按制度来，也是必需的。 让我意外的是第三条，原文是“对负有直接责任和领导责任的国家天文台时任及现任领…",
+              "published_at": "2026-12-07",
+              "time_kind": "answer_updated",
+              "title": "中科院发布网传中国天眼付费参观的情况通报,国家天文台存在管理失职,全面停止相关活动,哪些信息值得关注? - 知乎",
+              "url": "https://www.zhihu.com/question/2113363648899051990/answer/2113375875546858430?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "它如今每天观测接近24小时，一年总观测时长超过5300小时，全指着周边这片清静。",
+              "published_at": "2026-10-13",
+              "time_kind": "answer_updated",
+              "title": "媒体曝付费可进「中国天眼」核心区,中科院已成立调查组,这会对科研观测造成哪些危害?暴露出哪些管理问题? - 知乎",
+              "url": "https://www.zhihu.com/question/2092676319515620288/answer/2093350744464408644?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "具体环节失职派"
+        },
+        {
+          "claim": "问题不在个别人，而是监管制度形同虚设、全链条失守，涉事企业与监管方的利益结构才是根源。",
+          "evidence": [
+            {
+              "excerpt": "过去科研院所出事，往往都是具体经办人员或外包人员顶包。 但这次直接处理了 15人，并且包括国家天文台时任及现任领导8人。",
+              "published_at": "2026-12-08",
+              "time_kind": "answer_updated",
+              "title": "中科院发布网传中国天眼付费参观的情况通报,国家天文台存在管理失职,全面停止相关活动,哪些信息值得关注? - 知乎",
+              "url": "https://www.zhihu.com/question/2113363648899051990/answer/2113550796222641291?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "FAST的管理漏洞还有很多。很多人不知道，之前还有游客向天眼的大锅里扔矿泉水。。。。",
+              "published_at": "2026-10-15",
+              "time_kind": "answer_updated",
+              "title": "媒体曝付费可进「中国天眼」核心区,中科院已成立调查组,这会对科研观测造成哪些危害?暴露出哪些管理问题? - 知乎",
+              "url": "https://www.zhihu.com/question/2092676319515620288/answer/2093296697753585513?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "系统链条失守派"
+        }
+      ],
+      "gap": "还缺天宇公司与国家天文台之间的利益输送与利润分配明细、审批链条中具体批准人名单及资金流向的公开材料，目前无公开可核验材料。",
+      "reading": [
+        {
+          "reason": "指出天宇公司结构性问题与监管链条根源，是系统派核心论据。",
+          "title": "媒体曝付费可进「中国天眼」核心区,中科院已成立调查组,这会对科研观测造成哪些危害?暴露出哪些管理问题? - 知乎",
+          "url": "https://www.zhihu.com/question/2092676319515620288/answer/2093296697753585513?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "追问谁批条子、钱怎么分，是厘清责任归属的关键切入点。",
+          "title": "中科院发布网传中国天眼付费参观的情况通报,国家天文台存在管理失职,全面停止相关活动,哪些信息值得关注? - 知乎",
+          "url": "https://www.zhihu.com/question/2113363648899051990/answer/2113550796222641291?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 5,
+      "title": "C919、C929等国产大飞机亮相中国航展，中国商飞首日获超200架订单，怎样看待这一成绩？",
+      "question_url": "https://www.zhihu.com/question/2113301822706410700?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "inference",
+      "background": "2026年12月7日，第十六届中国航展在珠海开幕，中国商飞首日集中签约，C919签下210架、C909签下40架。订单中租赁公司占大头，国航、川航各订20架C919高原型；而C919截至2026年9月末累计交付仅43架。",
+      "focus": "订单是需求侧信心还是产业背书：租赁公司大举入场能否证明C919具备资产价值，还是订单簿与交付能力的落差才是真问题。",
+      "consensus": "双方都不否认：C919累计披露订单已过千架，但截至2026年9月末累计交付仅43架，发动机供应是产能爬坡的关键瓶颈。",
+      "sides": [
+        {
+          "claim": "银行系金租按160架量级下单，是用最精的资产模型为C919的残值、出租率和二手流通性投票，这比任何发布会表态都硬。",
+          "evidence": [
+            {
+              "excerpt": "5.4 无人作战的未来趋势 从本届航展可以预判几个趋势： 1. 自主化程度持续提高：无人平台将具备更强的自主规划、自主…",
+              "published_at": "2026-12-01",
+              "time_kind": "answer_updated",
+              "title": "第十六届中国国际航空航天博览会研究报告 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2111219189277053178?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "资产背书派"
+        },
+        {
+          "claim": "订单以千计、交付以十计，金租买的是产能爬坡的期权；飞机造不出来，租金和残值都无处落地，真正该盯的是每月交付数。",
+          "evidence": [
+            {
+              "excerpt": "12 月 7 日珠海航展，C919 收到超过 200 架订单。",
+              "published_at": "2026-12-08",
+              "time_kind": "answer_updated",
+              "title": "C919 航展签了 210 架,从订单到机票还有几步? - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2113544610580526968?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "交付优先派"
+        }
+      ],
+      "gap": "中国商飞2026年12月及后续月份的C919月度交付统计，以及长江-1000A发动机型号合格证的颁发公告，可查中国商飞官网、民航局适航审定司及上市公司月度公告。",
+      "reading": [
+        {
+          "reason": "把订单拆成确认、意向、框架三层，并点明金租入场这一结构性变…",
+          "title": "第十六届中国国际航空航天博览会研究报告 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2111219189277053178?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "提供交付曲线、订单口径与发动机瓶颈的完整数据链条。",
+          "title": "C919 航展签了 210 架,从订单到机票还有几步? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2113544610580526968?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 6,
+      "title": "华人厨师在纽约地铁遇袭身亡后，特朗普喊话称可帮助纽约摆脱犯罪，释放了什么信号？这是在避重就轻吗？",
+      "question_url": "https://www.zhihu.com/question/2113205883715055769?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "11月25日晚，42岁华人厨师梁杰才在纽约D线地铁遭三名未成年人围殴踩踏，12月4日伤重不治。12月5日纽约逾万华人游行要求严惩凶手、改善治安；12月6日特朗普发文称若纽约市长来电，联邦政府可让纽约犯罪「一夜消失」。",
+      "focus": "特朗普借命案喊话纽约打击犯罪，是真心回应治安诉求，还是回避哀悼与问责的政治表演？",
+      "consensus": "双方都不否认梁杰才系遭围殴致死、案件涉三名未成年嫌犯，也不否认纽约地铁治安数据恶化、华人社区游行要求追责。",
+      "sides": [],
+      "gap": "纽约市警局2026年全年地铁重大犯罪统计及华盛顿特区降罪案前后对比的官方口径，见纽约市警局年度犯罪报告与华盛顿特区大都会警局数据发布。",
+      "reading": [
+        {
+          "reason": "系统梳理案件时间线与纽约地铁治安数据，是理解争议背景的关键",
+          "title": "命案刺痛全美!高调喊话整治犯罪,特朗普真的在意受害者吗 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2113330403369132779?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": {
+        "checked_at": "2026-12-08 09:13",
+        "published_at": "2026-12-07",
+        "query": "华人厨师在纽约地铁遇袭身亡后 特朗普喊话称可帮助纽约摆脱犯罪 释放了什么信号… 纽约市警局2026年全年地铁重大犯罪统计及华盛顿特区降罪案前后对比的官方口径…",
+        "source": "www.chinanews.com.cn",
+        "status": "found",
+        "time_kind": "source_updated",
+        "title": "特朗普就纽约治安问题表态-中新网",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744107.shtml"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "既然律师需要付律所工位费来上班，那为什么律所还存在上下级关系，大家不都是租客吗？",
+      "question_url": "https://www.zhihu.com/question/2112112803897263829?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "inference",
+      "background": "律师与律所之间是否存在劳动关系及上下级关系，在司法实践中存在不同判例。部分判决认定律师与律所不构成劳动关系，而是挂靠或合作经营。",
+      "focus": "律师与律所的关系究竟是租赁、挂靠、劳动关系还是其他性质？",
+      "consensus": "律师与律所的法律关系存在争议，司法实践中对是否构成劳动关系有不同认定。",
+      "sides": [
+        {
+          "claim": "律师与律所之间不构成劳动关系，属于挂靠或合作经营，律所仅提供资质和平台，律师自行承担成本与风险。",
+          "evidence": [
+            {
+              "excerpt": "有一年我老师的同学找过来，他在某海外著名app做法务，要拓展中国市场，他的设想是在全国20家主要城市都有人处理当地的业…",
+              "published_at": "2026-12-05",
+              "time_kind": "answer_updated",
+              "title": "既然律师需要付律所工位费来上班,那为什么律所还存在上下级关系,大家不都是租客吗? - 知乎",
+              "url": "https://www.zhihu.com/question/2112112803897263829/answer/2112523544630502688?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "因此，现在所谓的创业，对普通人而言往往是一场耗尽家财、负债累累的灾难。",
+              "published_at": "2026-09-08",
+              "time_kind": "answer_updated",
+              "title": "学历,职业,投入,回报 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2080648524845297956?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "非劳动关系派"
+        },
+        {
+          "claim": "部分律师与律所之间符合劳动关系特征，存在管理从属关系，应认定为劳动关系。",
+          "evidence": [
+            {
+              "excerpt": "推行全员授薪的律所普遍实行规范的公司化管理，实行提成制的律所管理相对宽松。",
+              "published_at": "2021-11-26",
+              "time_kind": "answer_updated",
+              "title": "深度调研|top30律所的分配模式,有啥不一样? - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/438267666?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "劳动关系派"
+        }
+      ],
+      "gap": "缺少针对不同律师类型（如实习律师、提成律师、合伙人）系统分类的指导性案例或司法解释，以统一裁判标准。",
+      "reading": [
+        {
+          "reason": "最高院判例明确认定律师与律所不构成劳动关系，具有权威参考价…",
+          "title": "既然律师需要付律所工位费来上班,那为什么律所还存在上下级关系,大家不都是租客吗? - 知乎",
+          "url": "https://www.zhihu.com/question/2112112803897263829/answer/2112523544630502688?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "展示了实习律师与律所之间劳动关系的具体认定过程，有助于理解…",
+          "title": "学历,职业,投入,回报 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2080648524845297956?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 8,
+      "title": "儿子今年初二，最近我发现他偷偷吸烟，告诉他太小不能吸，他说朋友都吸，我该怎么制止他？",
+      "question_url": "https://www.zhihu.com/question/2112914618263905757?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "consensus",
+      "claim_type": "",
+      "background": "初二男生被家长发现偷吸烟，以“朋友都吸”回应劝阻。站内回答普遍聚焦沟通方式与同伴压力成因，未出现关于“该不该管”的对立立场。",
+      "focus": "孩子用同伴压力为吸烟找理由时，家长该先弄清动机还是先立规矩，以及如何落到实处。",
+      "consensus": "站内基本认同：需介入沟通，先弄清孩子吸烟的真实原因（同伴融入、好奇耍酷），再针对性引导，而非单纯说教或粗暴禁止。",
+      "sides": [],
+      "gap": "初二男生吸烟率及同伴影响的本土调查数据，可查中国疾控中心控烟办发布的青少年烟草调查报告或《中国青少年烟草调查》年度结果。",
+      "reading": [
+        {
+          "reason": "拆解“朋友都吸”话术背后的真实心理，给沟通切入点",
+          "title": "儿子今年初二,最近我发现他偷偷吸烟,告诉他太小不能吸,他说朋友都吸,我该怎么制止他? - 知乎",
+          "url": "https://www.zhihu.com/question/2112914618263905757/answer/2113519142112325919?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "针对同伴压力，提供帮孩子建立拒绝底气的具体思路",
+          "title": "我的孩子受朋友影响学会了抽烟,我该如何介入引导? - 知乎",
+          "url": "https://www.zhihu.com/question/2074015469753872943/answer/2075528862382014537?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 9,
+      "title": "如何看视频博主「无穷小亮的科普日常」所讨论的「基围虾」问题？",
+      "question_url": "https://www.zhihu.com/question/2113016033703368335?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "12月6日，无穷小亮（张辰亮）发布视频考证「基围虾」：它指珠江口用基堤围水、靠潮汐带进野生虾苗的传统养法，并非虾的品种名；网上流行的「基地围场养殖虾」属望文生义。视频次日冲上知乎热榜，1.8万条评论围绕该词本义与当下市场用法展开争论。",
+      "focus": "争议不在虾的生物学，而在一个词的「本义」与「市面泛化后的售价含义」该如何处理。",
+      "consensus": "视频引发的争论中，各方都认可以下事实底座：基围虾本指珠江口基堤围水、靠潮汐纳入野生虾苗的养殖方式，非虾种名。",
+      "sides": [],
+      "gap": "「基围虾」作为商品名在市场监管或水产行业标准中是否有明确品种指向，可查全国水产标准化技术委员会对虾类商品名规范文件及市场监管总局相关标签标示规定。",
+      "reading": [
+        {
+          "reason": "梳理词义漂移与价格逻辑，给出可操作的购买判断",
+          "title": "深扒B站!语数外、物化生,最强中小学资源,都被我捞出来了 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/18679763613?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": {
+        "checked_at": "2026-12-08 09:14",
+        "published_at": "2026-12-08",
+        "query": "如何看视频博主 无穷小亮的科普日常 所讨论的 基围虾 问题 基围虾 作为商品名在市场监管或水产行业标准中是否有明确品种指向 可查全国水产标准化技术委员会对虾类…",
+        "source": "post.smzdm.com",
+        "status": "found",
+        "time_kind": "source_updated",
+        "title": "1.8 万条评论吵到知乎第一:「基围虾」根本不是一种虾_海鲜水产_什么值得买",
+        "url": "https://post.smzdm.com/p/az8zxdln/"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "你觉得漫威现在最大的问题，是剧本拉胯，还是选角、特效节奏跟不上大家期待？",
+      "question_url": "https://www.zhihu.com/question/2107159006787670549?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "inference",
+      "background": "该热榜问题由知乎提问发起，讨论《复联4》后漫威口碑与票房走弱的原因：是剧本、选角，还是特效与节奏。2025年三部新片全球票房均未跨过盈亏线，2026年《复联5》预售破亿但选角争议两极。",
+      "focus": "漫威衰退的主因究竟是剧本创意塌陷，还是选角与制作流程等系统性环节失灵，各方各执一端。",
+      "consensus": "各方都不否认《复联4》后漫威作品整体质量与观众信任下滑，也都不认为问题只出在演员个人能力上。",
+      "sides": [
+        {
+          "claim": "剧本越来越降智、角色脸谱化，深层是试映数据反向修改叙事，创意被系统性磨平，选角问题只是角色功能先于人物塑造的结果。",
+          "evidence": [
+            {
+              "excerpt": "假设一天看5个小时，那需要8天才能看完，假如一天的观看时长缩短至4小时，周期就会拉长到10天。",
+              "published_at": "2026-11-25",
+              "time_kind": "answer_updated",
+              "title": "你觉得漫威现在最大的问题,是剧本拉胯,还是选角、特效节奏跟不上大家期待? - 知乎",
+              "url": "https://www.zhihu.com/question/2107159006787670549/answer/2108814423116858368?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "漫威宇宙这个超级IP运行到现在，我认为它最大的问题是价值观。 它把精英救世主逻辑包装成了自由、正义与多元。",
+              "published_at": "2026-12-08",
+              "time_kind": "answer_updated",
+              "title": "你觉得漫威现在最大的问题,是剧本拉胯,还是选角、特效节奏跟不上大家期待? - 知乎",
+              "url": "https://www.zhihu.com/question/2107159006787670549/answer/2113484481277464718?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "剧本创作派"
+        },
+        {
+          "claim": "不是单个环节塌了，而是审美与主流观众脱节、角色魅力与故事质量双失，叠加高频产出挤压制作周期，整条生产链降级。",
+          "evidence": [
+            {
+              "excerpt": "但近年来，每一部都很拉，我去电影院看过《美队4》、《奇异博士2：疯狂多元宇宙》、《蚁人3：量子狂潮》、《惊奇队长2》…",
+              "published_at": "2026-12-04",
+              "time_kind": "answer_updated",
+              "title": "在当前阶段,一部漫威电影的核心立足点应该是什么? - 知乎",
+              "url": "https://www.zhihu.com/question/2111185705846007309/answer/2112150508001571821?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "漫威的问题不是某一个环节塌了，是整个生产链条降级了复联四是漫威影业票房号召力的极点，这个判断我现在依然不变。",
+              "published_at": "2026-12-06",
+              "time_kind": "answer_updated",
+              "title": "你觉得漫威最需要找回的,是角色魅力、故事质量,还是观众的信任? - 知乎",
+              "url": "https://www.zhihu.com/question/2111189104339547330/answer/2112698451708454632?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "产业链降级派"
+        }
+      ],
+      "gap": "需找漫威影业官方或凯文·费奇对试映修改机制、后期制作周期的公开说明，可查《帝国》杂志采访、迪士尼财报电话会记录及圣迭戈漫展漫威专场实录。",
+      "reading": [
+        {
+          "reason": "最系统拆解剧本、选角、特效三环节的因果链",
+          "title": "你觉得漫威现在最大的问题,是剧本拉胯,还是选角、特效节奏跟不上大家期待? - 知乎",
+          "url": "https://www.zhihu.com/question/2107159006787670549/answer/2108814423116858368?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "从制作链条角度给出整体性判断，可与前者对照",
+          "title": "你觉得漫威最需要找回的,是角色魅力、故事质量,还是观众的信任? - 知乎",
+          "url": "https://www.zhihu.com/question/2111189104339547330/answer/2112698451708454632?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    }
+  ]
+}
