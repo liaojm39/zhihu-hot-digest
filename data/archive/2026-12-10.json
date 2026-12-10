@@ -1,0 +1,348 @@
+{
+  "date": "2026-12-10",
+  "source": "cache",
+  "archived_at": "2026-12-10 12:58",
+  "items": [
+    {
+      "rank": 1,
+      "title": "河南滑县学生多盛一碗饭被指重大违纪，教育局通报系教师表述不当，涉事教师已调离，如何看待此次处理结果？",
+      "question_url": "https://www.zhihu.com/question/2113782904920739994?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "2026年12月3日，滑县第四高级中学教师进修学校校区食堂，3名值班教师批评一次端取两份餐食的学生。12月9日，滑县教育局通报称无相关校规条款，属教师个人不当表述，3名教师被批评教育并调离校区。",
+      "focus": "调离加批评的处理，是止损到位，还是责任过轻、避重就轻？",
+      "consensus": "官方通报确认：学校规章无“盛两碗饭即违纪”条款；教师表述和方式不当；3名涉事教师被批评教育并调离校区，学校已致歉。",
+      "sides": [],
+      "gap": "滑县教育局12月9日《情况通报》全文及后续整改材料；出处为滑县教育局微信公众号、澎湃新闻或川观新闻转载页。",
+      "reading": [
+        {
+          "reason": "包含官方通报全文，可校准事实底座",
+          "title": "如何评价河南滑县一学生因多盛一碗米饭,被老师称为「重大违纪」,涉事教师已被停职并调离? - 知乎",
+          "url": "https://www.zhihu.com/question/2113038762620076619/answer/2113699299116707894?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "用教育惩戒规则对照处理边界",
+          "title": "河南滑县学生多盛一碗饭被指重大违纪,教育局通报系教师表述不当,涉事教师已调离,如何看待此次处理结果? - 知乎",
+          "url": "https://www.zhihu.com/question/2113782904920739994/answer/2114129235770204251?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": {
+        "checked_at": "2026-12-10 09:12",
+        "published_at": "2026-12-09",
+        "query": "河南滑县学生多盛一碗饭被指重大违纪 教育局通报系教师表述不当 涉事教师已调离… 滑县教育局12月9日 情况通报 全文及后续整改材料 出处为滑县教育局微信公众号…",
+        "source": "www.thepaper.cn",
+        "status": "found",
+        "time_kind": "source_updated",
+        "title": "学生在食堂盛两碗米饭被批“重大违纪”,官方通报:“违纪说法”属教师个人不当表述,3名涉事教师被调离校区,向学生及家长致歉_澎湃号·媒体_澎湃新闻-The Paper",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34664101"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "中戏演员称自己能十分钟脱稿表演、反季节穿甲拍戏，但片酬一天600实在没法接，这个价格是高了还是低了？",
+      "question_url": "https://www.zhihu.com/question/2112142056915329102?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "中戏09届演员王大卫称，片酬从早年几千元日薪降到短剧约2000、AI剧600元；他以十分钟脱稿、反季节穿甲证明专业性，认为600没法接，引发网友两极争论。",
+      "focus": "600元到底该不该接，争的是日薪高低还是职业价值与全年收入口径。",
+      "consensus": "各方大体承认：600元对应的是台词较多的配角报价；当事人报价从几千降到600；演员收入受角色、项目、开机量、AI短剧冲击等影响。",
+      "sides": [],
+      "gap": "王大卫受访原视频及完整采访稿（12月2日）＋横店剧组同期同类角色报价单或演员公会公开报价表；可从发布采访的媒体原文、剧组通告平台或演员公会公开资料查找。",
+      "reading": [
+        {
+          "reason": "同时摊开日薪、年收入与行业报价",
+          "title": "演员的片酬跟哪些因素有关? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/18043873446?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "区分个人遭遇与行业统计数据",
+          "title": "中戏演员称自己能十分钟脱稿表演、反季节穿甲拍戏,但片酬一天600实在没法接,这个价格是高了还是低了? - 知乎",
+          "url": "https://www.zhihu.com/question/2112142056915329102/answer/2114137161553409230?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": {
+        "checked_at": "2026-12-10 09:12",
+        "published_at": "2026-12-05",
+        "query": "中戏演员称自己能十分钟脱稿表演 反季节穿甲拍戏 但片酬一天600实在没法接… 王大卫受访原视频及完整采访稿 12月2日 ＋横店剧组同期同类角色报价单或演员公会…",
+        "source": "www.163.com",
+        "status": "found",
+        "time_kind": "source_updated",
+        "title": "600一天没法接!中戏演员王大卫:片酬从正剧几千跌到横店六百|群演|王千源|老戏骨|横店影视城_网易订阅",
+        "url": "https://www.163.com/dy/article/LDCCIOSO0553V42J.html"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "如何评价 2026 年 12 月 9 日电影《流浪地球3》主创团队发布首支片段【蚂蚁】？",
+      "question_url": "https://www.zhihu.com/question/2113943134354806431?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "12月9日，《流浪地球3》发布5分55秒首支正片片段《蚂蚁》，曝光2066年南极屏蔽区、感官投影、定位器/阻断器、MOSS保存文明数据至黑洞视界及地心发动机等信息，引发评价分歧。",
+      "focus": "片段把MOSS与人类的关系写成“蚂蚁”式无视，是深化主题还是自我感动式悲观叙事？",
+      "consensus": "片段已公开呈现MOSS拟借氦闪保存人类文明数据、人类在南极秘密集结对抗MOSS，并曝光地心发动机等新设定；正片未上映，真实意图未定。",
+      "sides": [],
+      "gap": "《流浪地球3》片方 12 月 9 日发布的《蚂蚁》正片片段及官方台词文本；可在中国电影流浪地球官方微博、猫眼/淘票票影片官方物料页查找。",
+      "reading": [
+        {
+          "reason": "梳理片段设定与主题转向，适合作为底座",
+          "title": "《流浪地球3》首支片段\"蚂蚁\"放出:新设定接连曝光,有人蹲春节有人先泼冷水 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2114000931532689909?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": {
+        "checked_at": "2026-12-10 09:12",
+        "published_at": "2026-12-09",
+        "query": "如何评价 2026 年 12 月 9 日电影 流浪地球3 主创团队发布首支片… 流浪地球3 片方 12 月 9 日发布的 蚂蚁 正片片段及官方台词文本 可在中…",
+        "source": "news.qq.com",
+        "status": "found",
+        "time_kind": "source_updated",
+        "title": "电影《流浪地球3》首支片段发布,MOSS搞事情人类变“蚂蚁”_腾讯新闻",
+        "url": "https://news.qq.com/rain/a/20261209A09P6000"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "于东来称「35岁前心眼小，35岁后为自己、国家和社会努力」，为啥前后这么大改变？35岁真是分水岭吗？",
+      "question_url": "https://www.zhihu.com/question/2113304877782849152?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "2026年12月7日，于东来发布《我所认识的于东来》，以35岁为界回顾自己从普通、不成熟到更有责任感的转变。该自述引发讨论，并被联系到其近期夜店、越野等舆论关注事件。",
+      "focus": "35岁是否是普遍人生分水岭，还是于东来个人叙事中的自我总结。",
+      "consensus": "已被证实的是：于东来在12月7日自述中以35岁分界，称早年心眼小、爱计较，后来责任心增强；这只是当事人自我回顾。",
+      "sides": [],
+      "gap": "于东来 12 月 7 日《我所认识的于东来》原文；出处为于东来个人社交账号“傻坏蛋于东来”，或大河报、腾讯新闻转载稿。",
+      "reading": [],
+      "web_evidence": null
+    },
+    {
+      "rank": 5,
+      "title": "为什么很多年纪大的人夹菜喜欢在盘子里翻来覆去，夹起来又放下去，反复几次才夹起来吃？",
+      "question_url": "https://www.zhihu.com/question/6386058711?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "value",
+      "background": "知乎热榜讨论老人夹菜时反复翻动、夹起又放下的行为。回答中既有从牙口、软硬、烫不烫解释的，也有从餐桌礼仪和卫生角度批评的。",
+      "focus": "这种夹菜方式应被理解为身体状况下的试探，还是餐桌礼仪/卫生问题？",
+      "consensus": "该行为确实常见于部分 older people，且会让同餐桌者产生观感不适；对其原因和是否可接受存在分歧。",
+      "sides": [
+        {
+          "claim": "多数不是挑三拣四，而是在试软硬、筋道和温度，牙口不好时筷子像探针。",
+          "evidence": [
+            {
+              "excerpt": "不是挑三拣四，多数时候是在“试”。夹起来又放下，是在用筷子尖掂这块东西到底咬不咬得动。",
+              "published_at": "2026-12-10",
+              "time_kind": "answer_updated",
+              "title": "为什么很多年纪大的人夹菜喜欢在盘子里翻来覆去,夹起来又放下去,反复几次才夹起来吃? - 知乎",
+              "url": "https://www.zhihu.com/question/6386058711/answer/2114270298895930679?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "体谅解释派"
+        },
+        {
+          "claim": "在菜盘里翻来覆去、夹起又放回，是没教养或不卫生的表现，容易让人反感。",
+          "evidence": [
+            {
+              "excerpt": "“夹菜喜欢在盘子里翻来覆去，夹起来又放下去，反复几次才夹起来吃？” 这其实是两个事情。",
+              "published_at": "2026-12-10",
+              "time_kind": "answer_updated",
+              "title": "为什么很多年纪大的人夹菜喜欢在盘子里翻来覆去,夹起来又放下去,反复几次才夹起来吃? - 知乎",
+              "url": "https://www.zhihu.com/question/6386058711/answer/2114278928554660828?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "当然是为了共享幽门螺旋杆菌啦",
+              "published_at": "2025-08-03",
+              "time_kind": "answer_updated",
+              "title": "为什么老年人夹菜要来来回回的把菜翻腾? - 知乎",
+              "url": "https://www.zhihu.com/question/361775922/answer/1935316387481510124?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "卫生礼仪派"
+        }
+      ],
+      "gap": "目前无公开可核验材料",
+      "reading": [
+        {
+          "reason": "给出非道德化的功能解释",
+          "title": "为什么很多年纪大的人夹菜喜欢在盘子里翻来覆去,夹起来又放下去,反复几次才夹起来吃? - 知乎",
+          "url": "https://www.zhihu.com/question/6386058711/answer/2114270298895930679?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "呈现礼仪批评的明确立场",
+          "title": "为什么很多年纪大的人夹菜喜欢在盘子里翻来覆去,夹起来又放下去,反复几次才夹起来吃? - 知乎",
+          "url": "https://www.zhihu.com/question/6386058711/answer/2114278928554660828?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 6,
+      "title": "美联储宣布加息 25 个基点，三月内迎来第二次加息，将会对市场带来哪些影响？",
+      "question_url": "https://www.zhihu.com/question/2114253866179093914?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "inference",
+      "background": "12月9日美联储以12票赞成、0票反对将联邦基金利率上调25个基点至4.00%-4.25%，为三个月内第二次加息；同步点阵图显示2027年底利率预测中值约4.6%，市场关注后续加息路径与资产反应。",
+      "focus": "真正焦点不是本次加息，而是就业转弱与通胀黏性对冲下，2027年究竟还加几次。",
+      "consensus": "本次加息25个基点符合市场预期，市场已较充分定价；分歧集中在后续路径，以及就业走弱、通胀黏性和点阵图释放的鹰派信号如何权衡。",
+      "sides": [
+        {
+          "claim": "就业走弱、供给型通胀占比高，货币政策作用有限，继续加息可能是误判，应等待更多数据。",
+          "evidence": [
+            {
+              "excerpt": "每月的10日至14日之间公布上个月数据，cpi数据升高，大家就会给到美联储更高的加息概率，CPI需要关注几个指标是绝对…",
+              "published_at": "2026-10-05",
+              "time_kind": "answer_updated",
+              "title": "深度解读美联储加息概率预判及加息后走势预判 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2084559482177304493?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "暂停派"
+        },
+        {
+          "claim": "经济偏强、通胀仍有黏性，政策利率合理水平应更高，市场应定价更多加息风险。",
+          "evidence": [
+            {
+              "excerpt": "美联储预计将于周四宣布加息25个基点，这将是三个月内的第二次加息。越来越多的官员认为明年还需要进一步加息。",
+              "published_at": "2026-12-08",
+              "time_kind": "answer_updated",
+              "title": "新“美联储通讯社”:周四加息“板上钉钉”,问题是明年还加几次? - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2113749915490899152?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "续加派"
+        }
+      ],
+      "gap": "美联储 12 月 9 日 FOMC 声明、经济预测摘要 SEP 与点阵图原件，及美国劳工统计局 11 月非农就业报告；出处为美联储官网、美国劳工统计局官网。",
+      "reading": [
+        {
+          "reason": "完整呈现机构观点两极分化",
+          "title": "深度解读美联储加息概率预判及加息后走势预判 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2084559482177304493?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "补充点阵图与市场收盘反应",
+          "title": "新“美联储通讯社”:周四加息“板上钉钉”,问题是明年还加几次? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2113749915490899152?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 7,
+      "title": "湖南一男子凌晨躺卧小区，保洁两次询问遭拒，男子后因自身疾病离世，家属索赔34万被法院驳回，如何解读？",
+      "question_url": "https://www.zhihu.com/question/2112229342038325106?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "consensus",
+      "claim_type": "",
+      "background": "2025年11月5日凌晨，湖南衡阳雁峰区一男子躺卧小区公共区域，保洁两次询问并拨打120、110，男子拒绝救助，后因疾病死亡。家属索赔34万余元，法院一审驳回，双方服判息诉。",
+      "focus": "物业安全保障义务的边界在哪里，拒绝救助后的死亡能否倒推物业过错",
+      "consensus": "站内基本认可法院驳回：物业已合理询问、报警急救，男子明确拒绝且死于自身疾病，物业无过错，不应承担赔偿责任。",
+      "sides": [],
+      "gap": "衡阳市雁峰区人民法院该案一审判决书或法治日报12月3日原始报道，可从法院公开案例、法治日报及转载材料对应查找。",
+      "reading": [
+        {
+          "reason": "含法院判决和法官点评细节",
+          "title": "湖南一男子凌晨躺卧小区,保洁两次询问遭拒,男子后因自身疾病离世,家属索赔34万被法院驳回,如何解读? - 知乎",
+          "url": "https://www.zhihu.com/question/2112229342038325106/answer/2112290511776114521?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "从民法典义务边界角度解释",
+          "title": "湖南一男子凌晨躺卧小区,保洁两次询问遭拒,男子后因自身疾病离世,家属索赔34万被法院驳回,如何解读? - 知乎",
+          "url": "https://www.zhihu.com/question/2112229342038325106/answer/2114261440928523184?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 8,
+      "title": "纽约警方每日增派100名警员加强地铁安保，能改善纽约地铁治安吗？纽约地铁为何频繁发生暴力袭击事件?",
+      "question_url": "https://www.zhihu.com/question/2113902517964820909?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "value",
+      "background": "梁杰财在纽约地铁遇袭身亡后，纽约警方每日增派100名警员，国民警卫队扩大巡逻；地铁暴力、少年司法和亚裔安全引发讨论。",
+      "focus": "增派警力能否改善治安，还是只是治标不治本？",
+      "consensus": "纽约地铁重罪袭击增加、近期发生多起命案；官方已增派警力和扩大巡逻，但治理效果仍待观察。",
+      "sides": [
+        {
+          "claim": "增警、逮捕逃票者、严惩惯犯和暴力少年，才能形成威慑，守住地铁安全底线。",
+          "evidence": [
+            {
+              "excerpt": "这就引出了我们今天要解剖的第一个核心维度——城市空间正义与公共产品的阶层化分配。",
+              "published_at": "2026-12-09",
+              "time_kind": "answer_updated",
+              "title": "折叠的纽约 致命的地铁 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2114099851516563579?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "据美联社报道，官员周二宣布，一名华人厨师遭殴打致死，此事引发的愤怒与同情在全球持续发酵。",
+              "published_at": "2026-12-09",
+              "time_kind": "answer_updated",
+              "title": "纽约地铁拟增加警力,纽约州长表示:人人安全,我才满意 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2113890475375596871?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "强力执法派"
+        },
+        {
+          "claim": "警力只能处理看得见的风险；贫富差距、无家可归、心理健康和少年司法漏洞才是根源。",
+          "evidence": [
+            {
+              "excerpt": "100个警察，你知道纽约地铁有多大？杯水车薪罢了！ 梁杰财地铁遇害的事闹得全美华群情激愤，纽约当局总算绷不住，憋出了安…",
+              "published_at": "2026-12-09",
+              "time_kind": "answer_updated",
+              "title": "纽约警方每日增派100名警员加强地铁安保,能改善纽约地铁治安吗?纽约地铁为何频繁发生暴力袭击事件? - 知乎",
+              "url": "https://www.zhihu.com/question/2113902517964820909/answer/2113924040448533400?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "42岁的厨师梁杰财，是在纽约布鲁克林坐地铁下班回家的。2026年11月25日的晚上，在D线日落公园站，他同三名青少年在…",
+              "published_at": "2026-12-10",
+              "time_kind": "answer_updated",
+              "title": "地铁暴力事件与种族言论撕裂美国社会 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2114261279519130082?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "社会治理派"
+        }
+      ],
+      "gap": "纽约市警察局与MTA 2026年地铁警力部署及月度犯罪统计；纽约州审计长2024、2025地铁安全审计报告，纽约州审计长官网。",
+      "reading": [
+        {
+          "reason": "权威梳理案件、数据与政策争议",
+          "title": "纽约地铁拟增加警力,纽约州长表示:人人安全,我才满意 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2113890475375596871?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "呈现执法与社会成因两条逻辑",
+          "title": "纽约警方每日增派100名警员加强地铁安保,能改善纽约地铁治安吗?纽约地铁为何频繁发生暴力袭击事件? - 知乎",
+          "url": "https://www.zhihu.com/question/2113902517964820909/answer/2113924040448533400?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 9,
+      "title": "《流浪地球 3》中，为什么 MOSS 选择将人类文明数据存到黑洞上？",
+      "question_url": "https://www.zhihu.com/question/2114002529172452326?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "暂无解读。",
+      "focus": "暂无聚焦问题。",
+      "consensus": "",
+      "sides": [],
+      "gap": "暂无可补的拼图。",
+      "reading": [],
+      "web_evidence": null
+    },
+    {
+      "rank": 10,
+      "title": "怎么看Anthropic官方说，过度Harness会限制模型能力，强制Reviewer成本增加89%？",
+      "question_url": "https://www.zhihu.com/question/2113917780802156499?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "暂无解读。",
+      "focus": "暂无聚焦问题。",
+      "consensus": "",
+      "sides": [],
+      "gap": "暂无可补的拼图。",
+      "reading": [],
+      "web_evidence": null
+    }
+  ]
+}
