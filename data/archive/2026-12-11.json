@@ -1,0 +1,419 @@
+{
+  "date": "2026-12-11",
+  "source": "cache",
+  "archived_at": "2026-12-11 15:02",
+  "items": [
+    {
+      "rank": 1,
+      "title": "美众议员南希·梅斯主张对梁杰财案17岁嫌犯判死刑，特朗普、多位议员的发声会修改州法，判处嫌犯死刑吗？",
+      "question_url": "https://www.zhihu.com/question/2114319626448528728?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "梁杰财在纽约地铁遭未成年嫌疑人围殴致死，检方已对部分嫌疑人提出谋杀等指控。梅斯主张17岁嫌犯死刑，特朗普要求重判并推动少年司法改革，引发能否改法判死的疑问。",
+      "focus": "焦点不是情绪性声援，而是死刑主张能否越过州法、联邦宪法和程序边界。",
+      "consensus": "已被证实的部分：梅斯提出17岁嫌犯死刑主张；纽约州无有效死刑；联邦最高法院判例禁止对犯罪时未满18岁者执行死刑。",
+      "sides": [],
+      "gap": "纽约州议会 2026 年涉未成年人重罪追责或恢复死刑的法案文本及进展；纽约州议会法案数据库、布鲁克林地区检察官办公室案件公告。",
+      "reading": [
+        {
+          "reason": "拆分了特朗普与梅斯表态口径",
+          "title": "美众议员南希梅斯主张对梁杰财案17岁嫌犯判死刑,特朗普、多位议员的发声会修改州法,判处嫌犯死刑吗? - 知乎",
+          "url": "https://www.zhihu.com/question/2114319626448528728/answer/2114337648017928957?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "梳理州法、事后法和宪法三层障碍",
+          "title": "美国众议院全体起立,为梁杰财默哀,多名亚裔手持梁杰财黑白照片,为什么说「梁杰财全国行动日」很有必要? - 知乎",
+          "url": "https://www.zhihu.com/question/2114030240708220268/answer/2114337886120186512?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": {
+        "checked_at": "2026-12-11 09:12",
+        "published_at": "2026-12-10",
+        "query": "美众议员南希 梅斯主张对梁杰财案17岁嫌犯判死刑 特朗普 多位议员的发声会修… 纽约州议会 2026 年涉未成年人重罪追责或恢复死刑的法案文本及进展 纽约州议…",
+        "source": "www.sohu.com",
+        "status": "found",
+        "time_kind": "source_updated",
+        "title": "死刑与终生监禁!美国众议员的重罚主张,引发热议_梅斯_梁杰_嫌犯",
+        "url": "https://www.sohu.com/a/1112823146_120863305"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "中央经济工作会议在北京举行，部署2027年经济工作，有哪些重要信息值得关注？",
+      "question_url": "https://www.zhihu.com/question/2114424308470641755?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "inference",
+      "background": "12月9日至10日中央经济工作会议在北京举行，总结2026年经济工作、部署2027年工作。官方通稿发布后，站内围绕内需、就业、投资、房地产等表述变化展开不同解读。",
+      "focus": "真正值得回答的是：明年政策主线究竟是投资托底，还是内需就业优先下的结构转型？",
+      "consensus": "会议强调扩大内需和就业优先，财政更加积极有效、货币适度宽松，房地产要控增量去库存、稳住市场，这些均见于官方通稿。",
+      "sides": [
+        {
+          "claim": "出口明年难维持高增速，消费短期难起作用，房地产问题复杂，政策更可能依赖基建投资逆周期托底。",
+          "evidence": [
+            {
+              "excerpt": "同时稳住高校毕业生和农民工这些重点人群就业，另外还给灵活就业群体兜底，治理欠薪等等。 其实这些人群占比已经很高了。",
+              "published_at": "2026-12-11",
+              "time_kind": "answer_updated",
+              "title": "中央经济工作会议在北京举行,部署2027年经济工作,有哪些重要信息值得关注? - 知乎",
+              "url": "https://www.zhihu.com/question/2114424308470641755/answer/2114464778752095535?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "投资托底派"
+        },
+        {
+          "claim": "真正的增量在政策重心和表述顺序变化：内需、就业被置顶，财政重效能，房地产移入转型框架，不能简单等同强刺激。",
+          "evidence": [
+            {
+              "excerpt": "中央经济工作会议，26次提到“稳”字 12月9日至10日，中央经济工作会议在北京举行。",
+              "published_at": "2026-12-10",
+              "time_kind": "answer_updated",
+              "title": "如何解读中央经济工作会议提出的「加力稳就业、稳企业、稳市场、稳预期」,2027 年哪些政策值得期待? - 知乎",
+              "url": "https://www.zhihu.com/question/2114423545296189348/answer/2114453171930244737?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "内需转型派"
+        }
+      ],
+      "gap": "中央经济工作会议 12 月 10 日官方通稿全文；新华社、光明网转载的会议新闻稿，用于核对表述顺序和新增提法。",
+      "reading": [
+        {
+          "reason": "逐段对照通稿，辨析表述变化",
+          "title": "如何解读中央经济工作会议提出的「加力稳就业、稳企业、稳市场、稳预期」,2027 年哪些政策值得期待? - 知乎",
+          "url": "https://www.zhihu.com/question/2114423545296189348/answer/2114453171930244737?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "从投资视角梳理政策抓手",
+          "title": "中央经济工作会议将「培育和激发内需潜力」列为明年经济工作的第一个重大问题,释放了哪些信号? - 知乎",
+          "url": "https://www.zhihu.com/question/2114424191785235099/answer/2114452765577629847?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 3,
+      "title": "如何看待诉状披露 Dario 亲自批准BT下载盗版书库 LibGen，且追溯至 GPT-3 研发时期？",
+      "question_url": "https://www.zhihu.com/question/2114315371897436119?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "音乐出版商版权诉讼的修订诉状称，Dario Amodei承认批准通过Torrent获取LibGen数据，并追至GPT-3时期Books1、Books2命名。",
+      "focus": "诉状披露能否证明其明知盗版并参与掩盖，还是仅说明批准获取数据？",
+      "consensus": "已披露材料显示，Amodei承认讨论并批准Torrent获取LibGen；诉状称GPT-3论文曾将LibGen写作Books1、Books2。",
+      "sides": [],
+      "gap": "UMPG、Concord、ABKCO第三次修订起诉书及其中引用的requests for admission原文、GPT-3论文内部讨论记录，需到加州北区联邦地区法院案卷或PACER检索。",
+      "reading": [
+        {
+          "reason": "最集中披露诉状引用原文和诉讼节点",
+          "title": "罕见!Anthropic CEO承认亲手批准盗版,出版商索赔一亿美金 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2114477382774145805?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": {
+        "checked_at": "2026-12-11 09:12",
+        "published_at": "2026-12-10",
+        "query": "如何看待诉状披露 Dario 亲自批准BT下载盗版书库 LibGen 且追溯… UMPG Concord ABKCO第三次修订起诉书及其中引用的request…",
+        "source": "news.qq.com",
+        "status": "found",
+        "time_kind": "source_updated",
+        "title": "音乐出版商提交补充诉状,指控 Anthropic CEO 阿莫迪亲自批准下载盗版书籍用于 AI 训练_腾讯新闻",
+        "url": "https://news.qq.com/rain/a/20261210A0A1HB00"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "西安铁警通报「女子列车霸座自称养128个人」，扰乱公共交通工具秩序，已被行政拘留，这一处罚力度如何？",
+      "question_url": "https://www.zhihu.com/question/2114493683508835707?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "12月6日V1132次列车上，马某某霸占陈女士座位并拒不听劝，列车员改让陈女士换座。视频传播后，西安铁路公安处12月10日通报其已被行政拘留。",
+      "focus": "真正要判断的是：行拘是否有明确法律依据、情节依据和完整处罚信息支撑。",
+      "consensus": "已证实：官方通报确认霸座、不听劝阻、拒不让出，并认定构成扰乱公共交通工具上的秩序，已行政拘留；民法典规定旅客应按有效客票座位乘车。",
+      "sides": [],
+      "gap": "西安铁路公安处对马某某案的行政处罚决定书全文及作出日期，可向西安铁路公安处或铁路公安执法公开渠道查询，用以核对法条、拘留期限和情节认定。",
+      "reading": [
+        {
+          "reason": "指出通报缺法律要件和期限",
+          "title": "西安铁警通报「女子列车霸座自称养128个人」,扰乱公共交通工具秩序,已被行政拘留,这一处罚力度如何? - 知乎",
+          "url": "https://www.zhihu.com/question/2114493683508835707/answer/2114562328708527594?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "补充律师对拘留适用条件解释",
+          "title": "女子列车上霸座「我养活 128 人,你跟我讲平等?」拒不让座,列车员让被占座乘客换座,这种处理合理吗? - 知乎",
+          "url": "https://www.zhihu.com/question/2113641867124527318/answer/2113726927823546077?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": {
+        "checked_at": "2026-12-11 09:13",
+        "published_at": "2026-12-10",
+        "query": "西安铁警通报 女子列车霸座自称养128个人 扰乱公共交通工具秩序 已被行政拘… 西安铁路公安处对马某某案的行政处罚决定书全文及作出日期 可向西安铁路公安处或铁…",
+        "source": "www.163.com",
+        "status": "found",
+        "time_kind": "source_updated",
+        "title": "西安警方通报“女子列车上霸座自称养128个人”:马某某,行拘|客票|旅客|票款|承运人|列车员|列车车门|西安咸阳国际机场_网易订阅",
+        "url": "https://www.163.com/dy/article/LDQH888C055040N3.html"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "外卖大战最后的结果是以京东出局为收尾，那么是不是京东的战略转型失败了呢？",
+      "question_url": "https://www.zhihu.com/question/2111297818770010754?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "inference",
+      "background": "京东2025年2月高调入局外卖，以免佣金、百亿补贴、骑手五险一金抢份额；随后补贴退坡、份额回落，业务转向减亏与供应链。",
+      "focus": "京东外卖收缩，能否等同于京东整体战略转型失败，还是一次保主业的战术试错。",
+      "consensus": "京东外卖曾大额投入并快速起量，后补贴退坡、份额回落；业务转向减亏、提效和供应链。",
+      "sides": [
+        {
+          "claim": "外卖投入的意义在于唤醒用户、反击美团即时零售，并保住京东基本盘，不能算战略失败。",
+          "evidence": [
+            {
+              "excerpt": "保住了基本盘。 京东自营的次日达差点被美团即时零售30分钟达搞死，京东反击切入美团基本盘，并推出免佣金（限时）加职工交…",
+              "published_at": "2026-12-02",
+              "time_kind": "answer_updated",
+              "title": "外卖大战最后的结果是以京东出局为收尾,那么是不是京东的战略转型失败了呢? - 知乎",
+              "url": "https://www.zhihu.com/question/2111297818770010754/answer/2111572832534767295?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "奇怪，知乎上没有人点外卖吗？ 基本上半年前开始，很多外卖的价格都回归正常了。",
+              "published_at": "2026-11-30",
+              "time_kind": "answer_updated",
+              "title": "美团三季度扭亏为盈,王兴称外卖行业已走到拐点,后续竞争会有哪些具体调整? - 知乎",
+              "url": "https://www.zhihu.com/question/2109807149756966060/answer/2110782132956172989?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "挽尊派"
+        },
+        {
+          "claim": "外卖烧掉大量现金流却没换来份额，电商主业协同也未兑现，属于重大战略误判。",
+          "evidence": [
+            {
+              "excerpt": "王兴在最新一季财报电话会上说，外卖行业在第三季度到达了一个拐点：客单价同比明显回升；低价订单的占比环比持续下降。",
+              "published_at": "2026-11-30",
+              "time_kind": "answer_updated",
+              "title": "Q3财报:外卖战役下半场,份额趋稳,变数在哪? - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2110768441917547145?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "外卖业务的亏损直接打穿了集团层面的利润。 2025年第二、三、四季度，京东经营亏损分别为8.59亿元、10.51亿元…",
+              "published_at": "2026-08-18",
+              "time_kind": "answer_updated",
+              "title": "650亿烧出15%份额,重仓外卖的京东,丢掉时机 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2072985530195767922?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "失败派"
+        }
+      ],
+      "gap": "京东 2026 年第三季度财报及财报电话会记录（京东投资者关系网站）；市场监管总局《外卖平台补贴行为规范十条（征求意见稿）》（市场监管总局官网）",
+      "reading": [
+        {
+          "reason": "梳理投入、亏损和转向节点",
+          "title": "外卖大战一年,美团、阿里、京东三家亏掉上千亿,怎么看这一结果?未来的外卖市场可能是什么走向? - 知乎",
+          "url": "https://www.zhihu.com/question/2101998994679232334/answer/2102286759736485862?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 6,
+      "title": "字节内部全员信提出学习苹果、台积电，回归职能化管理，为何要这样调整？过去的事业部制不适合AI时代了吗？",
+      "question_url": "https://www.zhihu.com/question/2114033366697898064?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "consensus",
+      "claim_type": "",
+      "background": "12月8日字节发全员信调整组织：信息平台产品战略、研发、算法团队整合，梁汝波兼任Seed Model负责人。信中称过去偏事业部制是折中，现在要强化职能化、提升计算换智能效率。",
+      "focus": "这次调整究竟是纠偏重复建设，还是暴露大模型进度焦虑；事业部制是否仍有效。",
+      "consensus": "组织调整事实、汇报线变化、全员信关于职能化和跨产品复用的表述、CEO兼任Seed负责人基本无争议。",
+      "sides": [],
+      "gap": "梁汝波 12 月 8 日全员信全文；字节跳动官方渠道或媒体转载全文，用于核对“学习苹果、台积电”“职能化”等原话。",
+      "reading": [
+        {
+          "reason": "权威媒体梳理较完整，含原话与背景",
+          "title": "字节跳动就是一个大模型 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2114025266834040051?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 7,
+      "title": "男子上班时间取奶茶摔骨裂，申请工伤被拒，人社局称奶茶非「必需的基本生理需要」，有道理吗？该算工伤吗？",
+      "question_url": "https://www.zhihu.com/question/2114364810188084083?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "inference",
+      "background": "湖北人社公布案例：员工小董工作日下午下单奶茶，下楼取餐时在二楼楼梯踏空，足踝骨裂。其申请工伤被拒，理由包括奶茶不属必需基本生理需要。",
+      "focus": "工伤认定的关键，是“奶茶是否生理刚需”，还是“取奶茶是否与工作有因果”。",
+      "consensus": "小董受伤发生在工作时间和工作场所；人社局依据“三工”及“因工作原因”规则未予认定。",
+      "sides": [
+        {
+          "claim": "“必需基本生理需要”只是开放式列举；喝水、茶、奶茶都是补水方式，核心应考虑履职与伤害的因果关系。",
+          "evidence": [
+            {
+              "excerpt": "奶茶不属于\"必需的基本生理需要\"。就这个理由而言，人社局的工伤否定是欠斟酌的。",
+              "published_at": "2026-12-11",
+              "time_kind": "answer_updated",
+              "title": "男子上班时间取奶茶摔骨裂,申请工伤被拒,人社局称奶茶非「必需的基本生理需要」,有道理吗?该算工伤吗? - 知乎",
+              "url": "https://www.zhihu.com/question/2114364810188084083/answer/2114638737632187665?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "最近湖北人社披露的这起真实案例引发热议：员工小董主张这是为保持工作状态而解决「必需的基本生理需要」，申请工伤，人社局却…",
+              "published_at": "2026-12-10",
+              "time_kind": "answer_updated",
+              "title": "在办公室受伤,一定是工伤吗? - 知乎",
+              "url": "https://www.zhihu.com/question/476659145/answer/2114420773825819822?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "质疑认定派"
+        },
+        {
+          "claim": "奶茶更多满足心理、社交和口腹之欲，不属必须性、合理性、关联性兼具的生理刚需，取奶茶属个人消费。",
+          "evidence": [
+            {
+              "excerpt": "这当地人社局认定不构成工伤的理由看得简直让火冒三丈，按照这个标准，只有倒在工位上或者喝白水被呛伤才算工伤。",
+              "published_at": "2026-12-10",
+              "time_kind": "answer_updated",
+              "title": "男子上班时间取奶茶摔骨裂,申请工伤被拒,人社局称奶茶非「必需的基本生理需要」,有道理吗?该算工伤吗? - 知乎",
+              "url": "https://www.zhihu.com/question/2114364810188084083/answer/2114414993844323280?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "按照视频内容来看，人社局认为这种情况不是因工，为什么不是因工呢。",
+              "published_at": "2026-12-11",
+              "time_kind": "answer_updated",
+              "title": "男子上班时间取奶茶摔倒致足踝骨裂未被认定为工伤,判定依据是什么? - 知乎",
+              "url": "https://www.zhihu.com/question/2114423314697426883/answer/2114443228627874601?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "支持不认定派"
+        }
+      ],
+      "gap": "遂宁市或湖北当地人社部门《不予认定工伤决定书》原文，及人社部发〔2025〕62号《关于执行〈工伤保险条例〉若干问题的意见（三）》全文；可到当地人社局信息公开、人社部网站查找。",
+      "reading": [
+        {
+          "reason": "逐条解释意见三，能看清反方论证",
+          "title": "男子上班时间取奶茶摔骨裂,申请工伤被拒,人社局称奶茶非「必需的基本生理需要」,有道理吗?该算工伤吗? - 知乎",
+          "url": "https://www.zhihu.com/question/2114364810188084083/answer/2114638737632187665?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "完整呈现人社局认定逻辑",
+          "title": "男子上班时间取奶茶摔倒致足踝骨裂未被认定为工伤,判定依据是什么? - 知乎",
+          "url": "https://www.zhihu.com/question/2114423314697426883/answer/2114443228627874601?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 8,
+      "title": "2026 珠海航展的「机器狼」进化到什么程度了？挂载的武器是实装还是展示？离形成战斗力还有多远？",
+      "question_url": "https://www.zhihu.com/question/2113000288047125533?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "2026珠海航展展出机器狼、无人自主排、机器虎等无人装备。公开介绍称其从单体智能走向群体、小体系智能，可挂载多类武器，但实战化程度仍需材料确认。",
+      "focus": "真正缺的是官方对武器实装、试验状态和战斗力形成的明确口径。",
+      "consensus": "已较明确的是：航展展出了机器狼与无人装备体系，公开口径提到视觉识别、雷达感知、武器控制载荷及自动步枪、火箭筒、小导弹等适配能力。",
+      "sides": [],
+      "gap": "中国兵器工业集团或央视军事关于机器狼武器实装状态的展台说明、2026年3月央视机器狼批量生产/演练报道、商务部海关总署2026年第63号公告；出处：央视军事、中国兵器工业集团、商务部/海关总署公告。",
+      "reading": [
+        {
+          "reason": "含无人自主排官方展台口径",
+          "title": "刚看到珠海航展「机器狼」的新闻,这是一款怎样的武器?未来的无人作战会变成啥样? - 知乎",
+          "url": "https://www.zhihu.com/question/3830542886/answer/28693490497?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "梳理迭代与实战化边界",
+          "title": "时代真变了!“机器狗”升级“机器狼”无人作战小队首次亮相珠海 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/6599040374?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 9,
+      "title": "标榜「全网唯一真吃」的吃播博主邓炫疯，被线下粉丝拍到假吃铁证，你怎么看吃播行业屡禁不止的「假吃」乱象？",
+      "question_url": "https://www.zhihu.com/question/2113569864786957188?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "邓炫疯以“真吃”和大胃挑战为卖点，粉丝称线下拍到其咀嚼后吐回盘中。其回应称正在取证、会交代清楚，但尚未正面解释吐食画面。",
+      "focus": "路人视频能否坐实“假吃”，以及平台、法律如何认定",
+      "consensus": "已被证实的是：粉丝发布疑似吐食画面，引发争议；博主称正在取证；其账号掉粉并开启防打扰模式。",
+      "sides": [],
+      "gap": "邓炫疯 12 月 7 日完整回应及取证材料；平台处置记录与监管结论，可能出自其社交账号、抖音公告、市场监管或网信部门通报",
+      "reading": [
+        {
+          "reason": "区分事实与情绪，补充法律框架",
+          "title": "标榜「全网唯一真吃」的吃播博主邓炫疯,被线下粉丝拍到假吃铁证,你怎么看吃播行业屡禁不止的「假吃」乱象? - 知乎",
+          "url": "https://www.zhihu.com/question/2113569864786957188/answer/2113733637384544809?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "梳理法律责任和证据边界",
+          "title": "号称全网唯一真吃!百万粉吃播网红被偷拍到假吃:吃了吐,吐了吃… - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2113231761253589787?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 10,
+      "title": "怎样看待泰山挑山工抬3000斤变压器上南天门这件事？",
+      "question_url": "https://www.zhihu.com/question/2113635062289847234?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "value",
+      "background": "12月3日前后，数十名挑山工沿泰山中天门至南天门盘道，冒雨将约1.5吨变压器抬上山，视频引发围观。讨论集中在为何不用直升机、无人机、索道，以及人力搬运是否应被接受。",
+      "focus": "在山路、安全和成本约束下，人力抬运是现实最优，还是不该再让劳动者承担高危重活？",
+      "consensus": "变压器约1.5吨，经中天门至南天门盘道由挑山工抬运；常规无人机、索道、大型机械和直升机均被讨论为受限方案。",
+      "sides": [
+        {
+          "claim": "山路狭窄、气流复杂、索道和无人机载重受限，直升机成本高且风险大，人力在安全和经济上更可落地。",
+          "evidence": [
+            {
+              "excerpt": "2、 如何评价minimax M4登顶国模sota，前端能力比肩opus5.5，算是有力反驳了蒸馏论吗？",
+              "published_at": "2026-12-11",
+              "time_kind": "answer_updated",
+              "title": "美联储宣布加息 25 个基点,三月内迎来第二次加息;MiniMax M4 登顶国模 SOTA,参与知乎「一起证明哥德巴赫猜想」行动;泰山挑山工雨中抬 1.5 吨变压器上山引关注|早报 20261211 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2114426074360815626?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "先看直升机。它看起来最直接，吊起来就走。但山区吊装用的H125，飞行费一小时就要3万到5万元，调机、保险还得另算。",
+              "published_at": "2026-12-08",
+              "time_kind": "answer_updated",
+              "title": "数十名挑山工合力抬 1.5 吨变压器沿泰山陡峭石阶上山,这项作业有哪些难点?有更好的运输方式吗? - 知乎",
+              "url": "https://www.zhihu.com/question/2112185248595366780/answer/2113633089599623755?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "现实可行派"
+        },
+        {
+          "claim": "即便人力可落地，也不应只赞美吃苦耐劳；应追问高龄劳动者、安全责任、劳动保障和五年十年后的供给。",
+          "evidence": [
+            {
+              "excerpt": "1、无人机没有能承载这么重的。 当前民用及工业级无人机的有效载荷普遍在几十公斤量级，大型多旋翼物流无人机也多在数百公斤…",
+              "published_at": "2026-12-10",
+              "time_kind": "answer_updated",
+              "title": "怎样看待泰山挑山工抬3000斤变压器上南天门这件事? - 知乎",
+              "url": "https://www.zhihu.com/question/2113635062289847234/answer/2114460455792010165?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "3000斤，假设每个人扛100斤，也得30个人，但是不可能一直扛着不歇。所以要么经常换人，要么抬一段就放下休息。",
+              "published_at": "2026-12-08",
+              "time_kind": "answer_updated",
+              "title": "数十名挑山工合力抬 1.5 吨变压器沿泰山陡峭石阶上山,这项作业有哪些难点?有更好的运输方式吗? - 知乎",
+              "url": "https://www.zhihu.com/question/2112185248595366780/answer/2113644909500671826?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "劳动保障派"
+        }
+      ],
+      "gap": "此次搬运施工方案或运输评估文件，含人力费用、风险控制和替代方案比较；可能出处：泰山景区管委会、供电改造项目公告或施工方公开材料。",
+      "reading": [
+        {
+          "reason": "把问题从感动转到劳动保障",
+          "title": "怎样看待泰山挑山工抬3000斤变压器上南天门这件事? - 知乎",
+          "url": "https://www.zhihu.com/question/2113635062289847234/answer/2114460455792010165?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "集中比较人力与机械成本",
+          "title": "数十名挑山工合力抬 1.5 吨变压器沿泰山陡峭石阶上山,这项作业有哪些难点?有更好的运输方式吗? - 知乎",
+          "url": "https://www.zhihu.com/question/2112185248595366780/answer/2113633089599623755?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    }
+  ]
+}
