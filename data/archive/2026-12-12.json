@@ -1,0 +1,412 @@
+{
+  "date": "2026-12-12",
+  "source": "cache",
+  "archived_at": "2026-12-12 15:00",
+  "items": [
+    {
+      "rank": 1,
+      "title": "如何评价OpenAI 发布的 GPT-6.3 Astra？",
+      "question_url": "https://www.zhihu.com/question/2114922307508494984?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "impression",
+      "background": "OpenAI 于 12 月 12 日发布 GPT-6.3 Astra，称其提升编程、视觉与专业工作表现，并加入原生音视频理解、持续模式和三倍额度。站内围绕它是否真正改善上代“不说人话”、防御性过强和综合能力问题展开评价分歧。",
+      "focus": "GPT-6.3 Astra 的到来，是实质修复上代短板，还是营销与观感驱动下的局部改善？",
+      "consensus": "多方都提到三倍额度、API 价格不变、原生音视频理解、持续模式，以及上代 Astra 曾因“不说人话”、防御性或体验古怪被吐槽。",
+      "sides": [
+        {
+          "claim": "6.3 最大变化是终于说人话、防御性下降，网页、写作、审美和协作体验明显改善，部分场景已接近或超过竞品。",
+          "evidence": [
+            {
+              "excerpt": "其实 6.2 Sol 我已经非常满意了。最近让他做一些网页的自动化工作，我给他的指令是得要慢一点，每个点击之间的间隔起…",
+              "published_at": "2026-12-12",
+              "time_kind": "answer_updated",
+              "title": "如何评价OpenAI 发布的 GPT-6.3 Astra? - 知乎",
+              "url": "https://www.zhihu.com/question/2114922307508494984/answer/2115006991802409782?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "被吐槽了这么久，OpenAI 终于想开了把这个问题对齐了，之前喜欢疯狂写门禁和防御性回答的问题太难顶了，而且特别喜欢纠…",
+              "published_at": "2026-12-12",
+              "time_kind": "answer_updated",
+              "title": "怎么看GPT 6.3 Astra终于不再「不等于」「不意味着」,官方甚至接受部分指标下降来修这个问题? - 知乎",
+              "url": "https://www.zhihu.com/question/2114996282133582403/answer/2115001007453255265?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "修复派"
+        },
+        {
+          "claim": "跑分并未全面领先，部分指标下降；成本优势、单项能力和真实工作交付要分开看，不能据体验就认定全面超越。",
+          "evidence": [
+            {
+              "excerpt": "就在刚刚，GPT-6.3 Astra正式发布！ OpenAI官方第一句话就火药味拉满：「它能端到端做出以往任何模型都做…",
+              "published_at": "2026-12-12",
+              "time_kind": "answer_updated",
+              "title": "OpenAI新王GPT-6.3 Astra震撼发布!大幅超越Fable 5.2 ,成本仅为1/10 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2114998191489929718?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "推理性价比突出：在日常工作常用的“中等”推理强度下，GPT-6.3 Astra在AA Intelligence Ind…",
+              "published_at": "2026-12-12",
+              "time_kind": "answer_updated",
+              "title": "OpenAI发布旗舰模型GPT-6.3 Astra,付费用户额度提升3倍 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2114957822094005938?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "审慎派"
+        }
+      ],
+      "gap": "OpenAI 12 月 12 日 GPT-6.3 Astra System Card、发布公告及 Artificial Analysis 同日评测。",
+      "reading": [
+        {
+          "reason": "集中呈现强体验派理由",
+          "title": "怎么看GPT 6.3 Astra终于不再「不等于」「不意味着」,官方甚至接受部分指标下降来修这个问题? - 知乎",
+          "url": "https://www.zhihu.com/question/2114996282133582403/answer/2115001007453255265?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "拆解指标下降与语气权衡",
+          "title": "OpenAI发布旗舰模型GPT-6.3 Astra,付费用户额度提升3倍 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2114957822094005938?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 2,
+      "title": "B站因电诈问题被约谈，被指反诈主体责任落实不力、涉诈风险持续外溢，什么情况？诈骗分子是如何实施诈骗的？",
+      "question_url": "https://www.zhihu.com/question/2114786999534215368?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "12月11日，上海市通信管理局针对B站反诈主体责任落实不力、涉诈风险外溢问题开展现场检查，并会同上海警方反诈中心约谈平台，责令限期整改。",
+      "focus": "平台反诈责任为何被认定不到位，以及涉诈风险具体如何外溢。",
+      "consensus": "官方已确认B站被约谈并责令限期整改；监管要求涉及主体责任、风控、App/小程序核验和线索响应。",
+      "sides": [],
+      "gap": "上海市通信管理局 12月11日约谈通报及现场检查问题清单；工信部官网、上海市通信管理局官网。另缺警方披露的B站引流涉诈典型案例；上海市公安局官网、公安部反诈通报。",
+      "reading": [
+        {
+          "reason": "指出监管未披露案例数量和期限",
+          "title": "哔哩哔哩因电信网络诈骗问题被约谈,诈骗引流一般会以哪些形式存在?UGC 社区做好反诈有哪些现实难点? - 知乎",
+          "url": "https://www.zhihu.com/question/2114776975659234314/answer/2114871948366836104?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "补充警方案例和引流手法",
+          "title": "哔哩哔哩因电信网络诈骗问题被约谈,诈骗引流一般会以哪些形式存在?UGC 社区做好反诈有哪些现实难点? - 知乎",
+          "url": "https://www.zhihu.com/question/2114776975659234314/answer/2114864238078575338?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": {
+        "checked_at": "2026-12-12 09:12",
+        "published_at": "2026-12-11",
+        "query": "B站因电诈问题被约谈 被指反诈主体责任落实不力 涉诈风险持续外溢 什么情况… 上海市通信管理局 12月11日约谈通报及现场检查问题清单 工信部官网 上海市通信…",
+        "source": "www.thepaper.cn",
+        "status": "found",
+        "time_kind": "source_updated",
+        "title": "B站被约谈_澎湃号·媒体_澎湃新闻-The Paper",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34677593"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "网红因质疑老人是假乞丐，喂其三包西梅汁致腹泻并录下全程，该行为需承担哪些责任？",
+      "question_url": "https://www.zhihu.com/question/2114125055009485037?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "网红博主以揭穿假乞丐为由，让疑似乞讨老人连喝三包西梅汁后出现腹泻，并拍摄发布。抖音通报称相关内容宣扬可能造成人身伤害，已下架并禁言账号。",
+      "focus": "真正要追问的是：老人是否受伤、是否假乞讨，以及责任能否从平台处置推进到法定追责。",
+      "consensus": "已被证实的是：平台认定该内容宣扬可能给他人造成人身伤害，违规内容下架，账号被禁言。",
+      "sides": [],
+      "gap": "老人伤情鉴定结果及公安机关是否立案调查的材料，可能出自警方通报、受案回执或司法鉴定意见书；老人是否假乞讨的核查结论，可能出自救助管理站、民警或城管处置记录。",
+      "reading": [
+        {
+          "reason": "平台通报和核心事实最权威",
+          "title": "网红因质疑老人是假乞丐,喂其三包西梅汁致腹泻并录下全程,该行为需承担哪些责任? - 知乎",
+          "url": "https://www.zhihu.com/question/2114125055009485037/answer/2114354820735840733?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": {
+        "checked_at": "2026-12-12 09:12",
+        "published_at": "2026-12-11",
+        "query": "网红因质疑老人是假乞丐 喂其三包西梅汁致腹泻并录下全程 该行为需承担哪些责任 老人伤情鉴定结果及公安机关是否立案调查的材料 可能出自警方通报 受案回执或司法鉴…",
+        "source": "m.163.com",
+        "status": "found",
+        "time_kind": "source_updated",
+        "title": "网红试探乞讨老人喂3包西梅汁,这不是打假,而是纯粹的恶|乞讨|宣扬|打假|普通人|网红|老人|腹泻|西梅汁_手机网易网",
+        "url": "https://m.163.com/news/article/LDS07TGB0553IGK9.html"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "娄底南站一乘客衣服被夹遭高铁拖行，广铁称其系上错车后强行下车所致，为何车门夹住异物后列车仍能启动？",
+      "question_url": "https://www.zhihu.com/question/2114851970754406134?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "12月11日13时许，娄底南站2站台一旅客外套被车门夹住并遭拖行。广铁称其上错车后强行下车，工作人员救助，旅客未受伤。",
+      "focus": "真正的悬念是车门防夹系统为何未阻止发车，以及现场复核是否到位。",
+      "consensus": "已被证实的是：官方通报确认旅客上错车后强行下车，外套被夹；工作人员上前帮助，旅客未受伤。",
+      "sides": [],
+      "gap": "广铁集团长沙南火车站12月11日情况说明原文、娄底南站站台监控和车载视频、车门状态日志；出处为广铁集团长沙南火车站官方微博、12306通报及铁路公安/车站调查记录。",
+      "reading": [
+        {
+          "reason": "包含官方情况说明全文",
+          "title": "娄底南站一乘客衣服被夹遭高铁拖行,广铁称其系上错车后强行下车所致,为何车门夹住异物后列车仍能启动? - 知乎",
+          "url": "https://www.zhihu.com/question/2114851970754406134/answer/2114878411273458584?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "补充现场视频和目击者细节",
+          "title": "衣服被夹遭高铁拖行,目击者称不少人上错车 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2114910923311813267?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": {
+        "checked_at": "2026-12-12 09:13",
+        "published_at": "2026-12-11",
+        "query": "娄底南站一乘客衣服被夹遭高铁拖行 广铁称其系上错车后强行下车所致 为何车门夹… 广铁集团长沙南火车站12月11日情况说明原文 娄底南站站台监控和车载视频 车门…",
+        "source": "www.sohu.com",
+        "status": "found",
+        "time_kind": "source_updated",
+        "title": "官方通报“女子衣服被高铁车门夹住”_列车_娄底_南站",
+        "url": "https://www.sohu.com/a/1113644833_100116740"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "鲁比奥被曝 2027 年初可能为参选总统卸任国务卿，如何看待他的选择？",
+      "question_url": "https://www.zhihu.com/question/2114736280449970937?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "中期选举后共和党败选，党内围绕2028候选人和路线重新布局。鲁比奥被列为潜在人选，但已被报道否认离职参选计划。",
+      "focus": "鲁比奥是否真的准备2027年初卸任参选，还是匿名爆料与政治解读？",
+      "consensus": "已被证实的是：鲁比奥否认将离开特朗普政府转竞选总统；他也被列为2028潜在共和党人选。",
+      "sides": [],
+      "gap": "《纽约时报》11月5日关于鲁比奥Consider leaving报道原文及白宫/国务院当日回应记录，可在《纽约时报》网站、白宫简报档案、国务院新闻发布记录查询。",
+      "reading": [
+        {
+          "reason": "提供鲁比奥本人否认口径",
+          "title": "万斯把话挑明了 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2109194829288756909?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "交代中期选举后2028布局背景",
+          "title": "美国中期选举,10个严重后果 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2101948433355497571?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 6,
+      "title": "王力宏将把本周演唱会收益捐给梁杰财家人，谷爱凌捐款超11万美元，公众人物这样的声援能带来哪些影响？",
+      "question_url": "https://www.zhihu.com/question/2113929348256359555?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "value",
+      "background": "梁杰财在纽约遇袭身亡后，GoFundMe募捐迅速超过千万美元，谷爱凌、王力宏等公众人物捐款或发声，舆论围绕声援方式和边界持续争论。",
+      "focus": "公众人物捐钱发声是必要声援，还是会被舆论压力、攀比和流量裹挟？",
+      "consensus": "梁杰财已因头部钝力创伤并发症被认定为他杀；其家属募捐页面获大量捐款，多名公众人物已捐款或发声。",
+      "sides": [
+        {
+          "claim": "公众人物有影响力，捐款发声能表达同情、推动关注案件和亚裔安全议题，不应被苛责。",
+          "evidence": [
+            {
+              "excerpt": "王力宏可能才是那个刷新记录的王者 王力宏真是值得称赞， 他不是跟风捐款，而是不仅给梁的家人捐款，还会捐给勇于青少年成长…",
+              "published_at": "2026-12-09",
+              "time_kind": "answer_updated",
+              "title": "王力宏将把本周演唱会收益捐给梁杰财家人,谷爱凌捐款超11万美元,公众人物这样的声援能带来哪些影响? - 知乎",
+              "url": "https://www.zhihu.com/question/2113929348256359555/answer/2113952395109594724?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "谷爱凌被骂这事我一开始也不太懂，逼着人家明星捐钱发声，那不是道德绑架吗？ 但是在了解之后，确实挺对她失望的。",
+              "published_at": "2026-12-09",
+              "time_kind": "answer_updated",
+              "title": "在美遇害的中国公民梁杰财已获捐 630 多万美元,杨紫琼吴彦祖相继发声,怎么看待海外华人的集体声援? - 知乎",
+              "url": "https://www.zhihu.com/question/2113667863542351746/answer/2113954917106837057?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "肯定声援"
+        },
+        {
+          "claim": "募捐已远超应急需要，名人带节奏、逼捐和捐款攀比会让善意变味，甚至给家属带来风险。",
+          "evidence": [
+            {
+              "excerpt": "他是对的，gofundme捐款已经远远超过梁家人的需要了，演唱会他的收益几十万应该有，如果能加强当地教育工作（例如和t…",
+              "published_at": "2026-12-10",
+              "time_kind": "answer_updated",
+              "title": "王力宏将把本周演唱会收益捐给梁杰财家人,谷爱凌捐款超11万美元,公众人物这样的声援能带来哪些影响? - 知乎",
+              "url": "https://www.zhihu.com/question/2113929348256359555/answer/2114227386166388221?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "警惕变味"
+        }
+      ],
+      "gap": "GoFundMe“Help LIANG jiecai's Family After the Brutal Brooklyn Subway”页面12月9日后的目标调整记录、提款与受益人绑定信息。",
+      "reading": [
+        {
+          "reason": "梳理募捐失控与资金透明疑点",
+          "title": "孙宇晨向梁杰财家属捐款15万美元,捐款2万美元的赵长鹏称有人“捐款攀比” - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2114037867366330897?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "呈现谷爱凌声援争议的两边理由",
+          "title": "840万美元的善意,也换不回一个梁杰财 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2114109768637929135?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 7,
+      "title": "女子雨夜驾车在高速上逆行近 50 公里，车速飙至 136 km/h，最终获刑三年，如何从法律角度解读？",
+      "question_url": "https://www.zhihu.com/question/2114745933741168027?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "consensus",
+      "claim_type": "",
+      "background": "2026年4月，湖南娄底女子因情感纠纷联系前男友遭拒后驾车进入沪昆高速，雨夜掉头逆行近50公里，最高时速136公里。法院以以危险方法危害公共安全罪判三年，二审维持。",
+      "focus": "未造成伤亡的高速长距离逆行为何构成以危险方法危害公共安全罪。",
+      "consensus": "站内基本认同：雨夜、高速、远光灯、长距离高速逆行叠加，已对不特定多数人形成现实危险；刑罚依据主要是刑法第一百一十四条。",
+      "sides": [],
+      "gap": "娄星区人民检察院 12月3日发布的该案通报，或法院一审、二审判决书；可在娄星区人民检察院官网、湖南法治报报道、中国裁判文书网检索。",
+      "reading": [
+        {
+          "reason": "提供高速醉驾逆行定罪的裁判要旨",
+          "title": "女子雨夜驾车在高速上逆行近 50 公里,车速飙至 136 km/h,最终获刑三年,如何从法律角度解读? - 知乎",
+          "url": "https://www.zhihu.com/question/2114745933741168027/answer/2114787564414562447?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "列明案例编号和关联法条",
+          "title": "知乎热榜2026-12-12 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2115000721989031685?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 8,
+      "title": "纽约游民入室杀害62岁华裔妇女，为何纽约作为世界级城市，接连被曝出极为恶劣的针对华裔暴力事件？",
+      "question_url": "https://www.zhihu.com/question/2114356895775584847?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "value",
+      "background": "纽约近日多起针对亚裔/华裔暴力事件引发关注：梁杰财地铁遇害后，华裔美甲店主遭辱骂殴打，另有亚裔在地铁站被持棍威胁；检方升级部分指控，仇恨犯罪认定仍有争议。",
+      "focus": "暴力频发应归因于司法纵容、族群政治，还是华裔组织度与政治参与不足",
+      "consensus": "多起暴力事件发生、梁杰财死亡及部分嫌疑人指控升级受到关注；仇恨犯罪认定和治理原因仍有争议。",
+      "sides": [
+        {
+          "claim": "恶性案件频发与保释、少年司法和法官宽慰嫌犯有关，规则过度保护施暴者，未能形成震慑。",
+          "evidence": [
+            {
+              "excerpt": "这案子就是惯犯放出来接着作恶。 那人三个月惹了五桩事，纵火、偷东西、藏赃物，按早该盯紧，结果保释来保释去，前脚刚放，后…",
+              "published_at": "2026-12-12",
+              "time_kind": "answer_updated",
+              "title": "纽约游民入室杀害62岁华裔妇女,为何纽约作为世界级城市,接连被曝出极为恶劣的针对华裔暴力事件? - 知乎",
+              "url": "https://www.zhihu.com/question/2114356895775584847/answer/2114992662600337380?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "1869年5月10日铁路通车当天，现场锣鼓喧天，政客剪彩，资本家举香槟。可翻遍美国所有官方合影，你找不到一张华工面孔。",
+              "published_at": "2026-12-08",
+              "time_kind": "answer_updated",
+              "title": "华裔店主商店遭暴力袭击,袭击者大喊种族主义口号,纽约连续数天发生针对华裔暴力事件,问题出在哪? - 知乎",
+              "url": "https://www.zhihu.com/question/2113625135760668266/answer/2113648052095431048?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "司法纵容派"
+        },
+        {
+          "claim": "华裔长期原子化、不抱团、政治参与和捐款不足，难以形成威慑与议程影响力。",
+          "evidence": [
+            {
+              "excerpt": "这次梁厨师被害后，最大的个人单笔捐赠来自韩国人。到目前为止，妈母打你没有表示、左霉也没有感情叙事，唯一说要打击此次袭击…",
+              "published_at": "2026-12-08",
+              "time_kind": "answer_updated",
+              "title": "华裔店主商店遭暴力袭击,袭击者大喊种族主义口号,纽约连续数天发生针对华裔暴力事件,问题出在哪? - 知乎",
+              "url": "https://www.zhihu.com/question/2113625135760668266/answer/2113761053087641844?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "群体政治派"
+        }
+      ],
+      "gap": "布鲁克林地区检察官办公室12月7日发布会记录及纽约州司法行为委员会请愿书，可查仇恨犯罪认定、少年司法处置与法官审查诉求",
+      "reading": [
+        {
+          "reason": "较权威梳理多起案件与官方回应",
+          "title": "华裔店主商店遭暴力袭击,袭击者大喊种族主义口号,纽约连续数天发生针对华裔暴力事件,问题出在哪? - 知乎",
+          "url": "https://www.zhihu.com/question/2113625135760668266/answer/2114017289125229475?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "补充地铁治安数据与仇恨犯罪边界",
+          "title": "梁杰财在纽约地铁遇害后,又有两名亚裔遇袭事件曝光,纽约亚裔为何频频成为暴力袭击目标?暴露出哪些问题? - 知乎",
+          "url": "https://www.zhihu.com/question/2113897073355649356/answer/2114948337816303148?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 9,
+      "title": "瑞幸前员工反映被开除后因工时未满 600 小时，自费买的工服无法报销，这一规定合理吗？",
+      "question_url": "https://www.zhihu.com/question/2114798773910229572?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "consensus",
+      "claim_type": "",
+      "background": "12月10日苏州一名前瑞幸咖啡师称被辞退后，因工时未满600小时，自费购买的工服无法报销。多位前员工及门店招聘信息证实存在工时门槛，客服称以门店情况为准。",
+      "focus": "工服是否属上岗必需装备，600小时报销门槛能否成立",
+      "consensus": "多位前员工、门店及招聘信息均显示工服需自费购买，满600工时后补贴；律师认为工服属履职必要物品，转嫁成本及辞退后拒报销合法性存疑。",
+      "sides": [],
+      "gap": "当事门店入职协议/员工手册中工服购买与600小时补贴条款，及瑞幸咖啡（郑州）有限公司公开电话核实记录；可向瑞幸门店、招聘公告、大河报报道中寻找。",
+      "reading": [
+        {
+          "reason": "含门店核实、招聘信息和律师解读",
+          "title": "用人单位要求自行购买工服不报销是合法的吗? - 知乎",
+          "url": "https://www.zhihu.com/question/629353249/answer/3280846258?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 10,
+      "title": "体制内，为什么领导老是反复强调节假日注意事项？",
+      "question_url": "https://www.zhihu.com/question/2089005791168808616?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "inference",
+      "background": "围绕节前反复强调节假日注意事项，站内回答形成两类解释：一类强调风险前置、追责连带和履职留痕；另一类强调形式主义、避责表演和对基层休息时间的侵占。",
+      "focus": "节前反复提醒究竟是必要风控，还是避责式形式主义？",
+      "consensus": "节假日确实存在纪律、安全、值班、酒驾、网络发言等风险，单位也会在节前部署提醒。",
+      "sides": [
+        {
+          "claim": "节假日风险高发，领导强调是为打预防针、留痕免责、避免一岗双责连带追责。",
+          "evidence": [
+            {
+              "excerpt": "讲件真事。 二十多年前，某县花了6000万邀请很多一线明星搞了一场声势浩大的演出。 按规矩必须县委县政府过会。",
+              "published_at": "2026-12-12",
+              "time_kind": "answer_updated",
+              "title": "体制内,为什么领导老是反复强调节假日注意事项? - 知乎",
+              "url": "https://www.zhihu.com/question/2089005791168808616/answer/2114751005443233138?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "领导反复讲的那些话，真正要覆盖的人不是坐在会议室里的你。 平时单位是个闭环。",
+              "published_at": "2026-12-12",
+              "time_kind": "answer_updated",
+              "title": "体制内,为什么领导老是反复强调节假日注意事项? - 知乎",
+              "url": "https://www.zhihu.com/question/2089005791168808616/answer/2114980031948657609?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "风控免责派"
+        },
+        {
+          "claim": "反复强调、查岗值班多是层层避责和政治表演，实质折腾基层、侵占休息。",
+          "evidence": [
+            {
+              "excerpt": "近日有网友爆料称，某设计院领导：谁要再提国庆节放假，趁早滚蛋！",
+              "published_at": "2025-09-29",
+              "time_kind": "answer_updated",
+              "title": "某设计院领导咆哮,谁要再提国庆节放假请假,趁早滚蛋 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/1955938447748466357?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "形式主义派"
+        }
+      ],
+      "gap": "各单位节假日纪检通知、值班表、节前会议纪要及问责通报，来自对应单位官网、地方纪委监委公开通报或内部公开文件；若无则用“目前无公开可核验材料”。",
+      "reading": [
+        {
+          "reason": "指出节假日值班成本与补偿问题",
+          "title": "领导干部带头休假,你休了吗? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2069000173523571986?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    }
+  ]
+}
