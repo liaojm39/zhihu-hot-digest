@@ -1,0 +1,549 @@
+{
+  "date": "2026-12-13",
+  "source": "cache",
+  "archived_at": "2026-12-13 13:34",
+  "items": [
+    {
+      "rank": 1,
+      "title": "塞尔维亚军工厂爆炸致超1000人受伤，武契奇称爆炸事件存疑，给国防工业造成沉重打击，哪些信息值得关注？",
+      "question_url": "https://www.zhihu.com/question/2115113467040617268?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "12月12日凌晨，塞尔维亚巴里奇“第一火花”军工企业连环爆炸，厂区几乎被夷平，周边居民区受损。官方通报11人死亡、上千人就医，检方已授权调查。",
+      "focus": "爆炸究竟是生产事故、设备故障还是蓄意破坏？",
+      "consensus": "已证实：巴里奇军工厂发生严重连环爆炸；截至12日下午官方通报11人死亡、1642人就医；武契奇称事件存疑，国防部长称不排除蓄意破坏，事故原因仍在调查。",
+      "sides": [],
+      "gap": "塞尔维亚检方或主管部门关于“第一火花”爆炸原因的正式调查报告/通报，以及企业T3烘干车间设备与工序记录；出处：塞尔维亚检方、内务部紧急情况司、国防部后续通报。",
+      "reading": [
+        {
+          "reason": "汇总伤亡、疑点和蓄意破坏表述",
+          "title": "塞尔维亚军工厂爆炸致超1000人受伤,武契奇称爆炸事件存疑,给国防工业造成沉重打击,哪些信息值得关注? - 知乎",
+          "url": "https://www.zhihu.com/question/2115113467040617268/answer/2115230903660299699?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "梳理事故时间与军工背景",
+          "title": "武契奇称军工厂爆炸给国防工业造成沉重打击,塞尔维亚军工产业实力如何?此次事故将带来多大影响? - 知乎",
+          "url": "https://www.zhihu.com/question/2115189406235746976/answer/2115266083183776719?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": {
+        "checked_at": "2026-12-13 09:12",
+        "published_at": "2026-12-13",
+        "query": "塞尔维亚军工厂爆炸致超1000人受伤 武契奇称爆炸事件存疑 给国防工业造成沉… 塞尔维亚检方或主管部门关于 第一火花 爆炸原因的正式调查报告/通报 以及企业T…",
+        "source": "news.qq.com",
+        "status": "found",
+        "time_kind": "source_updated",
+        "title": "谍影重重:武契奇质疑“数学般精准”的连续爆炸 ,塞军、警方协同情报机构联合展开调查!_腾讯新闻",
+        "url": "https://news.qq.com/rain/a/20261212A0GTMV00"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "匡威等帆布鞋头部品牌营收暴跌，为什么曾经人手一双的帆布鞋不香了？",
+      "question_url": "https://www.zhihu.com/question/2104983362112902658?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "consensus",
+      "claim_type": "",
+      "background": "耐克财报显示，匡威2026财年营收11.74亿美元，同比下滑31%；2027财年一季度收入再降28%。讨论围绕帆布鞋需求下滑、产品单一、舒适性和复古潮流转移展开。",
+      "focus": "匡威下滑究竟是被消费偏好迁移抛弃，还是自身产品和经营失效",
+      "consensus": "站内基本认可营收、销量和利润显著下滑；原因集中在经典款依赖、鞋底硬磨脚、折扣伤品牌、缓震跑鞋等替代品分流。",
+      "sides": [],
+      "gap": "耐克 2026 财年 10-K、2027 财年第一季度财报及匡威中国渠道销量/折扣数据；出处：耐克投资者关系网站、天猫旗舰店与奥莱渠道公开商品数据。",
+      "reading": [
+        {
+          "reason": "区分销量下滑与降价因素",
+          "title": "从人手一双到无人买单,曾经的「帆布鞋鼻祖」匡威为何卖不动了?年轻人到底想要什么? - 知乎",
+          "url": "https://www.zhihu.com/question/2097314052036719765/answer/2098053069955248884?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "梳理产品和营销失灵链路",
+          "title": "匡威困在了自己的经典里 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2106114866998257282?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 3,
+      "title": "民航局公开征求意见，拟禁止在飞机上使用充电宝，如何看待这项调整？安全和出行便利该如何平衡？",
+      "question_url": "https://www.zhihu.com/question/2114768718823679989?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "value",
+      "background": "12月11日民航局发布充电宝乘机规定征求意见稿，拟要求随身携带、禁托运、限2个、核验3C，并禁止机上；反馈截至12月24日。",
+      "focus": "安全收益是否足以压过旅客续航便利，尤其“禁使用”而非“禁携带”是否过度。",
+      "consensus": "征求意见稿禁的是机上使用不是禁带；充电宝仍可随身带，容量和数量限制延续旧规；目前尚未正式生效。",
+      "sides": [
+        {
+          "claim": "充放电是热失控高风险窗口，客舱灭火和取水能力有限，禁使用能把风险暴露在旅客视线内，收益大于不便。",
+          "evidence": [
+            {
+              "excerpt": "现在的客舱灭火器主要是海龙，对锂电热失控基本无效，压得住明火，压不住电芯内部的连锁反应。",
+              "published_at": "2026-12-13",
+              "time_kind": "answer_updated",
+              "title": "民航局公开征求意见,拟禁止在飞机上使用充电宝,如何看待这项调整?安全和出行便利该如何平衡? - 知乎",
+              "url": "https://www.zhihu.com/question/2114768718823679989/answer/2115356548381922797?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "二是在电池层面。本标准规定的热滥用测试试验温度从GB 31241—2022规定的130℃提高至135℃，且对于“户外电…",
+              "published_at": "2026-04-03",
+              "time_kind": "answer_updated",
+              "title": "人民日报:八问“充电宝新规” - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2023412511186190760?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "安全优先派"
+        },
+        {
+          "claim": "起火根源在产品缺陷，源头管好3C、新国标和召回即可；叠加禁托运、禁用、查批次会显著抬高旅客合规成本。",
+          "evidence": [
+            {
+              "excerpt": "2025年，充电宝安全议题持续发酵。从北京高校紧急禁用罗马仕充电宝，到民航局全面禁飞无3C标识产品。",
+              "published_at": "2025-12-12",
+              "time_kind": "answer_updated",
+              "title": "充电宝安全新规:筑牢移动能源安全防线 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/1982903932054442923?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "便利成本派"
+        }
+      ],
+      "gap": "民航局 12 月 11 日《关于征求〈中国民航局关于旅客携带充电宝乘机的规定（征求意见稿）〉意见的函》及附件意见反馈表；中国民航局官网、dg@caac.gov.cn 意见反馈渠道。",
+      "reading": [
+        {
+          "reason": "解释禁使用的安全机理",
+          "title": "人民日报:八问“充电宝新规” - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2023412511186190760?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "点出执行与便利痛点",
+          "title": "充电宝安全新规:筑牢移动能源安全防线 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1982903932054442923?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 4,
+      "title": "网上有不少人把 Levent 捧到了和高斯、黎曼等顶级数学家一样的历史地位，如何看待这类观点？",
+      "question_url": "https://www.zhihu.com/question/2114486756842250777?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "value",
+      "background": "Levent Alpöge 声称借助 Claude 取得 ABC 猜想等一批数论成果；此前其黎曼猜想形式化证明曾通过核验，但本次公开文件多为含 sorry 的命题预览。",
+      "focus": "AI 辅助下的突破能否支撑其与高斯、黎曼并列的历史地位。",
+      "consensus": "双方基本承认相关成果若成立分量很重，且 Levent 有数学能力与 AI 资源优势；分歧主要在历史地位如何评价。",
+      "sides": [
+        {
+          "claim": "Levent 解决黎曼、ABC 等顶级问题，一人推进数论，数论地位可比肩甚至超过黎曼、仅次于高斯。",
+          "evidence": [
+            {
+              "excerpt": "可以了，levent是数论第一人(可能仅次于Gauss，毕竟Gauss是整个数论的奠基人)，levent一个人极大的加…",
+              "published_at": "2026-12-08",
+              "time_kind": "answer_updated",
+              "title": "如何评价 Levent Alpge 宣称得到了包括 ABC 猜想在内的多个成果? - 知乎",
+              "url": "https://www.zhihu.com/question/2113548347650975175/answer/2113576982365615950?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "并列派"
+        },
+        {
+          "claim": "与高斯、黎曼并列过了；其突破依赖内部顶级模型和赛道优势，且缺对照组与完整证明。",
+          "evidence": [
+            {
+              "excerpt": "不会，且以后不会再有个人能达到高斯黎曼的历史地位了。 就好比现在这个时代不可能有任何化学家能达到拉瓦锡或者门捷列夫的历…",
+              "published_at": "2026-12-12",
+              "time_kind": "answer_updated",
+              "title": "网上有不少人把 Levent 捧到了和高斯、黎曼等顶级数学家一样的历史地位,如何看待这类观点? - 知乎",
+              "url": "https://www.zhihu.com/question/2114486756842250777/answer/2115050160300495725?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "Calegari总体上还算是支持Levent吧，就是这句话说得有点酸了 主要Levent自己的战绩跨领域太广，从雅可比…",
+              "published_at": "2026-11-28",
+              "time_kind": "answer_updated",
+              "title": "如何评价数学家Calegari认为黎曼猜想的证明过程只是从图书馆的书架上拿下来了一本书? - 知乎",
+              "url": "https://www.zhihu.com/question/2108868229795942882/answer/2110121497192944692?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "审慎派"
+        }
+      ],
+      "gap": "statements_only.tar.gz 压缩包 41 个 Lean 文件（含 sorry 的命题预览）、Levent 后续完整 Lean proof 或论文。",
+      "reading": [
+        {
+          "reason": "解释 sorry 预览与证明差别",
+          "title": "网上有不少人把 Levent 捧到了和高斯、黎曼等顶级数学家一样的历史地位,如何看待这类观点? - 知乎",
+          "url": "https://www.zhihu.com/question/2114486756842250777/answer/2114606785067851964?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "集中呈现反事实与 credit 争议",
+          "title": "网上有不少人把 Levent 捧到了和高斯、黎曼等顶级数学家一样的历史地位,如何看待这类观点? - 知乎",
+          "url": "https://www.zhihu.com/question/2114486756842250777/answer/2115050160300495725?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 5,
+      "title": "如何看待华为昇腾UBL128与某竞品（疑似为英伟达NVL72）的推理效率差距？",
+      "question_url": "https://www.zhihu.com/question/2111198110630295372?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "inference",
+      "background": "DeepSeek 开源 DeepInfer 昇腾生产级推理代码并披露线上对比数据。中文公告称“某竞品”，GitHub 部署问答写 SM100，站内围绕对手身份、差距口径和国产算力性价比展开争论。",
+      "focus": "差距应如何解读：是代差未追平，还是靠价格与系统优化具备可用性？",
+      "consensus": "对比对象可追到英伟达 SM100/Blackwell 架构；昇腾单卡吞吐和收入约为竞品三分之一到四成，服务质量差距小于纸面算力差距。",
+      "sides": [
+        {
+          "claim": "纸面算力差约四到五倍，线上吞吐仍差二到三倍，说明昇腾虽进入第一梯队但谈不追平。",
+          "evidence": [
+            {
+              "excerpt": "DeepSeek正式开源 DeepInfer 在华为昇腾平台上的生产级推理代码 但是大家最关注 DeepSeek-V4…",
+              "published_at": "2026-12-01",
+              "time_kind": "answer_updated",
+              "title": "如何看待华为昇腾UBL128与某竞品(疑似为英伟达NVL72)的推理效率差距? - 知乎",
+              "url": "https://www.zhihu.com/question/2111198110630295372/answer/2111246955905140283?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "别猜了，DeepSeek 官微那张图里打码的「某竞品」，根本不是什么阉割版 H20，甚至都不是 H100 或 H200。",
+              "published_at": "2026-12-02",
+              "time_kind": "answer_updated",
+              "title": "别猜了,DeepSeek 对比图里打码的「某竞品」就是英伟达 Blackwell:扒完源码后,我算出了国产算力最炸裂的一本账 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2111599465853350240?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "代差派"
+        },
+        {
+          "claim": "用户体感差距被压缩到一到四成，且昇腾采购价明显低于竞品，按综合持有成本可具备经济性。",
+          "evidence": [
+            {
+              "excerpt": "阶段 指标 950DT-PC16 UBL128 某竞品 Prefill 每卡满载吞吐（不含缓存命中） 26.03K t…",
+              "published_at": "2026-12-01",
+              "time_kind": "answer_updated",
+              "title": "如何看待DeepSeek 开源生产级昇腾推理代码,称国产算力已能按最高标准提供 AI 推理服务? - 知乎",
+              "url": "https://www.zhihu.com/question/2111195290569131837/answer/2111203807564714746?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "大家都已经猜出来了是B200，英伟达2024年末，2025年年初开始供货的主力计算卡，距今刚好两年。",
+              "published_at": "2026-12-03",
+              "time_kind": "answer_updated",
+              "title": "DeepSeek 宣称开源生产级昇腾推理代码,官方放出对比图中的「某竞品」可能是谁? - 知乎",
+              "url": "https://www.zhihu.com/question/2111232289988244549/answer/2111582034086961767?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "性价比派"
+        }
+      ],
+      "gap": "DeepSeek 12 月 1 日 GitHub DeepInfer 仓库 doc/inference_deployment_qa.md 与 README。",
+      "reading": [
+        {
+          "reason": "指标拆解最完整，区分三层差距",
+          "title": "如何看待华为昇腾UBL128与某竞品(疑似为英伟达NVL72)的推理效率差距? - 知乎",
+          "url": "https://www.zhihu.com/question/2111198110630295372/answer/2111246955905140283?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "把收入比拆成吞吐与配比，便于核验",
+          "title": "如何看待DeepSeek 开源生产级昇腾推理代码,称国产算力已能按最高标准提供 AI 推理服务? - 知乎",
+          "url": "https://www.zhihu.com/question/2111195290569131837/answer/2111203807564714746?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 6,
+      "title": "金山软件公告雷军与求伯君终止投票同意协议，此举对公司治理有哪些实际影响？",
+      "question_url": "https://www.zhihu.com/question/2112238324408640253?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "inference",
+      "background": "2026年12月4日，金山软件与金山办公同步公告，雷军与求伯君签署终止协议，结束此前投票一致行动安排。公告称两人仍任金山软件非执行董事，实控人未变。",
+      "focus": "解除一致行动到底是治理制衡增强，还是为后续增持和资本运作腾挪空间。",
+      "consensus": "协议终止不改变持股归属；求伯君仍持约6.55%，雷军控制约23.41%；金山办公称实控人未变。",
+      "sides": [
+        {
+          "claim": "解除后雷军单独口径距30%要约线更远，更可能为继续增持或后续公开市场动作留空间。",
+          "evidence": [
+            {
+              "excerpt": "12 月 4 日，金山软件（ 03888.HK）和金山办公（688111.SH）同步公告：雷军与求伯君签订终止协议，解…",
+              "published_at": "2026-12-05",
+              "time_kind": "answer_updated",
+              "title": "如何评价求伯君与雷军解除一致行动人?控制权的答案藏在表决权数字里 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2112647100248989716?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "资本运作派"
+        },
+        {
+          "claim": "求伯君6.55%从锁定的票变为自由票，虽不改变持股，但可能提升关键议案上的独立制衡空间。",
+          "evidence": [
+            {
+              "excerpt": "12月4号之前已经29.96%了，超过30就要发起全面邀约收购。，现在取消求伯君份额的一致投票权，又可以继续增持了",
+              "published_at": "2026-12-04",
+              "time_kind": "answer_updated",
+              "title": "11月30日雷军增持金山软件后持股比例升至29.96%,这对公司控制权和市场信心意味着什么? - 知乎",
+              "url": "https://www.zhihu.com/question/2110865058758775796/answer/2112242820786419147?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "治理制衡派"
+        }
+      ],
+      "gap": "金山软件 12月4日港交所公告及雷军后续权益披露；港交所披露易、金山软件投资者关系页",
+      "reading": [
+        {
+          "reason": "补出表决权变化过程",
+          "title": "金山软件公告雷军与求伯君终止投票同意协议,此举对公司治理有哪些实际影响? - 知乎",
+          "url": "https://www.zhihu.com/question/2112238324408640253/answer/2115372285788012819?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "呈现治理制衡角度",
+          "title": "11月30日雷军增持金山软件后持股比例升至29.96%,这对公司控制权和市场信心意味着什么? - 知乎",
+          "url": "https://www.zhihu.com/question/2110865058758775796/answer/2112242820786419147?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 7,
+      "title": "为什么东北的女性对穿貂儿如此的执着，有个貂儿对东北女人到底意味着什么？",
+      "question_url": "https://www.zhihu.com/question/22600905?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "value",
+      "background": "围绕东北女性穿貂，站内讨论从气候御寒、历史物产和身份体面展开。近年又出现羽绒服、加拿大鹅替代、动物保护和审美变化，使同一件衣服被赋予不同评价。",
+      "focus": "貂到底是御寒体面，还是虚荣炫富、落后俗气？",
+      "consensus": "貂在东北长期兼具御寒功能和体面象征；近年羽绒服等冬装兴起，穿貂热度下降。",
+      "sides": [
+        {
+          "claim": "貂首先是东北严寒中的实用冬装，后来在走亲访友、婚嫁和家底展示中成为体面凭证，不能简化为炫富。",
+          "evidence": [
+            {
+              "excerpt": "人类不是从石头缝里蹦出来的，而是千百万年年进化到现在的。 在漫长的进化过程中，男女出现了其他哺乳动物都不存在的分工差异…",
+              "published_at": "2026-12-13",
+              "time_kind": "answer_updated",
+              "title": "为什么东北的女性对穿貂儿如此的执着,有个貂儿对东北女人到底意味着什么? - 知乎",
+              "url": "https://www.zhihu.com/question/22600905/answer/2115366455843803937?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "东北啥气候我就多说了，毕竟很多人没来过，我描述不出来那种人被冻透芯儿了心脏都要骤停的感觉啥滋味，也说不出摔个跟头像球一…",
+              "published_at": "2021-01-07",
+              "time_kind": "answer_updated",
+              "title": "为什么东北的女性对穿貂儿如此的执着,有个貂儿对东北女人到底意味着什么? - 知乎",
+              "url": "https://www.zhihu.com/question/22600905/answer/536190840?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "体面刚需派"
+        },
+        {
+          "claim": "穿貂更多是旧式面子消费和地域标签，年轻人已转向品牌羽绒服、冲锋衣，貂显得俗气、显老。",
+          "evidence": [
+            {
+              "excerpt": "很多人看到”东北人买始祖鸟迪桑特”，第一反应是”好面子”或”智商税”。",
+              "published_at": "2026-11-27",
+              "time_kind": "answer_updated",
+              "title": "东北人好像比别的地方更痴迷于始祖鸟、可隆、迪桑特这些高价低性价比运动服饰,为什么会这样? - 知乎",
+              "url": "https://www.zhihu.com/question/2107954937695163825/answer/2109758960031029241?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "衣服上的图案选择也有讲究：要选一些尽量“狠”的象征，比如大老虎、骷髅头。",
+              "published_at": "2019-06-12",
+              "time_kind": "answer_updated",
+              "title": "东北狠人的奢侈品崇拜 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/68862285?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "过时炫富派"
+        }
+      ],
+      "gap": "辽宁省服装协会或佟二堡皮草市场 2024—2026 年貂皮大衣销量与客群年龄统计；可查地方统计公报、行业年报或市场管理处公开数据",
+      "reading": [
+        {
+          "reason": "兼顾气候、家底与体面解释",
+          "title": "为什么东北的女性对穿貂儿如此的执着,有个貂儿对东北女人到底意味着什么? - 知乎",
+          "url": "https://www.zhihu.com/question/22600905/answer/536190840?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "呈现穿貂衰落和观念变化",
+          "title": "东北人好像比别的地方更痴迷于始祖鸟、可隆、迪桑特这些高价低性价比运动服饰,为什么会这样? - 知乎",
+          "url": "https://www.zhihu.com/question/2107954937695163825/answer/2109758960031029241?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 8,
+      "title": "母猪产后突发胀气，兽医扎针点火针孔喷出火焰，为什么这样处置？有哪些科学依据？",
+      "question_url": "https://www.zhihu.com/question/2035690099396933126?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "fact",
+      "background": "贵州安顺一头产后母猪腹部迅速鼓胀、不吃不喝并喘气，兽医对其穿刺排气并点燃针孔喷出的气体，视频传播后引发生死处置与点火必要性的讨论。",
+      "focus": "点火放气是否有治疗必要，还是只具观察/展示作用。",
+      "consensus": "母猪急性胀气可由胃肠产气、排不出去导致，严重时压迫心肺并危及生命；穿刺排气是紧急减压手段，排出气体中可含甲烷等可燃成分。",
+      "sides": [
+        {
+          "claim": "点火可处理有毒可燃气体、观察排气情况，并降低创口感染等风险，是有效急救环节。",
+          "evidence": [
+            {
+              "excerpt": "最后的结果，是母猪心心肺功能衰竭，然后死亡。 或者胃被气体撑大、旋转，导致血供被压迫，厌氧菌产生的毒素进入血液。",
+              "published_at": "2026-05-08",
+              "time_kind": "answer_updated",
+              "title": "母猪产后突发胀气,兽医扎针点火针孔喷出火焰,为什么这样处置?有哪些科学依据? - 知乎",
+              "url": "https://www.zhihu.com/question/2035690099396933126/answer/2035714981291898817?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "兽医“扎针点火”放气，是抢救母猪胀气最紧急、最直接的手段 母猪胀气时，肠道（尤其是胃部）因细菌产气迅速膨胀，像气球一样。",
+              "published_at": "2026-05-07",
+              "time_kind": "answer_updated",
+              "title": "母猪产后突发胀气,兽医扎针点火针孔喷出火焰,为什么这样处置?有哪些科学依据? - 知乎",
+              "url": "https://www.zhihu.com/question/2035690099396933126/answer/2035705070919087924?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "点火必要派"
+        },
+        {
+          "claim": "真正起作用的是穿刺放气；点火基本没有治疗效果，主要是视觉冲击，最多证明扎对位置和有高压气体。",
+          "evidence": [
+            {
+              "excerpt": "盐酸林可霉素—硫酸大观霉素复方预混剂(每100克预混剂含盐酸林可霉素和硫酸大观霉素各22克)能有效地控制猪肺炎霉形体与…",
+              "published_at": "2021-01-03",
+              "time_kind": "answer_updated",
+              "title": "兽药知识 | 盐酸林可霉素在兽医临床中的使用 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/341471156?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "点火非必要派"
+        }
+      ],
+      "gap": "当事兽医 2026年4月30日处置记录或四川观察 5月2日原始视频，及其引用的动物急症处理指南/手册；可从四川观察报道原视频、当地兽医站说明或中国知网、农业农村部公开文件中查找。",
+      "reading": [
+        {
+          "reason": "解释气体成分和点火逻辑",
+          "title": "母猪产后突发胀气,兽医扎针点火针孔喷出火焰,为什么这样处置?有哪些科学依据? - 知乎",
+          "url": "https://www.zhihu.com/question/2035690099396933126/answer/2035714981291898817?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "给出点火无治疗作用的反方",
+          "title": "兽药知识 | 盐酸林可霉素在兽医临床中的使用 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/341471156?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": {
+        "checked_at": "2026-12-13 09:14",
+        "published_at": "2026-05-11",
+        "query": "母猪产后突发胀气 兽医扎针点火针孔喷出火焰 为什么这样处置 有哪些科学依据 当事兽医 2026年4月30日处置记录或四川观察 5月2日原始视频 及其引用的动物…",
+        "source": "www.toutiao.com",
+        "status": "found",
+        "time_kind": "source_updated",
+        "title": "贺绪云:万万没想到!5月2日四川观察报道,贵州安顺一位男子家里的母猪生完崽后肚子胀得很大,一开始以为是奶水太足撑的。\n \n谁料母猪突然不吃也不喝,喘气还特别费劲,一窝小猪还在旁边饿得嗷嗷直叫,请来兽医诊治,奇特的治疗方式直接把男子看傻眼。\n \n母猪肚皮上蹿起十几厘米高的幽蓝火焰,旁边十二只小猪崽正埋头吃奶。\n \n4月30日,老王家养了三年的母猪顺利生下十二只小猪崽,全家高兴。\n \n头两天一切正常,...",
+        "url": "https://www.toutiao.com/w/1864857230196739/"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "AI影视能快速产出低成本短剧，长期来看，是拉低观众审美，还是给小众创作者更低门槛的创作机会？",
+      "question_url": "https://www.zhihu.com/question/2104229786180645670?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "value",
+      "background": "AI短剧成本大幅下降、产量迅速上升，平台与论坛推动扶持。部分作品出现模板脸、强冲突套路和同质化，也有个体创作者做出高播放或入选扶持片单的作品，引发长期影响争论。",
+      "focus": "AI降低制作门槛后，内容审美下滑与创作者机会增加，到底哪一方更值得判断？",
+      "consensus": "AI确实降低了短剧制作和试错门槛；同时，角色一致性、剧本、审美判断、投流与版权伦理仍是现实约束。",
+      "sides": [
+        {
+          "claim": "AI短剧批量生产标准化脸谱和模板情绪，迎合即时刺激，可能驯化观众感官阈值并造成审美疲劳。",
+          "evidence": [
+            {
+              "excerpt": "这种机制并非单纯的娱乐供给，实则构成了一种潜移默化的驯化。它正在重塑受众的感官阈值，让我们逐渐丧失对缓慢叙事的耐心，转…",
+              "published_at": "2026-11-20",
+              "time_kind": "answer_updated",
+              "title": "AI影视能快速产出低成本短剧,长期来看,是拉低观众审美,还是给小众创作者更低门槛的创作机会? - 知乎",
+              "url": "https://www.zhihu.com/question/2104229786180645670/answer/2107180398434312359?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "2026年AI短剧是毫无争议的现象级赛道，产量同比涨了17倍，新上线剧集里94%是AI生成的。",
+              "published_at": "2026-12-11",
+              "time_kind": "answer_updated",
+              "title": "【年终产业观察】别傻了,AI短剧赚疯,轮不到你 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2114806655821014541?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "审美下沉派"
+        },
+        {
+          "claim": "AI把拍不了变成拍得成，让普通人在军旅、科幻、武侠等题材上有机会落地故事，竞争回到创作者本身。",
+          "evidence": [
+            {
+              "excerpt": "同样是 AI 生成，如果是偏二次元漫剧，女性受众占比会下降；如果是写实拟真人画风，女频受众占比会明显抬升。",
+              "published_at": "2026-12-11",
+              "time_kind": "answer_updated",
+              "title": "很多人搞错了:AI 短剧最大受众到底是谁?别再凭感觉写剧本 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2114651658999292114?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "创作机会派"
+        }
+      ],
+      "gap": "广电总局 12 月 1 日微短剧专项治理推进会要求与央视网《新闻1+1》2026 年 AI 微短剧占比数据；出处为国家广电总局会议通稿、央视网节目文字稿。",
+      "reading": [
+        {
+          "reason": "权威报道呈现论坛共识与反例",
+          "title": "很多人搞错了:AI 短剧最大受众到底是谁?别再凭感觉写剧本 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2114651658999292114?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 10,
+      "title": "如何看待2026最新自然指数排名，吉林大学位列全球第15？这个榜单的含金量到底如何？",
+      "question_url": "https://www.zhihu.com/question/2111835158487879772?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "value",
+      "background": "2026年11月26日自然指数官网更新全球高校排名，统计周期为2025年8月1日至2026年7月31日。吉林大学列全球第15，位次在斯坦福之后、麻省理工之前，引发对榜单含金量和高校实力的争论。",
+      "focus": "自然指数第15能否说明吉大综合实力超过MIT，还是只反映特定论文产出指标？",
+      "consensus": "自然指数统计周期为2025年8月1日至2026年7月31日；吉林大学位列全球第15，排在斯坦福之后、麻省理工之前。",
+      "sides": [
+        {
+          "claim": "吉大在自然指数上位列全球第15，说明其在高水平期刊覆盖领域有可观产出，值得肯定；细分指标领先不等于全领域不如MIT。",
+          "evidence": [
+            {
+              "excerpt": "中国本来就是世界第一科研强国。吉林大学凭什么就必须比麻省理工弱呢？ 这个自然指数是英国排的。",
+              "published_at": "2026-12-05",
+              "time_kind": "answer_updated",
+              "title": "如何看待2026最新自然指数排名,吉林大学位列全球第15?这个榜单的含金量到底如何? - 知乎",
+              "url": "https://www.zhihu.com/question/2111835158487879772/answer/2112609790056740099?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "自然指数 序号 学校名称 全球排名 2024贡献份额 2025贡献份额 2025总论文数 2024-2025调整后份额…",
+              "published_at": "2026-06-19",
+              "time_kind": "answer_updated",
+              "title": "2026 年自然指数:浙大超越哈佛居全球第一,这揭示了全球科研格局怎样的结构性变化? - 知乎",
+              "url": "https://www.zhihu.com/question/2049889752258762283/answer/2051264777880655219?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "榜单肯定派"
+        },
+        {
+          "claim": "自然指数只反映高水平论文产出规模和贡献份额，不做人均、经费、学科结构标准化，不能据此判断吉大整体实力超过MIT。",
+          "evidence": [
+            {
+              "excerpt": "来源：网络消息 相关阅读（直接点击链接即可阅读）： 1.重磅！中国首个30省理科分数线Top1000排行榜独家发布！",
+              "published_at": "2026-03-30",
+              "time_kind": "answer_updated",
+              "title": "2026最新Nature排名:中科大全球第3,南开中山吉大闯入前20! - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2022059929914156290?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "理性折价派"
+        }
+      ],
+      "gap": "自然指数官网2026年11月26日全球高校排名页中吉林大学、斯坦福、MIT的Share、Count及学科分项数据（自然指数官网 institution outputs 数据库）",
+      "reading": [
+        {
+          "reason": "给出Share、Count和口径局限",
+          "title": "2026最新Nature排名:中科大全球第3,南开中山吉大闯入前20! - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2022059929914156290?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "解释2026自然指数口径调整",
+          "title": "2026TOP中国大学排名引争议:南大力压复旦排第5,人大消失,吉大崛起 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2039598395657074201?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    }
+  ]
+}
