@@ -1,0 +1,484 @@
+{
+  "date": "2026-12-14",
+  "source": "cache",
+  "archived_at": "2026-12-14 12:55",
+  "items": [
+    {
+      "rank": 1,
+      "title": "如何看待高中生买“i9级处理器”电脑，发现问题并起诉到法院，法院判商家退一并赔偿六千元？",
+      "question_url": "https://www.zhihu.com/question/2114981466127995868?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "consensus",
+      "claim_type": "",
+      "background": "2025年5月，四川广安高中生小付花3286元买组装电脑，页面称“i9级处理器”“RTX4050显卡”；2026年2月发现配置不符，法院判商家退款并赔6000元。",
+      "focus": "真正问题不是i9级能否购买，而是模糊型号宣传何时构成欺诈、赔偿如何计算。",
+      "consensus": "站内基本认同法院认定商家构成欺诈：用“i9级”“对标酷睿i9”“升级”等模糊表述替代具体型号，实际处理器和显卡与宣传明显不符；收货9个月仍属合理期限。",
+      "sides": [],
+      "gap": "广安市前锋区法院该案判决书/案号及四川日报、法治广安原始报道；可到中国裁判文书网、法院或司法行政机关公众号查找。",
+      "reading": [
+        {
+          "reason": "事实链条和判决理由完整",
+          "title": "3286元买的\"i9级\"电脑,到手是十年前的服务器芯片:法院判退一赔六千 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2115629598889333214?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "补充赔偿基数和法律要件",
+          "title": "店家销售的电脑CPU名不副实,可以要求赔偿吗? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/651575938?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 2,
+      "title": "如何看待比亚迪在丰田全球公开竞标中，正式获得丰田零部件订单？",
+      "question_url": "https://www.zhihu.com/question/2115085628043948340?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "消息源自比亚迪高管罗红斌12月3日表态：11月参与丰田全球零部件公开招标并中标，电装等也参与。12月10日后经韩媒及中文媒体扩散，丰田未公开确认，品类、金额、车型等未披露。",
+      "focus": "真正待验的是：这笔订单的招标主体、中标件和供货范围是什么。",
+      "consensus": "已被证实的部分主要是罗红斌的公开转述：比亚迪称在丰田全球公开招标中标，电装等参与竞标；此前比亚迪与丰田已有合资和供货合作。",
+      "sides": [],
+      "gap": "丰田采购部门或比亚迪弗迪动力12月3日招标说明/中标公告，以及Edaily 12月10日原报道全文；可去丰田官网采购公告、比亚迪官网新闻、Edaily原站检索。",
+      "reading": [
+        {
+          "reason": "梳理传播链和未确认边界",
+          "title": "如何看待比亚迪在丰田全球公开竞标中,正式获得丰田零部件订单? - 知乎",
+          "url": "https://www.zhihu.com/question/2115085628043948340/answer/2115118418047325488?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "区分事实与股价式解读",
+          "title": "91车报:小米 SU7 Max 辅助驾驶实线变道撞货车,交警认定驾驶员全责 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2115128290931430143?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": {
+        "checked_at": "2026-12-14 09:13",
+        "published_at": "2026-12-13",
+        "query": "如何看待比亚迪在丰田全球公开竞标中 正式获得丰田零部件订单 丰田采购部门或比亚迪弗迪动力12月3日招标说明/中标公告 以及Edaily 12月10日原报道全文…",
+        "source": "www.163.com",
+        "status": "found",
+        "time_kind": "source_updated",
+        "title": "炸裂!全球最封闭的汽车供应链,被比亚迪一脚踹开了|丰田|电装|特斯拉|皮卡海外销量_网易订阅",
+        "url": "https://www.163.com/dy/article/LE12ONE705566SCS.html"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "国泰海通一营业部总经理离世，曾称面临高压考核，有哪些信息值得关注？券商营业部的考核机制是怎样的？",
+      "question_url": "https://www.zhihu.com/question/2114401830511965008?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "网传国泰海通上海一营业部女总经理离世，并牵出贷款买产品完成指标、摊派销售等说法；有消息人士称多为不实信息，警方介入，但公司未见正式声明。",
+      "focus": "离世原因、贷款买产品和摊派考核是否属实，营业部考核边界是什么。",
+      "consensus": "已确认国泰海通上海黄浦区中山南路证券营业部负责人庞某离世并引发悼念；多个关键传闻仍未被权威渠道证实。",
+      "sides": [],
+      "gap": "国泰海通上海分公司及中山南路营业部内部绩效考核文件、产品销售记录、员工认购及资金来源材料；可能出处为公司内部调查回复、上海警方警情通报、证监会及派出机构调查/处罚文件。",
+      "reading": [
+        {
+          "reason": "较早汇总网传、回应和公司未正式回应",
+          "title": "国泰海通一营业部总经理离世,曾称面临高压考核,有哪些信息值得关注?券商营业部的考核机制是怎样的? - 知乎",
+          "url": "https://www.zhihu.com/question/2114401830511965008/answer/2114723262324274058?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "核查了摊派、净值和警方通报缺口",
+          "title": "传国泰海通一女总经理坠楼,消息人士:网传说法多为不实信息 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2113577768986465084?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": {
+        "checked_at": "2026-12-14 09:13",
+        "published_at": "2026-12-11",
+        "query": "国泰海通一营业部总经理离世 曾称面临高压考核 有哪些信息值得关注 券商营业部… 国泰海通上海分公司及中山南路营业部内部绩效考核文件 产品销售记录 员工认购及资…",
+        "source": "news.qq.com",
+        "status": "found",
+        "time_kind": "source_updated",
+        "title": "国泰海通一营业部总经理离世,高压考核机制再受审视_腾讯新闻",
+        "url": "https://news.qq.com/rain/a/20261211A0CZJR00"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "WTT香港总决赛男单决赛，雨果4:3战胜户上隼辅夺冠，如何评价本场比赛？",
+      "question_url": "https://www.zhihu.com/question/2115579256394757182?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "impression",
+      "background": "2026年12月13日晚，WTT香港总决赛男单决赛，雨果·卡尔德拉诺4:3击败户上隼辅夺冠。双方前六局交替领先并在第六局后战成3:3，决胜局雨果11:2拿下。",
+      "focus": "这场决赛的含金量究竟有多高，能否据此判断世界男乒格局变化？",
+      "consensus": "雨果4:3战胜户上隼辅夺冠；前六局比分接近，决胜局11:2；雨果晋级中击败周启豪、松岛辉空、王楚钦，户上此前击败林诗栋、张本智和、莫雷加德。",
+      "sides": [
+        {
+          "claim": "雨果连克中日主力并首夺总决赛男单冠军，尤其非亚洲选手登顶，说明世界男乒格局正在松动甚至重塑。",
+          "evidence": [
+            {
+              "excerpt": "半决赛的同一天打决赛，雨果和户上都有点累，但两人也都奉献了一场精彩的决赛。",
+              "published_at": "2026-12-14",
+              "time_kind": "answer_updated",
+              "title": "WTT香港总决赛男单决赛,雨果4:3战胜户上隼辅夺冠,如何评价本场比赛? - 知乎",
+              "url": "https://www.zhihu.com/question/2115579256394757182/answer/2115636407301690186?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "2026年12月13日，乒乓球WTT香港总决赛的最后一战落下帷幕，来自巴西与日本的两位世界冠军雨果、户上隼辅在男单决赛…",
+              "published_at": "2026-12-13",
+              "time_kind": "answer_updated",
+              "title": "WTT总决赛落幕!巴西名将勇夺男单冠军,连赢中日4大主力称王 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2115584472628336485?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "格局重塑派"
+        },
+        {
+          "claim": "这只是总决赛一场结果，亚洲顶尖球员整体实力和统治力仍在顶端，单次夺冠不足以改变竞争格局。",
+          "evidence": [
+            {
+              "excerpt": "含金量拉满的一场年终总决赛男单决赛。 除了真正的国乒现役一单老将樊振东和真正的国乒现役四单老将梁靖崑没能够出现在这个2…",
+              "published_at": "2026-12-14",
+              "time_kind": "answer_updated",
+              "title": "WTT香港总决赛男单决赛,雨果4:3战胜户上隼辅夺冠,如何评价本场比赛? - 知乎",
+              "url": "https://www.zhihu.com/question/2115579256394757182/answer/2115605133082023847?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "北京时间12月13日晚，2026年WTT香港总决赛落下帷幕，男单决赛雨果4-3战胜户上隼辅夺得男单冠军。",
+              "published_at": "2026-12-13",
+              "time_kind": "answer_updated",
+              "title": "王楚钦升世界第二、林诗栋第11!雨果重回前五,户上隼辅创新高 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2115579903127073767?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "单次赛果派"
+        }
+      ],
+      "gap": "WTT官网 12 月 13 日香港总决赛男单决赛技术统计与官方赛后采访，以及 ITTF 最新世界排名公告；可到 WTT 官网赛事页、ITTF 排名数据库查找。",
+      "reading": [
+        {
+          "reason": "提炼决胜局与历史意义，观点集中",
+          "title": "WTT总决赛落幕!巴西名将勇夺男单冠军,连赢中日4大主力称王 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2115584472628336485?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "Detail战术转折，提供观感派依据",
+          "title": "王楚钦升世界第二、林诗栋第11!雨果重回前五,户上隼辅创新高 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2115579903127073767?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 5,
+      "title": "东北三省为何能成为低物价的天堂?",
+      "question_url": "https://www.zhihu.com/question/2113058340708282990?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "inference",
+      "background": "东北早市、餐饮、洗浴、房价等低价体验在短视频和游记中走红，引发对原因的解释：有人归因于物流、农业、房租和历史城市化存量，也有人归因于低工资、人口流失与需求收缩。",
+      "focus": "东北低价到底是供给优势，还是低收入与需求萎缩的结果？",
+      "consensus": "东北部分生活服务、餐饮和住房价格相对低；标准化商品、品质消费并不普遍便宜；低物价对游客和本地人的意义不同。",
+      "sides": [
+        {
+          "claim": "低价来自农业供给、物流集散、早期城市化存量、低房租和个体商业基础，沈阳及周边尤其明显。",
+          "evidence": [
+            {
+              "excerpt": "东北的低物价有个很反直觉的地方，那就是物价最低的地区是沈阳及其周边，黑龙江吉林辽东辽西都不如沈阳及其周边物美价廉。",
+              "published_at": "2026-12-07",
+              "time_kind": "answer_updated",
+              "title": "东北三省为何能成为低物价的天堂? - 知乎",
+              "url": "https://www.zhihu.com/question/2113058340708282990/answer/2113238059344991529?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "一、人口老龄化 人口老龄化造成的通缩，这是全世界老龄化社会不得不品的一环，这是中国抢先体验服的运行现状。",
+              "published_at": "2025-12-14",
+              "time_kind": "answer_updated",
+              "title": "为什么东北的物价那么低? - 知乎",
+              "url": "https://www.zhihu.com/question/410949364/answer/1983648463779545112?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "成本优势派"
+        },
+        {
+          "claim": "低价根源于工资低、消费力弱、国企机制限制、人口流失和房价租金下行，商家无法提价。",
+          "evidence": [
+            {
+              "excerpt": "消费者觉得餐饮便宜，是因为餐饮经营者能够获取的营业收入和利润空间受到当地市场约束。",
+              "published_at": "2026-12-14",
+              "time_kind": "answer_updated",
+              "title": "东北三省为何能成为低物价的天堂? - 知乎",
+              "url": "https://www.zhihu.com/question/2113058340708282990/answer/2115718044831977868?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "不少北上广朋友听上去是不是感觉很便宜？这只是错觉，物价高低不能穿越时空来比，毕竟瑞士人看上海物价也便宜。",
+              "published_at": "2026-07-23",
+              "time_kind": "answer_updated",
+              "title": "东北为何成为低物价天堂? - 知乎",
+              "url": "https://www.zhihu.com/question/1926345021612865252/answer/1993256294161851272?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "收入收缩派"
+        }
+      ],
+      "gap": "国家统计局或各省统计年鉴中的2023—2025年东北三省居民人均可支配收入、城镇私营/非私营单位平均工资、CPI分项与住宅租金数据；可查国家统计局数据库、辽宁/吉林/黑龙江统计年鉴。",
+      "reading": [
+        {
+          "reason": "列举房租、工资、食品成本对比",
+          "title": "13块炒4个菜、29块9搓澡:东北物价为什么这么便宜? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2050173655427109884?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 6,
+      "title": "深圳恒大首轮债权清偿率仅 0.027% ，欠 1 万还 2.7 元，对普通债权人意味着什么？",
+      "question_url": "https://www.zhihu.com/question/2114668642109617343?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "verify",
+      "claim_type": "",
+      "background": "网传一份落款2026年11月20日的深圳恒大破产清算案第三次债权人会议文件，列示普通债权首轮清偿率约0.027%；媒体转述称其对应案号与深圳中院公开裁定一致，但管理人及公司尚未正式公告。",
+      "focus": "这条热点的关键不是情绪化解读0.027%，而是网传清偿率能否作为正式分配结论。",
+      "consensus": "已被证实或部分可核对的是：深圳恒大破产清算案号、法院受理与裁定确认债权等公开信息存在；0.027%来自网传会议文件的媒体转述。",
+      "sides": [],
+      "gap": "《恒大地产集团（深圳）有限公司破产清算案第三次债权人会议文件》正式版及深圳恒大管理人公告、法院裁定；出处为管理人正式公告、债权人会议表决文件、深圳市中级人民法院破产案件公开信息。",
+      "reading": [
+        {
+          "reason": "梳理口径差异和程序边界",
+          "title": "深圳恒大首轮债权清偿率仅 0.027% ,欠 1 万还 2.7 元,对普通债权人意味着什么? - 知乎",
+          "url": "https://www.zhihu.com/question/2114668642109617343/answer/2114897045064631243?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "解释0.027%的计算分母",
+          "title": "恒大破产初步核查显示总负债超 1 万亿元货币资金,资金不足 4 亿元,如何解读这一数据?债权人怎么办? - 知乎",
+          "url": "https://www.zhihu.com/question/2114295966706700752/answer/2114318598864893618?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": {
+        "checked_at": "2026-12-14 09:13",
+        "published_at": "2026-12-13",
+        "query": "深圳恒大首轮债权清偿率仅 0.027% 欠 1 万还 2.7 元 对普通债权… 恒大地产集团 深圳 有限公司破产清算案第三次债权人会议文件 正式版及深圳恒大管…",
+        "source": "news.qq.com",
+        "status": "found",
+        "time_kind": "source_updated",
+        "title": "一张清偿表,把深圳恒大的债权人分成四层丨_腾讯新闻",
+        "url": "https://news.qq.com/rain/a/20261213A06WSG00"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "长城汽车公告收到约 41.74 亿元海外税收政策补贴，如何评价这笔海外本地化经营的兑现？",
+      "question_url": "https://www.zhihu.com/question/2115026797595194653?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "value",
+      "background": "12月11日长城汽车公告收到约41.74亿元海外税收政策补贴，拟计入2026年当期损益。报道多指向俄罗斯本地化建厂税收返还，但公告未写明来源国。",
+      "focus": "这笔钱应被视为海外本地化经营的兑现，还是政策补贴托底、并非主业盈利能力提升？",
+      "consensus": "双方基本承认：补贴金额约41.74亿元，占最近一期经审计归母净利润42.31%，规模超过2026年前三季度归母净利润；公告称拟计入当期损益且未经审计。",
+      "sides": [
+        {
+          "claim": "这是按俄罗斯本土建厂和本地化规则履约后拿到的产业激励，证明重资产出海路径、协议履约和资金通道有效。",
+          "evidence": [
+            {
+              "excerpt": "补助本意是扶持研发和产业升级，落到连年亏损的报表里，容易变成续命的输血管。",
+              "published_at": "2026-11-30",
+              "time_kind": "answer_updated",
+              "title": "魏建军:补贴比利润还多 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2110524609544180154?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "2025年全年，长城汽车销量132.38万辆，净利润98.65亿元；2026年前三季度，净利润已缩至38.26亿元。",
+              "published_at": "2026-11-20",
+              "time_kind": "answer_updated",
+              "title": "长城汽车 2026 年前三季度净利润暴跌 55% ,是什么原因导致的? - 知乎",
+              "url": "https://www.zhihu.com/question/2102286017998988082/answer/2107103580666839814?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "本地化兑现派"
+        },
+        {
+          "claim": "钱到账不等于卖车盈利提升；巨额政策收益反而说明利润承压和行业靠补贴续命，不能算主业成绩单。",
+          "evidence": [
+            {
+              "excerpt": "外媒前段时间拿着「速成车」污名化中国汽车，那事好不容易摁下去了。",
+              "published_at": "2026-12-12",
+              "time_kind": "answer_updated",
+              "title": "长城汽车公告收到约 41.74 亿元海外税收政策补贴,如何评价这笔海外本地化经营的兑现? - 知乎",
+              "url": "https://www.zhihu.com/question/2115026797595194653/answer/2115163031692907547?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "虽然我对长城汽车没什么好感，但此事是一起只看数字不看数据的乌龙，应该帮着纠正一下。",
+              "published_at": "2026-12-12",
+              "time_kind": "answer_updated",
+              "title": "如何看待长城获得补贴41亿? - 知乎",
+              "url": "https://www.zhihu.com/question/2115063923997144601/answer/2115121362876553167?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "补贴托底派"
+        }
+      ],
+      "gap": "长城汽车 2026 年年报及审计机构年度审计确认结果，可能在上海证券交易所公告、长城汽车投资者关系页面查询；另需俄罗斯工贸部 SPIC 文件/第719号决议，可能在俄罗斯工贸部官网查询。",
+      "reading": [
+        {
+          "reason": "公告原文口径最清楚",
+          "title": "长城汽车公告收到约 41.74 亿元海外税收政策补贴,如何评价这笔海外本地化经营的兑现? - 知乎",
+          "url": "https://www.zhihu.com/question/2115026797595194653/answer/2115717776132289068?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "解释俄罗斯返还机制较细",
+          "title": "魏建军:补贴比利润还多 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2110524609544180154?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 8,
+      "title": "如何看待福建漳州要求农村白事聚餐提前5个工作日报备，后因「无法预知死亡时间」引发争议并删除文章？",
+      "question_url": "https://www.zhihu.com/question/2115371578422736561?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "impression",
+      "background": "12月10日漳州市食安办发文称，农村红白喜事50人及以上聚餐须提前5个工作日报备。因白事突发、难以提前预知引发质疑。当地回应并非一刀切，可结合实际报备，原文随后删除。",
+      "focus": "农村聚餐报备制度应统一时间门槛，还是按红白事分类弹性执行？",
+      "consensus": "农村集体聚餐存在食品安全风险，报备初衷是提前掌握信息、开展现场指导；白事突发、红事可计划，是争议中的现实背景。",
+      "sides": [
+        {
+          "claim": "把红事白事套用同一提前5个工作日标准，是办公室思维，脱离白事突发性和农村生活实际。",
+          "evidence": [
+            {
+              "excerpt": "这规定一看就是典型的“办公室思维”。喜事提前定日子，报备没问题；但白事谁能提前五天预知？Y王爷又不提前发预告函。",
+              "published_at": "2026-12-13",
+              "time_kind": "answer_updated",
+              "title": "如何看待福建漳州要求农村白事聚餐提前5个工作日报备,后因「无法预知死亡时间」引发争议并删除文章? - 知乎",
+              "url": "https://www.zhihu.com/question/2115371578422736561/answer/2115375445155780288?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "这事儿的核心矛盾是：监管想省事，用“标准化”去套用“复杂化”。把红事白事混为一谈，就是不想多花心思去搞分类管理。",
+              "published_at": "2026-12-13",
+              "time_kind": "answer_updated",
+              "title": "如何看待福建漳州要求农村白事聚餐提前5个工作日报备,后因「无法预知死亡时间」引发争议并删除文章? - 知乎",
+              "url": "https://www.zhihu.com/question/2115371578422736561/answer/2115396661748949273?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "质疑统一报备"
+        },
+        {
+          "claim": "农村集体聚餐报备是为食品安全风险防控，报备并非审批；白事也应结合食品安全风险来理解。",
+          "evidence": [
+            {
+              "excerpt": "舆情发酵后，当地食安办回应称，该要求并非一刀切，村民可以结合实际情况报备。",
+              "published_at": "2026-12-13",
+              "time_kind": "answer_updated",
+              "title": "闹笑话了!新规要求农村红白喜事50人以上聚餐须提前5个工作日报备,网友质疑:丧事岂能预约? - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2115433592226698941?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "事实上，这一要求根本就没办法实行。 “提示”将5桌作为备案的基准，不知是出于何种考虑。",
+              "published_at": "2023-12-31",
+              "time_kind": "answer_updated",
+              "title": "云南有关部门发布规定,农村聚餐5桌以上,必须提前10日报备,如何看待此事? - 知乎",
+              "url": "https://www.zhihu.com/question/636491997/answer/3344412657?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "理解报备初衷"
+        }
+      ],
+      "gap": "漳州市食安办12月10日原文通知及12月11日删除/回应说明；可从漳州市食安办公众号、新京报或澎湃新闻相关报道中查找。",
+      "reading": [
+        {
+          "reason": "补充官方回应和删除经过",
+          "title": "闹笑话了!新规要求农村红白喜事50人以上聚餐须提前5个工作日报备,网友质疑:丧事岂能预约? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2115433592226698941?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "梳理通知细节与外地参照",
+          "title": "云南有关部门发布规定,农村聚餐5桌以上,必须提前10日报备,如何看待此事? - 知乎",
+          "url": "https://www.zhihu.com/question/636491997/answer/3344412657?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 9,
+      "title": "‌怎样看待蔚来致歉「承认投诉比亚迪漠河充电测试视频属误判‌，系第三方信息分析人员错误预判所致」？",
+      "question_url": "https://www.zhihu.com/question/2115418737289589134?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "dispute",
+      "claim_type": "inference",
+      "background": "博主发布腾势N9漠河极寒闪充实测视频，正文为10分33秒、话题写12分钟；蔚来以口径不一、测试前提不全等由投诉。随后蔚来复核称系第三方误判并向比亚迪和网民致歉。",
+      "focus": "蔚来致歉是真诚纠偏，还是换电/闪充竞争下的舆论博弈动作？",
+      "consensus": "蔚来曾投诉该视频，后复核称投诉确属误判、系第三方信息分析人员错误预判，并致歉；视频涉及10分33秒与12分钟两个口径。",
+      "sides": [
+        {
+          "claim": "投诉是外包或第三方信息分析人员错误预判导致的法务/舆情翻车，蔚来致歉是对误操作的纠正。",
+          "evidence": [
+            {
+              "excerpt": "这是蔚来的策略，是防止自己陷入舆论被动挨打，主动爆雷，是博弈策略。雷爆了，自己就没有什么可被攻击的了。",
+              "published_at": "2026-12-13",
+              "time_kind": "answer_updated",
+              "title": "怎样看待蔚来致歉「承认投诉比亚迪漠河充电测试视频属误判 ,系第三方信息分析人员错误预判所致」? - 知乎",
+              "url": "https://www.zhihu.com/question/2115418737289589134/answer/2115459668311123395?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "为啥啊，蔚来是不是用ai在分析视频并提交举报？这不像人干的事啊",
+              "published_at": "2026-12-12",
+              "time_kind": "answer_updated",
+              "title": "博主发布腾势 N9 极寒闪充实测视频遭蔚来投诉,这类汽车实测内容合规边界在哪? - 知乎",
+              "url": "https://www.zhihu.com/question/2114430947269546484/answer/2114908735634142735?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "误判切割派"
+        },
+        {
+          "claim": "致歉不是单纯纠错，而是避免舆论被动的策略；甚至借新投诉继续压制批评蔚来的视频。",
+          "evidence": [
+            {
+              "excerpt": "非常离谱。蔚来的致歉，其实是又一次投诉。蔚来把另一博主讲蔚来投诉闪充的视频给投诉了。",
+              "published_at": "2026-12-13",
+              "time_kind": "answer_updated",
+              "title": "怎样看待蔚来致歉「承认投诉比亚迪漠河充电测试视频属误判 ,系第三方信息分析人员错误预判所致」? - 知乎",
+              "url": "https://www.zhihu.com/question/2115418737289589134/answer/2115437279816708415?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            },
+            {
+              "excerpt": "PChome 12月10日消息，博主“晚风的车生活”发布了一条在漠河极寒环境下对比亚迪旗下腾势N9闪充版的实测视频，随…",
+              "published_at": "2026-12-10",
+              "time_kind": "answer_updated",
+              "title": "蔚来投诉博主漠河实测比亚迪闪充视频,指其数据口径不一涉嫌误导 - 知乎",
+              "url": "https://zhuanlan.zhihu.com/p/2114425929846085094?utm_medium=openapi_platform&utm_source=b38f6831b176"
+            }
+          ],
+          "label": "博弈续投派"
+        }
+      ],
+      "gap": "蔚来 12 月 11 日平台复核说明或投诉回执原件；平台侵权投诉后台/当事博主公开截图",
+      "reading": [
+        {
+          "reason": "拆解授权链条和投诉案由",
+          "title": "怎样看待蔚来致歉「承认投诉比亚迪漠河充电测试视频属误判 ,系第三方信息分析人员错误预判所致」? - 知乎",
+          "url": "https://www.zhihu.com/question/2115418737289589134/answer/2115459668311123395?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "指出致歉后仍有新投诉动作",
+          "title": "怎样看待蔚来致歉「承认投诉比亚迪漠河充电测试视频属误判 ,系第三方信息分析人员错误预判所致」? - 知乎",
+          "url": "https://www.zhihu.com/question/2115418737289589134/answer/2115437279816708415?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    },
+    {
+      "rank": 10,
+      "title": "骆驼祥子早餐是油条豆浆，为什么很多老人说他们八十年代才第一次吃上豆浆油条？",
+      "question_url": "https://www.zhihu.com/question/2063389711398450224?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "type": "consensus",
+      "claim_type": "",
+      "background": "围绕《骆驼祥子》中北平车夫早餐写法，站内讨论为何不少老人自称七八十年代才吃到豆浆油条，答案多转向城市与乡村、票证时代与市场放开的差异。",
+      "focus": "真正要解释的不是油条豆浆何时发明，而是谁在何时能稳定买到。",
+      "consensus": "油条豆浆在民国北平城市早点中存在；很多老人到八十年代才吃到，更多指向乡村、票证和早点摊供给差异。",
+      "sides": [],
+      "gap": "《骆驼祥子》原著中关于祥子早餐的具体章节文本；人民文学出版社或老舍作品全集版本，可核对小说写了什么。",
+      "reading": [
+        {
+          "reason": "把小说场景与票证年代区分开",
+          "title": "骆驼祥子早餐是油条豆浆,为什么很多老人说他们八十年代才第一次吃上豆浆油条? - 知乎",
+          "url": "https://www.zhihu.com/question/2063389711398450224/answer/2115134240853644493?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        },
+        {
+          "reason": "用亲历记忆点出城乡差异",
+          "title": "骆驼祥子早餐是油条豆浆,为什么很多老人说他们八十年代才第一次吃上豆浆油条? - 知乎",
+          "url": "https://www.zhihu.com/question/2063389711398450224/answer/2115729046935966394?utm_medium=openapi_platform&utm_source=b38f6831b176"
+        }
+      ],
+      "web_evidence": null
+    }
+  ]
+}
